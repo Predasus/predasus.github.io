@@ -37,7 +37,7 @@
   <div class="wrap">
     <span class="eyebrow">Progress</span>
     <h1>Stage 1 of 14 complete.<br><span class="grad">Ten more in code. Stage 12 next.</span></h1>
-    <p class="lede">A measured percentage, not a vibe. Each of the 14 stages is worth the same; inside a stage, progress is the share of its deliverables that are built and tested. Each stage leaves something concrete behind: a test that passes, a page you can play, a number measured on real OBS. This page is updated at every step. Last updated December 26, 2026, 12:58 ET.</p>
+    <p class="lede">A measured percentage, not a vibe. Each of the 14 stages is worth the same; inside a stage, progress is the share of its deliverables that are built and tested. Each stage leaves something concrete behind: a test that passes, a page you can play, a number measured on real OBS. This page is updated at every step. Last updated December 26, 2026, 15:05 ET.</p>
   </div>
 </section>
 
@@ -251,6 +251,7 @@
       <p>Everything the engine does goes into an append-only journal: one line per event, nothing secret in it, and a line torn in half by a crash is skipped when the journal is read. Ticket deadlines run on the engine’s clock: when nobody answers in time, the triage model picks among the ticket’s own safe options (or the documented safest default is used), and a person’s answer — the first one wins, from configured people and roles only — is carried out; saying “load OBS again” on the reload question really does reload it.</p>
       <p>The warm standby is wired in: when the guard opens a rescue, the standby goes on air with the BRB card; when the main OBS is loaded again and wants to go live, the engine holds it back until the standby has stopped and released the stream key — Twitch takes one connection per key — and only then starts the stream. The guardian also runs on every poll of OBS’s counters, and its skip and congestion numbers become the features the triage model reasons from.</p>
       <p>Four drills run against a fake OBS over a real WebSocket with a scripted PC host: a crash ends with the scene, mutes and offsets restored and the stream back on air; a ticket nobody answers is decided by the triage model (three matching cases, confidence 1.0) or falls to its safest default when there are no cases; a person’s “reload again” brings OBS back; and the standby takes over and hands back without the two OBSs ever streaming at the same time. 327 tests pass across the workspace. Next: Stage 12 — the engine’s real PC host and the real crash drills on your PC.</p>
+      <p>Since then: the engine’s real PC side is written too. The PC host saves crash evidence into a reports folder, ends OBS by force, clears crash markers with a backup first, relaunches OBS and runs the warm standby OBS; the driver loop owns the live OBS connections — it polls OBS’s counters and stream state several times a second, feeds them to the engine, puts the scene and offsets back and starts the stream again, and keeps its own link to the standby OBS. Both pass their tests against the fake OBS with a scripted process table (338 tests across the workspace). The percentage stays 69% until the crash drills run on real OBS on Chris’s PC.</p>
     </details>
     <details class="faq">
       <summary>December 26, 2026 — PC watcher written: notices OBS crash, freeze or vanish, saves the evidence, brings it back (62% built)</summary>
@@ -312,7 +313,7 @@
       <summary>December 26, 2026 — Testing standard set at partner quality</summary>
       <p>Tuning and acceptance runs are done at 1440p60, 9,000 kbps with Enhanced Broadcasting on — not only at 720p — with routine tests on a separate account and true broadcasts only when a specific test requires one.</p>
     </details>
-    <p class="chart-foot">Next update: as Stage 12 (real crash drills — the engine’s real PC host and the drill runs on Chris’s PC) takes shape — or sooner if the first live readout from real OBS changes a number.</p>
+    <p class="chart-foot">Next update: as Stage 12 (real crash drills — the drill harness and the crash runs on Chris’s PC) takes shape — or sooner if the first live readout from real OBS changes a number.</p>
   </div>
 </section>
 </main>
