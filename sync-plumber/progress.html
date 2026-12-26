@@ -37,7 +37,7 @@
   <div class="wrap">
     <span class="eyebrow">Progress</span>
     <h1>The parts are written.<br><span class="grad">Now they get joined.</span></h1>
-    <p class="lede">Sync Plumber is not ready to use. A part only counts as finished when it is written, joined up inside the running app, and proven on the real thing. Last updated <!-- sp:when -->December 26, 2026, 17:44 ET<!-- /sp:when -->.</p>
+    <p class="lede">Sync Plumber is not ready to use. A part only counts as finished when it is written, joined up inside the running app, and proven on the real thing. Last updated <!-- sp:when -->December 26, 2026, 18:04 ET<!-- /sp:when -->.</p>
   </div>
 </section>
 
@@ -47,7 +47,7 @@
       <!-- sp:top -->
       <div class="progress-top">
         <div class="big">46<small>% built · 2 of 14 stages finished</small></div>
-        <p>One program now runs most of the parts together, and it has recovered a real OBS on a test machine. It also puts the be-right-back card into OBS. The standby OBS is next. It is not ready to use. <span class="muted">Last updated December 26, 2026, 17:44 ET.</span></p>
+        <p>One program now runs most of the parts together, and it has recovered a real OBS on a test machine. It also puts the be-right-back card into OBS. The standby OBS is next. It is not ready to use. <span class="muted">Last updated December 26, 2026, 18:04 ET.</span></p>
       </div>
       <!-- /sp:top -->
       <!-- sp:table -->
@@ -71,7 +71,9 @@
         <li class="done"><b>Done</b><span>A real overload: the cause named, and the stream moved to the Safe scene</span></li>
         <li class="done"><b>Done</b><span>OBS's remote control being off can no longer pass for a freeze; all 365 tests pass on Windows</span></li>
         <li class="done"><b>Done</b><span>The be-right-back card, put into a real OBS by the program and drawn right at every size</span></li>
-        <li class="now"><b>Now</b><span>The standby OBS, and a drill with two real OBSs</span></li>
+        <li class="done"><b>Done</b><span>The standby's rules put right: handing back no longer ends the broadcast</span></li>
+        <li class="now"><b>Now</b><span>The standby OBS set up by the program, with the card in it</span></li>
+        <li class="later"><b>Next</b><span>A drill with two real OBSs, one unbroken broadcast</span></li>
         <li class="later"><b>Next</b><span>Help tickets, Discord and the triage model in the program</span></li>
         <li class="later"><b>Next</b><span>The clap test for audio sync, from a recording</span></li>
         <li class="later"><b>Next</b><span>The window</span></li>
@@ -81,7 +83,7 @@
     </div>
 
     <div class="stats mt-32">
-      <div class="stat"><b>369</b><span>automatic tests pass, most of them against a pretend OBS</span></div>
+      <div class="stat"><b>371</b><span>automatic tests pass, most of them against a pretend OBS</span></div>
       <div class="stat"><b>10,000</b><span>simulated disasters passed with every safety rule intact</span></div>
       <div class="stat"><b>70 of 70</b><span>crash drills handled right on a real OBS, on a Linux test machine</span></div>
       <div class="stat"><b>0.1 ms</b><span>for a real OBS to answer one question about its health, measured on a Linux test machine</span></div>
@@ -266,6 +268,15 @@
       <h2 class="section-title">Latest first.</h2>
     </div>
     <details class="faq" open>
+      <summary>December 26, 2026 — The standby hands back without ending the broadcast</summary>
+      <p>The flaw from the last update is fixed. When the main OBS is ready again, the standby now drops off the air the way a crash does, so the streaming service keeps the broadcast open for the main OBS to pick up.</p>
+      <ul>
+        <li><strong>The main OBS gets the first chance.</strong> The standby waits 12 seconds after a drop. If the main OBS is back by then, viewers never need the card.</li>
+        <li><strong>A pause on the way back too.</strong> The main OBS waits for the same safe gap after the standby leaves.</li>
+      </ul>
+      <p>These waits are starting values. They still have to be tried on the real service. Now being worked on: the program setting up the standby by itself, then a drill with two real OBSs.</p>
+    </details>
+    <details class="faq">
       <summary>December 26, 2026 — A flaw found in the standby plan</summary>
       <p>When the main OBS is back, the standby has to leave the air. The plan did that with a normal stop. A normal stop tells the streaming service goodbye, and that ends the broadcast: the standby would have saved the stream and then ended it.</p>
       <p>It was found before the standby went into the program. The handover is being changed, and a drill with two real OBSs has to show one unbroken broadcast before this part counts as joined up.</p>
