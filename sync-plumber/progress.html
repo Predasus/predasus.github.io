@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#05070b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Progress — Sync Plumber">
-<meta property="og:description" content="36% built: rescue rules done; the OBS link, the Get ready audit, the performance guardian with the scene complexity warning, audio sync and the BRB builder written and tested offline. Stage 7, the BRB standby, is next.">
+<meta property="og:description" content="42% built: rescue rules done; the OBS link, the Get ready audit, the performance guardian with the scene complexity warning, audio sync, the BRB builder and the warm standby rules written and tested offline. Stage 8, help tickets through Discord, is next.">
 <meta property="og:url" content="https://predasus.github.io/sync-plumber/progress.html">
 <meta property="og:image" content="https://predasus.github.io/sync-plumber/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -36,8 +36,8 @@
 <section class="inner-hero">
   <div class="wrap">
     <span class="eyebrow">Progress</span>
-    <h1>Stage 1 of 14 complete.<br><span class="grad">Five more in code. Stage 7 next.</span></h1>
-    <p class="lede">A measured percentage, not a vibe. Each of the 14 stages is worth the same; inside a stage, progress is the share of its deliverables that are built and tested. Each stage leaves something concrete behind: a test that passes, a page you can play, a number measured on real OBS. This page is updated at every step. Last updated December 26, 2026, 12:25 ET.</p>
+    <h1>Stage 1 of 14 complete.<br><span class="grad">Six more in code. Stage 8 next.</span></h1>
+    <p class="lede">A measured percentage, not a vibe. Each of the 14 stages is worth the same; inside a stage, progress is the share of its deliverables that are built and tested. Each stage leaves something concrete behind: a test that passes, a page you can play, a number measured on real OBS. This page is updated at every step. Last updated December 26, 2026, 12:30 ET.</p>
   </div>
 </section>
 
@@ -45,16 +45,16 @@
   <div class="wrap">
     <div class="progress-card">
       <div class="progress-top">
-        <div class="big">36<small>% built · 1 of 14 stages complete</small></div>
-        <p>Stage 1 — rescue decision logic — <span style="color:#8ff0c0;font-weight:600">done</span>. Stages 2, 3, 4, 5 and 6 — the OBS link and telemetry, the Get ready audit with its pre-live scene check, the performance guardian with the scene complexity warning, audio sync (pause-only apply, session lock, the clap test), and the BRB builder (your own logo with hands over its face on a “Technical difficulties” card) — <span style="color:#9fe0ff;font-weight:600">written and tested offline</span>; their live checks wait for real OBS. Stage 7, the BRB standby, is next.</p>
+        <div class="big">42<small>% built · 1 of 14 stages complete</small></div>
+        <p>Stage 1 — rescue decision logic — <span style="color:#8ff0c0;font-weight:600">done</span>. Stages 2 to 7 — the OBS link and telemetry, the Get ready audit with its pre-live scene check, the performance guardian with the scene complexity warning, audio sync (pause-only apply, session lock, the clap test), the BRB builder (your own logo with hands over its face on a “Technical difficulties” card), and the BRB standby (a warm second, portable OBS that shows that card inside Twitch's 90-second hold, never streams while the main OBS is live, and stops before the main OBS goes live again) — <span style="color:#9fe0ff;font-weight:600">written and tested offline</span>; their live checks wait for real OBS and, for the standby, Twitch. Stage 8, help tickets through Discord, is next.</p>
       </div>
-      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stages 2 to 6 code done, stages 7 to 14 not started.">
-        <span class="seg done"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span>
+      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stages 2 to 7 code done, stages 8 to 14 not started.">
+        <span class="seg done"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span>
       </div>
       <div class="phases">
         <div class="phase"><b>Foundation · 1 of 1</b><span>Stage 1 · rescue rules</span></div>
         <div class="phase"><b>Sync guardian · 4 of 4 in code</b><span>Stages 2–5</span></div>
-        <div class="phase"><b>Resilience &amp; help · 1 of 4 in code</b><span>Stages 6–9</span></div>
+        <div class="phase"><b>Resilience &amp; help · 2 of 4 in code</b><span>Stages 6–9</span></div>
         <div class="phase"><b>Ship · 0 of 5</b><span>Stages 10–14</span></div>
       </div>
     </div>
@@ -131,13 +131,13 @@
         <span class="pill accent">Code done · waits for OBS</span>
       </article>
 
-      <article class="stage-row">
+      <article class="stage-row next">
         <div class="num">07</div>
         <div>
           <h3>BRB standby</h3>
-          <p>A BRB scene inside the main OBS for instant switching, plus a warm second portable OBS started at Get ready. It streams only when the main OBS is lost, shows the BRB inside Twitch's hold, then hands back to the main OBS. Tested against a partner-quality stream (1440p60, 9,000 kbps, Enhanced Broadcasting on).</p>
+          <p>A BRB scene inside the main OBS for instant switching, plus a warm second portable OBS started at Get ready. It streams only when the main OBS is lost, shows the BRB inside Twitch's hold, then hands back to the main OBS. Tested against a partner-quality stream (1440p60, 9,000 kbps, Enhanced Broadcasting on). <strong style="color:#c8d1e0">Done in code:</strong> the standby's rules (never while the main OBS is live, never after Stop Streaming, only inside Twitch's 90-second hold; the standby stops and is seen off air before the main OBS is released; practice mode only talks) and the launch of the warm portable OBS with its own folder, profile, collection and WebSocket port. 23 rule tests and 6 launch tests, plus 2 tests that drive a fake OBS as the standby: takeover, handover, and staying idle after Stop Streaming. The live kill-OBS test on Twitch is the one check left.</p>
         </div>
-        <span class="pill">Planned</span>
+        <span class="pill accent">Code done · waits for Twitch</span>
       </article>
 
       <article class="stage-row">
@@ -245,6 +245,10 @@
       <h2 class="section-title">Latest first.</h2>
     </div>
     <details class="faq" open>
+      <summary>December 26, 2026 — BRB standby written and tested against a fake OBS (42% built)</summary>
+      <p>Stage 7 is in code. The standby is a second, portable OBS with its own folder, profile, collection, WebSocket port and the BRB scene, started warm and idle at Get ready. Its rules: it never streams while the main OBS is live; it never streams after Stop Streaming; it only takes over a drop that is still inside Twitch's 90-second hold. When the main OBS fails, the standby goes on air with the BRB card; when the main OBS is ready again, the standby is told to stop, is seen off air, and only then is the main OBS released to go live — so the two never share one stream key. Retries are bounded, a standby that drops off the air is put back once, and practice mode only talks. The launch command uses OBS's own flags: --multi, --portable, --minimize-to-tray, its own --profile, --collection and --scene, and its own --websocket_port; passwords and the stream key never appear on the command line. 29 new tests cover the rules and the launch, and two more drive a fake OBS as the standby. What is left: the live kill-OBS test on Twitch, and wiring it into the engine. Next: Stage 8, help tickets through Discord.</p>
+    </details>
+    <details class="faq">
       <summary>December 26, 2026 — BRB builder written and tested: the “technical difficulties” card (36% built)</summary>
       <p>Stage 6 is in code. The first card is built: your own logo as the character, two original cartoon hands over its face, on a dark “Technical difficulties” card with a headline, a cyan rule and a subline — a parody that copies none of Twitch's artwork, fonts or logo. Around it: text and placement (centre, lower third, top), gradient, solid, logo-pattern and image backgrounds, and credited icons. Exports: a self-contained HTML page for an OBS browser source (no scripts, no network, CSS-only motion that is off under reduced motion), a still, a folder with credits and the spec so anyone can keep or re-edit the card, and the FFmpeg command for a 2-second-keyframe loop — checked with real FFmpeg at 10 s of 2560×1440, 60 fps with keyframes at 0, 2, 4, 6 and 8 s. 37 tests cover the builder; the rest of the suite still passes. What is left for this stage: loading the page as a real OBS browser source. Next: Stage 7, the BRB standby.</p>
     </details>
@@ -288,7 +292,7 @@
       <summary>December 26, 2026 — Testing standard set at partner quality</summary>
       <p>Tuning and acceptance runs are done at 1440p60, 9,000 kbps with Enhanced Broadcasting on — not only at 720p — with routine tests on a separate account and true broadcasts only when a specific test requires one.</p>
     </details>
-    <p class="chart-foot">Next update: as Stage 7 (BRB standby) takes shape — the standby rules and the warm second OBS — or sooner if the first live readout from real OBS changes a number.</p>
+    <p class="chart-foot">Next update: as Stage 8 (help tickets through Discord) takes shape — the ticket lifecycle, redaction, and offline-tested Discord messages — or sooner if the first live readout from real OBS changes a number.</p>
   </div>
 </section>
 </main>
