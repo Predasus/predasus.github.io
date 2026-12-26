@@ -436,21 +436,21 @@
     <div class="section-head">
       <span class="eyebrow">Progress</span>
       <h2 class="section-title">Built in the open, stage by stage.</h2>
-      <p class="lede">Fourteen stages, each leaving something real to look at. Stage 1 — the rescue decision logic — is done and tested against a simulated OBS. Stages 2 to 8 — the OBS link and telemetry, the Get ready audit with its pre-live scene check, the performance guardian with the scene complexity warning, audio sync (pause-only apply, session lock, the clap test), the BRB builder with its “technical difficulties” card, the warm standby OBS that shows that card inside Twitch's hold, and help tickets through Discord (a redacted ticket board with deadlines, and an offline-tested Discord bot) — are written and tested offline; their live checks wait for real OBS and Twitch, and tickets wait for your Discord set-up. Stage 9, the triage model, is next. The percentage below is worked out from the deliverables in each stage and updated at every step.</p>
+      <p class="lede">Fourteen stages, each leaving something real to look at. Stage 1 — the rescue decision logic — is done and tested against a simulated OBS. Stages 2 to 9 — the OBS link and telemetry, the Get ready audit with its pre-live scene check, the performance guardian with the scene complexity warning, audio sync (pause-only apply, session lock, the clap test), the BRB builder with its “technical difficulties” card, the warm standby OBS that shows that card inside Twitch's hold, help tickets through Discord (a redacted ticket board with deadlines, and an offline-tested Discord bot), and the triage model (a small case-based reasoner that picks only among a ticket's safe options when nobody answers, and falls back to the safest default) — are written and tested offline; their live checks wait for real OBS and Twitch, and tickets wait for your Discord set-up. Stage 10, the PC watcher, is next. The percentage below is worked out from the deliverables in each stage and updated at every step.</p>
     </div>
 
     <div class="progress-card">
       <div class="progress-top">
-        <div class="big">48<small>% built · 1 of 14 stages complete</small></div>
-        <p>Stage 1 done · Stages 2 to 8 written and tested offline · Stage 9 next: the triage model. <span class="muted">Last updated December 26, 2026, 12:42 ET.</span></p>
+        <div class="big">55<small>% built · 1 of 14 stages complete</small></div>
+        <p>Stage 1 done · Stages 2 to 9 written and tested offline · Stage 10 next: the PC watcher. <span class="muted">Last updated December 26, 2026, 12:45 ET.</span></p>
       </div>
-      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stages 2 to 8 code done, stages 9 to 14 not started.">
-        <span class="seg done"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span>
+      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stages 2 to 9 code done, stages 10 to 14 not started.">
+        <span class="seg done"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span>
       </div>
       <div class="phases">
         <div class="phase"><b>Foundation · 1 of 1</b><span>Stage 1 · rescue rules</span></div>
         <div class="phase"><b>Sync guardian · 4 of 4 in code</b><span>Stages 2–5</span></div>
-        <div class="phase"><b>Resilience &amp; help · 3 of 4 in code</b><span>Stages 6–9</span></div>
+        <div class="phase"><b>Resilience &amp; help · 4 of 4 in code</b><span>Stages 6–9</span></div>
         <div class="phase"><b>Ship · 0 of 5</b><span>Stages 10–14</span></div>
       </div>
       <div class="stage-chips" aria-label="Stage statuses">
@@ -462,8 +462,8 @@
         <span class="chip next">06 BRB builder · code done</span>
         <span class="chip next">07 BRB standby · code done</span>
         <span class="chip next">08 Tickets &amp; Discord · code done</span>
-        <span class="chip next">09 Triage model · now</span>
-        <span class="chip">10 PC watcher</span>
+        <span class="chip next">09 Triage model · code done</span>
+        <span class="chip next">10 PC watcher · now</span>
         <span class="chip">11 Engine &amp; handover</span>
         <span class="chip">12 Crash drills</span>
         <span class="chip">13 Window</span>
@@ -485,7 +485,7 @@
     </div>
     <details class="faq" open>
       <summary>Is Sync Plumber available yet?</summary>
-      <p>No. It is in development for one streaming channel, not for sale, and there is nothing to download yet. Stage 1 of 14 is complete and Stages 2 to 7 are code done, waiting on checks against real OBS and Twitch, and tickets on your Discord set-up; the progress page is the place to see what has actually been built and tested.</p>
+      <p>No. It is in development for one streaming channel, not for sale, and there is nothing to download yet. Stage 1 of 14 is complete and Stages 2 to 9 are code done, waiting on checks against real OBS and Twitch, and tickets on your Discord set-up; the progress page is the place to see what has actually been built and tested.</p>
     </details>
     <details class="faq">
       <summary>Does it replace OBS?</summary>
