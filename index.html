@@ -3,26 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Predasus</title>
-<meta name="description" content="Apps made by Predasus.">
+<title>Predasus — software for one streaming channel</title>
+<meta name="description" content="Apps made by Predasus: Sync Plumber, a companion for OBS Studio, and MiniJumper, which turns a Twitch stream into finished videos.">
+<meta name="theme-color" content="#05070b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Predasus">
+<meta property="og:description" content="Sync Plumber and MiniJumper: Windows tools built for one streaming channel.">
+<meta property="og:url" content="https://predasus.github.io/">
+<meta property="og:image" content="https://predasus.github.io/sync-plumber/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="sync-plumber/icon.png">
 <style>
-:root { color-scheme: dark; }
-* { box-sizing: border-box; }
-body { margin: 0; background: #12141a; color: #e6e8ee; font: 18px/1.6 "Segoe UI", system-ui, sans-serif; }
-.page { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
-h1 { font-size: 38px; line-height: 1.15; margin: 0 0 12px; }
-h2 { font-size: 23px; margin: 36px 0 8px; }
-p { margin: 0 0 14px; }
-a { color: #7cc4ff; }
-.lead { font-size: 21px; color: #c3c8d4; }
+:root{color-scheme:dark;--bg:#05070b;--text:#f5f7fb;--soft:#c8d1e0;--muted:#93a0b4;--faint:#6f7c91;--line:rgba(255,255,255,.09);--accent:#49c6ff;--font:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI Variable Display","Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+header{position:relative;overflow:hidden;padding:clamp(76px,12vw,140px) 0 clamp(36px,5vw,56px);text-align:center}
+header::before{content:"";position:absolute;inset:-40% -10% auto;height:700px;pointer-events:none;background:radial-gradient(44% 46% at 50% 40%,rgba(73,198,255,.15),transparent 70%),radial-gradient(32% 36% at 78% 12%,rgba(91,140,255,.12),transparent 70%)}
+header .wrap{position:relative}
+.eyebrow{display:inline-block;font-size:12.5px;font-weight:650;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(48px,8vw,92px);line-height:.98;letter-spacing:-.045em;margin:14px 0 0;font-weight:700}
+.grad{background:linear-gradient(92deg,#9fe6ff 0%,#6ea2ff 48%,#c4a8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{max-width:600px;margin:22px auto 0;font-size:clamp(18px,2.1vw,22px);line-height:1.45;color:var(--muted);letter-spacing:-.01em}
+main{padding:clamp(30px,5vw,54px) 0 clamp(60px,8vw,100px)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{display:block;padding:30px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));color:var(--text);transition:border-color .15s ease,transform .15s ease}
+.card:hover{text-decoration:none;border-color:rgba(255,255,255,.24);transform:translateY(-2px)}
+.card img{width:72px;height:72px;border-radius:18px;display:block;margin-bottom:22px}
+.card h2{font-size:26px;letter-spacing:-.025em;margin:0 0 8px;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.58}
+.card .go{display:inline-flex;align-items:center;gap:6px;margin-top:20px;font-size:14.5px;font-weight:650;color:#9fe0ff}
+.pill{display:inline-flex;align-items:center;gap:7px;margin-bottom:16px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:12px;font-weight:600;color:var(--muted)}
+.pill .dot{width:7px;height:7px;border-radius:50%;background:#32d583;box-shadow:0 0 8px #32d583}
+.pill.ok{color:#8ff0c0;border-color:rgba(50,213,131,.3);background:rgba(50,213,131,.08)}
+footer{border-top:1px solid var(--line);padding:34px 0 56px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+footer nav{display:flex;flex-wrap:wrap;gap:20px}
+footer a{color:var(--soft)}
+.small{font-size:12.5px;color:var(--faint)}
+@media(max-width:760px){.cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
-<body><div class="page">
-<h1>Predasus</h1>
-<p class="lead">Apps made and used by one streaming channel.</p>
-<h2><a href="minijumper/">MiniJumper</a></h2>
-<p>A Windows program that turns a Twitch stream into a finished video and Shorts, on your own PC.</p>
-<h2><a href="sync-plumber/">Sync Plumber</a></h2>
-<p>A Windows program that sits beside OBS, keeps your sources in sync, guards how OBS performs and brings your stream back with a be-right-back screen when OBS crashes, on your own PC. Still in development.</p>
-</div></body>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="eyebrow">Predasus</span>
+    <h1>Software for one<br><span class="grad">streaming channel.</span></h1>
+    <p class="sub">Two Windows tools: one keeps your OBS stream in sync and on the air, the other turns the stream into finished videos.</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="cards">
+      <a class="card" href="sync-plumber/">
+        <span class="pill"><span class="dot"></span>In development · Stage 1 of 14</span>
+        <img src="sync-plumber/icon.png" width="256" height="256" alt="Sync Plumber icon: a sledgehammer pressing a band aid onto the OBS Studio logo, with wavy lines on the left and straight lines on the right.">
+        <h2>Sync Plumber</h2>
+        <p>A quiet companion for OBS Studio: keeps every source in sync at low latency, guards render, encoder and network performance, sets audio up right, and keeps the stream on air with a be-right-back standby when OBS fails.</p>
+        <span class="go">Explore Sync Plumber →</span>
+      </a>
+      <a class="card" href="minijumper/">
+        <img src="minijumper/icon.png" width="256" height="256" alt="MiniJumper icon.">
+        <h2>MiniJumper</h2>
+        <p>Turns a recording of a Twitch stream into a finished video or upright clips for Shorts, on your own PC. Built and used by the same streaming channel.</p>
+        <span class="go">Explore MiniJumper →</span>
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="small">© 2026 Predasus · Independent projects, not affiliated with OBS Project or Twitch.</span>
+    <nav aria-label="Footer">
+      <a href="sync-plumber/">Sync Plumber</a>
+      <a href="sync-plumber/progress.html">Progress</a>
+      <a href="sync-plumber/privacy.html">Privacy</a>
+      <a href="sync-plumber/terms.html">Terms</a>
+      <a href="https://github.com/Predasus/predasus.github.io/issues" rel="noopener">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
 </html>

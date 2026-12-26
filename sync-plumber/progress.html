@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progress — Sync Plumber</title>
+<meta name="description" content="Sync Plumber's progress, stage by stage: what is built, what is tested, what is next, and what is still only a plan.">
+<meta name="theme-color" content="#05070b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Progress — Sync Plumber">
+<meta property="og:description" content="Stage 1 of 14 complete: rescue decision logic tested against 10,000 simulated disasters. Stage 2, the OBS link and telemetry, is next.">
+<meta property="og:url" content="https://predasus.github.io/sync-plumber/progress.html">
+<meta property="og:image" content="https://predasus.github.io/sync-plumber/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="./"><img src="icon.png" alt="">Sync Plumber</a>
+    <nav class="nav-links" aria-label="Site">
+      <a href="index.html#sync">Sync</a>
+      <a href="index.html#guardian">Guardian</a>
+      <a href="index.html#recovery">Recovery</a>
+      <a href="index.html#accessibility">Accessibility</a>
+      <a href="progress.html" aria-current="page">Progress</a>
+    </nav>
+    <a class="nav-cta" href="replays.html">Watch replays</a>
+  </div>
+</header>
+
+<main>
+<section class="inner-hero">
+  <div class="wrap">
+    <span class="eyebrow">Progress</span>
+    <h1>Stage 1 of 14.<br><span class="grad">One piece real. Thirteen to go.</span></h1>
+    <p class="lede">No vague percentages. Each stage leaves something concrete behind: a test that passes, a page you can play, a number measured on real OBS. This page is updated when a stage starts and when it finishes. Last updated December 26, 2026.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:24px">
+  <div class="wrap">
+    <div class="progress-card">
+      <div class="progress-top">
+        <div class="big">1<small> / 14 stages</small></div>
+        <p>Stage 1 — rescue decision logic — <span style="color:#8ff0c0;font-weight:600">done</span>. Stage 2 — OBS link and telemetry — <span style="color:#9fe0ff;font-weight:600">next</span>.</p>
+      </div>
+      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stage 2 next, stages 3 to 14 not started.">
+        <span class="seg done"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span>
+      </div>
+      <div class="phases">
+        <div class="phase"><b>Foundation · 1 of 1</b><span>Stage 1 · rescue rules</span></div>
+        <div class="phase"><b>Sync guardian · 0 of 4</b><span>Stages 2–5</span></div>
+        <div class="phase"><b>Resilience &amp; help · 0 of 4</b><span>Stages 6–9</span></div>
+        <div class="phase"><b>Ship · 0 of 5</b><span>Stages 10–14</span></div>
+      </div>
+    </div>
+
+    <div class="stats mt-32">
+      <div class="stat"><b>1 <em>/ 14</em></b><span>stages complete</span></div>
+      <div class="stat"><b>10,000</b><span>simulated disasters passed with every safety rule intact</span></div>
+      <div class="stat"><b>2,005</b><span>colour checks pass · 0 fail · 4 flagged tritan warnings</span></div>
+      <div class="stat"><b>0</b><span>connections to real OBS so far — Stage 2 is the first</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section band" id="stages">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">The 14 stages</span>
+      <h2 class="section-title">What gets built, in order.</h2>
+      <p class="lede">Ordered around the prime directive: sync and the performance guardian first; rescue and the be-right-back standby as the last line of protection.</p>
+    </div>
+
+    <div class="stage-list">
+      <article class="stage-row done">
+        <div class="num">01</div>
+        <div>
+          <h3>Rescue rules — the brain</h3>
+          <p>The decisions for OBS crashing, closing unexpectedly, freezing, failing to load and losing its stream; every timing in one settings file; a pretend Twitch to test against. <strong style="color:#c8d1e0">Done:</strong> eight recovery replays and 10,000 random simulated disasters, with every safety rule checked on every action. <a href="replays.html">Watch the eight replays →</a></p>
+        </div>
+        <span class="pill ok">Done · Dec 26</span>
+      </article>
+
+      <article class="stage-row next">
+        <div class="num">02</div>
+        <div>
+          <h3>OBS link and telemetry</h3>
+          <p>Connect to OBS's built-in WebSocket, subscribe to events, poll <code>GetStats</code> and <code>GetStreamStatus</code> on a fast tick, and snapshot every input, filter, sync offset, scene and output. Follow a stream, start one, and tell a person's Stop Streaming from a failure. <strong style="color:#c8d1e0">Done when:</strong> against real OBS on Windows it reads stats several times a second with measured round-trip and reaction times.</p>
+        </div>
+        <span class="pill accent">Next</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">03</div>
+        <div>
+          <h3>Get ready and sync audit</h3>
+          <p>One button checks the setup before you go live: profile, scenes and sources alive, video settings, 48 kHz and devices, tracks, mutes and monitoring, saved sync offsets per device, encoder, BRB scene and standby. Safe fixes are applied; the rest is reported as pass, fixed or needs you.</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">04</div>
+        <div>
+          <h3>The guardian's diagnosis</h3>
+          <p>Classify trouble from OBS's counters into render-bound, encoder-bound or network-bound; detect spikes from poll-to-poll differences; climb the action ladder from report to pre-live fix, armed bounded live action, ask, and rescue. Never stops the stream normally. <strong style="color:#c8d1e0">Done when:</strong> in practice mode it names the right cause on a real overload.</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">05</div>
+        <div>
+          <h3>Audio sync and setup</h3>
+          <p>A saved offset table per device; apply only on a pause (write ±1 ms, then the target — a real OBS bench finding); verify with a short test recording; lock for the session; watch for device, rate or offset changes; check Low Latency Audio Buffering. <strong style="color:#c8d1e0">Done when:</strong> the guided check aligns a real mic and camera and the recording proves it.</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">06</div>
+        <div>
+          <h3>BRB builder</h3>
+          <p>First template: the “technical difficulties” hands-over-face parody, using the streamer's own logo. Then text and placement, gradients, logo-derived patterns and a credited icon and meme library. Exports a browser-source HTML page, a PNG still and a pre-encoded loop.</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">07</div>
+        <div>
+          <h3>BRB standby</h3>
+          <p>A BRB scene inside the main OBS for instant switching, plus a warm second portable OBS started at Get ready. It streams only when the main OBS is lost, shows the BRB inside Twitch's hold, then hands back to the main OBS. Tested against a partner-quality stream (1440p60, 9,000 kbps, Enhanced Broadcasting on).</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">08</div>
+        <div>
+          <h3>Tickets and Discord help</h3>
+          <p>A ticket opens from a question the app should not decide alone. A Discord bot posts it to a private channel, pings you, Aegis and the mods, and lists the safe choices as buttons; answers are accepted only from configured people. Stream keys, passwords and tokens are redacted before anything is stored or sent.</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">09</div>
+        <div>
+          <h3>Triage model</h3>
+          <p>A small, local, explainable case-based reasoner trained on cases you provide. When nobody answers a ticket in time, it picks only among the safe options already on that ticket, shows its nearest cases and confidence, and falls back to the documented safest default below the threshold. It never overrides the hard safety rules.</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">10</div>
+        <div>
+          <h3>PC watcher</h3>
+          <p>Notice a crash, a freeze or OBS vanishing; save the logs and crash report; end OBS by force; clear the crash marker; apply quick fixes with a backup; open OBS again. Quick fixes never disable DistroAV, OBS Teleport, OBS NDI or OBS's remote control.</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">11</div>
+        <div>
+          <h3>Engine and handover</h3>
+          <p>Join the parts, keep a journal, restore the scene, mutes and sync offsets, feed ticket deadlines, stand the standby down, and hand the stream back to the main OBS once the safe gap has passed. Runs without the window, so a headless build stays possible later.</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">12</div>
+        <div>
+          <h3>Real crash drills</h3>
+          <p>Crashes, freezes and closes run over and over against real OBS on Windows, ending with partner-quality runs at 1440p60, 9,000 kbps with Enhanced Broadcasting on. <strong style="color:#c8d1e0">Done when:</strong> there is a results table of time to BRB, time back on air, one stream or a new one, and logs saved.</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">13</div>
+        <div>
+          <h3>The window</h3>
+          <p>The desktop app built from the locked OBS Dark design system: full menus, Scenes/Sources/Controls/Activity docks, settings sections tuned to the real settings file, the Theme &amp; accessibility window, and the new Sync dashboard, Get ready, BRB builder, Standby and Tickets panes.</p>
+          <p><strong style="color:#c8d1e0">Already designed:</strong> OBS Dark tokens, style guide, clickable OBS-style mockup and Theme &amp; accessibility window (December 26, 2026). The app itself is not started.</p>
+        </div>
+        <span class="pill warn">Design preview</span>
+      </article>
+
+      <article class="stage-row">
+        <div class="num">14</div>
+        <div>
+          <h3>Windows build</h3>
+          <p>The whole thing as one program, starting in practice mode: it watches a real stream on the streaming PC and reports correctly without touching anything, then with arming.</p>
+        </div>
+        <span class="pill">Planned</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="proven">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What is proven so far</span>
+      <h2 class="section-title">Claims come with evidence.</h2>
+      <p class="lede">Everything else on this site is a plan and is labelled as one. These are the things that have actually been run.</p>
+    </div>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>10,000 random disasters</h3>
+        <p>Random failures are played against the rescue decision code and the safety rules are checked on every single action: never raid, never say goodbye, never return sooner than the safe gap, never revive a stream you ended yourself, and never go live before the scene and mutes are back.</p>
+        <p>All 10,000 pass.</p>
+      </article>
+      <article class="card">
+        <h3>Eight recovery replays</h3>
+        <p>The real decision code against a simulated OBS and simulated Twitch, replayed second by second: crashes, freezes, repeated crashes, a slow load, encoder failure, an internet drop, and Stop Streaming. <a href="replays.html">Open the replays →</a></p>
+      </article>
+      <article class="card">
+        <h3>Real OBS 33.0.3 on a Linux test bench</h3>
+        <p>Findings that changed the design: Stop Streaming sends a goodbye while a force close does not; a crashed OBS waits on a “Crash Detected” question until the marker is cleared; a source's first sync change is ignored and 1 ms nudges clicked at all 23 steps.</p>
+        <p>Not yet tried on Windows or with live scenes.</p>
+      </article>
+      <article class="card">
+        <h3>Colour, checked against three models</h3>
+        <p>2,005 checks pass, 0 fail, 4 flagged tritan warnings. Every palette is tested with WCAG 2.2 contrast and CIEDE2000 separation under Machado 2009, Brettel 1997 and Viénot 1999. Simulation only — no colour-blind person has tried the interface yet.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section band" id="log">
+  <div class="wrap" style="max-width:860px">
+    <div class="section-head">
+      <span class="eyebrow">Update log</span>
+      <h2 class="section-title">Latest first.</h2>
+    </div>
+    <details class="faq" open>
+      <summary>December 26, 2026 — Stage 1 complete: the rescue decision logic</summary>
+      <p>The rules for OBS crashing, freezing, failing to load or losing its stream are written and tested against a simulated OBS and Twitch. Eight recovery replays and 10,000 random disasters pass. This is the only stage complete; nothing connects to real OBS yet.</p>
+    </details>
+    <details class="faq">
+      <summary>December 26, 2026 — Interface design system and accessibility themes</summary>
+      <p>OBS Dark tokens, a style guide, a clickable OBS-style mockup with full menus and settings sections, and a Theme &amp; accessibility window: four skins, Beautiful mode and Colour-blind mode with three validated palettes.</p>
+    </details>
+    <details class="faq">
+      <summary>December 26, 2026 — The plan for the rest of the app</summary>
+      <p>Researched and written down: the sync and performance guardian design, a BRB builder with a “technical difficulties” hands-over-face template, a warm standby OBS, private Discord help tickets with a local triage model, and Twitch and Discord sign-in limited to what each feature needs.</p>
+    </details>
+    <details class="faq">
+      <summary>December 26, 2026 — Testing standard set at partner quality</summary>
+      <p>Tuning and acceptance runs are done at 1440p60, 9,000 kbps with Enhanced Broadcasting on — not only at 720p — with routine tests on a separate account and true broadcasts only when a specific test requires one.</p>
+    </details>
+    <p class="chart-foot">Next update: when Stage 2 (OBS link and telemetry) starts reporting real numbers from OBS on Windows.</p>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./"><img src="icon.png" alt="">Sync Plumber</a>
+        <p>A Windows companion for OBS Studio: sync, audio setup, a performance guardian, and a be-right-back standby when OBS fails. Built and used by one streaming channel.</p>
+        <p class="legal-meta">In development · Not for sale · No download yet</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html#sync">Sync</a></li>
+          <li><a href="index.html#guardian">Performance guardian</a></li>
+          <li><a href="index.html#recovery">Recovery</a></li>
+          <li><a href="index.html#accessibility">Accessibility</a></li>
+          <li><a href="progress.html">Progress</a></li>
+          <li><a href="replays.html">Recovery replays</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="terms.html">Terms of service</a></li>
+          <li><a href="https://github.com/Predasus/predasus.github.io/issues" rel="noopener">Contact on GitHub</a></li>
+          <li><a href="../">Predasus apps</a></li>
+        </ul>
+      </div>
+      <div class="credits">
+        <p><strong>Icon credits.</strong> The icon is a collage: the OBS Studio logo (<a href="https://commons.wikimedia.org/wiki/File:OBS_Studio_logo.png" rel="noopener">Hugh “Jim” Bailey / OBS Project</a>, GPL-2.0; a trademark of the OBS Project, used only to refer to OBS Studio — not endorsed by OBS), the band aid from <a href="https://commons.wikimedia.org/wiki/File:BandageWhiteBackground.jpg" rel="noopener">BandageWhiteBackground.jpg</a> by Raysonho @ Open Grid Scheduler / Grid Engine (CC0 1.0), and the sledgehammer from <a href="https://commons.wikimedia.org/wiki/File:Setzhammer.jpg" rel="noopener">Setzhammer.jpg</a> by Reiner Flassig (CC BY-SA 2.0 DE). The icon is shared under <a href="https://creativecommons.org/licenses/by-sa/2.0/de/deed.en" rel="noopener">CC BY-SA 2.0 DE</a>. Sync Plumber is an independent project, not affiliated with or endorsed by OBS Project or Twitch.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

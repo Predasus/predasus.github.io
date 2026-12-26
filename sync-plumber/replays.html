@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Sync Plumber · OBS recovery replays</title>
+<meta name="description" content="Eight simulated OBS failure scenarios, replayed from Sync Plumber's real rescue decision code.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;--panel:#0f5257;--deep:#0a3a3e;--edge:#1b6d72;--ink:#f3f7f2;--soft:#b9d6d3;--paper:#f6f4ea;--grid:#c9ddd6;--pen:#14282b;--live:#1f8a5b;--wait:#d99a1c;--bad:#c8372d;--tw:#7a3fd0;--off:#a9b5b0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--panel);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,button,.num,.lane b,output{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
+.wrap{max-width:1180px;margin:auto;padding:clamp(18px,3vw,40px) max(4vw,16px)}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0 0 6px;font-weight:700}
+.wrap>p{margin:0 0 22px;max-width:62ch;color:var(--soft)}.wrap>#end{margin:18px 0 0;font-size:18px;color:var(--ink);font-weight:600}
+#pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin-bottom:18px}
+#pick button{min-height:54px;padding:8px 14px;text-align:left;font-size:19px;font-weight:600;line-height:1.15;color:#14282b;background:linear-gradient(#efeee6,#cfd3ca);border:0;border-radius:5px;box-shadow:0 4px 0 #6f7f7b,0 6px 10px #0006;cursor:pointer}
+#pick button[aria-pressed=true]{background:linear-gradient(#ffd77a,#f0b63a);transform:translateY(3px);box-shadow:0 1px 0 #8a6415,0 2px 4px #0007}
+button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.unit{background:linear-gradient(#17636a,#0c4549);border:1px solid var(--edge);border-radius:12px;padding:clamp(12px,2vw,22px);box-shadow:inset 0 1px #ffffff30,0 14px 30px #0005}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;margin-bottom:14px}
+.now{font-size:clamp(20px,2.6vw,27px);line-height:1.2;font-weight:600;min-height:2.4em;display:flex;align-items:center}
+.clock{display:flex;gap:10px;align-items:center;background:#062528;border-radius:8px;padding:8px 14px;box-shadow:inset 0 2px 6px #000a}
+.clock .num{font-size:46px;line-height:1;font-weight:700;font-variant-numeric:tabular-nums;color:#ffd77a;min-width:2.1ch;text-align:right}
+.clock span{font-size:14px;line-height:1.2;color:var(--soft);max-width:9ch}
+.strip{position:relative;background:var(--paper);border-radius:4px;color:var(--pen);overflow:hidden;box-shadow:inset 0 0 0 1px #0003,inset 0 6px 12px #0002}
+.lane{position:relative;height:62px;border-bottom:1px solid var(--grid)}
+.lane b{position:absolute;left:10px;top:4px;font-size:16px;font-weight:600;z-index:2}
+.lane i{position:absolute;top:27px;height:25px;font:600 13px/25px Barlow,sans-serif;padding-left:6px;color:#fff;overflow:hidden;white-space:nowrap;border-right:1px solid var(--paper)}
+.axis{position:relative;height:30px;font-size:13px}.axis span{position:absolute;top:6px;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.v{position:absolute;top:0;bottom:0;width:1px;background:var(--grid)}
+#head{position:absolute;top:0;bottom:0;width:2px;background:var(--bad);z-index:4}
+#cover{position:absolute;top:0;bottom:30px;right:0;background:#f6f4eae8;z-index:3}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;margin-top:14px}
+.ctl button{min-width:92px;min-height:46px;font-size:20px;font-weight:700;color:#fff;background:linear-gradient(#d9483d,#a92a21);border:0;border-radius:6px;box-shadow:0 3px 0 #641610;cursor:pointer}
+.ctl button.alt{background:linear-gradient(#3b8288,#23646a);box-shadow:0 3px 0 #0b3337}
+input[type=range]{width:100%;height:44px;accent-color:#ffd77a;background:none}
+h2{font-size:24px;margin:26px 0 8px}
+ol{list-style:none;margin:0;padding:6px 0;background:var(--paper);color:var(--pen);border-radius:4px;min-height:300px}
+li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:10px;padding:7px 14px;border-bottom:1px dashed var(--grid)}
+li .num{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+li.do{font-weight:600}li.ask{background:#fff1c9}li.off{opacity:.28}
+small{display:block;margin-top:18px;font-size:14px;color:var(--soft);max-width:75ch}
+.back{margin:0 0 18px;font-size:15px;color:var(--soft)}.back a{color:#ffd77a;text-decoration:none;font-weight:600}.back span{opacity:.6;margin:0 4px}
+@media(max-width:560px){#pick{grid-template-columns:1fr 1fr}#pick button{font-size:17px}.top{grid-template-columns:1fr}.lane i{font-size:0}.lane i.w{font-size:13px}}
+</style></head><body><div class="wrap">
+<p class="back"><a href="https://predasus.github.io/sync-plumber/">Sync Plumber</a> <span>/</span> Recovery replays</p>
+<h1>What Sync Plumber does when OBS fails</h1>
+<p>Pick a disaster and press Play. These come from the app's real decision code, running against a simulated OBS and Twitch.</p>
+<div id="pick"></div>
+<div class="unit">
+ <div class="top"><div class="now num" id="now" aria-live="polite"></div>
+ <div class="clock"><div class="num" id="left">90</div><span>seconds left on Twitch</span></div></div>
+ <div class="strip" id="strip"></div>
+ <div class="ctl"><button id="play">Play</button><input type="range" id="seek" min="-5" step="0.1" aria-label="Time in the replay"><button id="speed" class="alt">4×</button></div>
+</div>
+<p id="end"></p>
+<h2>What it did, second by second</h2>
+<ol id="log"></ol>
+<small>This is only the decision code. Nothing here has touched a real OBS or the real Twitch. OBS takes a made-up 7 seconds to open unless the disaster says otherwise. The 10 second wait and the other times are starting settings that your Twitch tests will replace.</small>
+</div>
+<script>
+{
+const D=[{"id":"crash","lanes":[{"guard":"watching","net":"up","obs":"live","t":-5000,"twitch":"live"},{"guard":"closing OBS","net":"up","obs":"closed","t":0,"twitch":"holding"},{"guard":"loading OBS","net":"up","obs":"loading","t":1700,"twitch":"holding"},{"guard":"going live","net":"up","obs":"ready","t":8700,"twitch":"holding"},{"guard":"going live","net":"up","obs":"connecting","t":10200,"twitch":"holding"},{"guard":"going live","net":"up","obs":"live","t":10500,"twitch":"live"},{"guard":"watching","net":"up","obs":"live","t":14500,"twitch":"live"}],"log":[{"do":"Save the logs and crash report","t":0},{"level":"urgent","say":"OBS crashed. Bringing it back.","t":0},{"do":"Force close OBS","t":0},{"do":"Clear the crash marker, apply quick fixes","t":200},{"do":"Open OBS","t":1700},{"do":"Put the scene and mutes back","t":8700},{"do":"Go live","t":10200},{"level":"good","say":"Back on air after 11 seconds, inside Twitch's limit.","t":14500}],"streams":1,"title":"OBS crashes","total":30000},{"id":"freeze","lanes":[{"guard":"watching","net":"up","obs":"live","t":-5000,"twitch":"live"},{"guard":"watching","net":"up","obs":"frozen","t":0,"twitch":"frozen picture"},{"guard":"closing OBS","net":"up","obs":"closed","t":8000,"twitch":"holding"},{"guard":"loading OBS","net":"up","obs":"loading","t":9700,"twitch":"holding"},{"guard":"going live","net":"up","obs":"ready","t":16700,"twitch":"holding"},{"guard":"going live","net":"up","obs":"connecting","t":18200,"twitch":"holding"},{"guard":"going live","net":"up","obs":"live","t":18500,"twitch":"live"},{"guard":"watching","net":"up","obs":"live","t":22500,"twitch":"live"}],"log":[{"do":"Save the logs and crash report","t":8000},{"level":"urgent","say":"OBS froze. Restarting it.","t":8000},{"do":"Force close OBS","t":8000},{"do":"Clear the crash marker, apply quick fixes","t":8200},{"do":"Open OBS","t":9700},{"do":"Put the scene and mutes back","t":16700},{"do":"Go live","t":18200},{"level":"good","say":"Back on air after 19 seconds, inside Twitch's limit.","t":22500}],"streams":1,"title":"OBS freezes","total":40000},{"id":"again","lanes":[{"guard":"watching","net":"up","obs":"live","t":-5000,"twitch":"live"},{"guard":"closing OBS","net":"up","obs":"closed","t":0,"twitch":"holding"},{"guard":"loading OBS","net":"up","obs":"loading","t":1700,"twitch":"holding"},{"guard":"closing OBS","net":"up","obs":"closed","t":8700,"twitch":"holding"},{"guard":"loading OBS","net":"up","obs":"loading","t":10400,"twitch":"holding"},{"guard":"going live","net":"up","obs":"ready","t":17400,"twitch":"holding"},{"guard":"going live","net":"up","obs":"connecting","t":17600,"twitch":"holding"},{"guard":"going live","net":"up","obs":"live","t":17900,"twitch":"live"},{"guard":"watching","net":"up","obs":"live","t":21900,"twitch":"live"}],"log":[{"do":"Save the logs and crash report","t":0},{"level":"urgent","say":"OBS crashed. Bringing it back.","t":0},{"do":"Force close OBS","t":0},{"do":"Clear the crash marker, apply quick fixes","t":200},{"do":"Open OBS","t":1700},{"do":"Save the logs and crash report","t":8700},{"level":"urgent","say":"OBS crashed. Bringing it back.","t":8700},{"do":"Force close OBS","t":8700},{"do":"Clear the crash marker, apply quick fixes","t":8900},{"do":"Open OBS","t":10400},{"do":"Put the scene and mutes back","t":17400},{"do":"Go live","t":17600},{"level":"good","say":"Back on air after 18 seconds, inside Twitch's limit.","t":21900}],"streams":1,"title":"OBS crashes again while it loads","total":40000},{"id":"slow","lanes":[{"guard":"watching","net":"up","obs":"live","t":-5000,"twitch":"live"},{"guard":"closing OBS","net":"up","obs":"closed","t":0,"twitch":"holding"},{"guard":"loading OBS","net":"up","obs":"loading","t":1700,"twitch":"holding"},{"guard":"closing OBS","net":"up","obs":"closed","t":26700,"twitch":"holding"},{"guard":"loading OBS","net":"up","obs":"loading","t":28400,"twitch":"holding"},{"guard":"going live","net":"up","obs":"ready","t":35400,"twitch":"holding"},{"guard":"going live","net":"up","obs":"connecting","t":35600,"twitch":"holding"},{"guard":"going live","net":"up","obs":"live","t":35900,"twitch":"live"},{"guard":"watching","net":"up","obs":"live","t":39900,"twitch":"live"}],"log":[{"do":"Save the logs and crash report","t":0},{"level":"urgent","say":"OBS crashed. Bringing it back.","t":0},{"do":"Force close OBS","t":0},{"do":"Clear the crash marker, apply quick fixes","t":200},{"do":"Open OBS","t":1700},{"level":"warning","say":"OBS is taking too long to load. Closing it and trying again.","t":26700},{"do":"Force close OBS","t":26700},{"do":"Clear the crash marker, apply quick fixes","t":26900},{"do":"Open OBS","t":28400},{"do":"Put the scene and mutes back","t":35400},{"do":"Go live","t":35600},{"level":"good","say":"Back on air after 36 seconds, inside Twitch's limit.","t":39900}],"streams":1,"title":"OBS takes too long to load","total":60000},{"id":"loop","lanes":[{"guard":"watching","net":"up","obs":"live","t":-5000,"twitch":"live"},{"guard":"closing OBS","net":"up","obs":"closed","t":0,"twitch":"holding"},{"guard":"loading OBS","net":"up","obs":"loading","t":1700,"twitch":"holding"},{"guard":"closing OBS","net":"up","obs":"closed","t":8700,"twitch":"holding"},{"guard":"loading OBS","net":"up","obs":"loading","t":10400,"twitch":"holding"},{"guard":"closing OBS","net":"up","obs":"closed","t":17400,"twitch":"holding"},{"guard":"loading OBS","net":"up","obs":"loading","t":19100,"twitch":"holding"},{"guard":"closing OBS","net":"up","obs":"closed","t":26100,"twitch":"holding"},{"guard":"loading OBS","net":"up","obs":"loading","t":27800,"twitch":"holding"},{"guard":"asking you","net":"up","obs":"crashed","t":34800,"twitch":"holding"}],"log":[{"do":"Save the logs and crash report","t":0},{"level":"urgent","say":"OBS crashed. Bringing it back.","t":0},{"do":"Force close OBS","t":0},{"do":"Clear the crash marker, apply quick fixes","t":200},{"do":"Open OBS","t":1700},{"do":"Save the logs and crash report","t":8700},{"level":"urgent","say":"OBS crashed. Bringing it back.","t":8700},{"do":"Force close OBS","t":8700},{"do":"Clear the crash marker, apply quick fixes","t":8900},{"do":"Open OBS","t":10400},{"do":"Save the logs and crash report","t":17400},{"level":"urgent","say":"OBS crashed. Bringing it back.","t":17400},{"do":"Force close OBS","t":17400},{"do":"Clear the crash marker, apply quick fixes","t":17600},{"do":"Open OBS","t":19100},{"do":"Save the logs and crash report","t":26100},{"level":"urgent","say":"OBS crashed. Bringing it back.","t":26100},{"do":"Force close OBS","t":26100},{"do":"Clear the crash marker, apply quick fixes","t":26300},{"do":"Open OBS","t":27800},{"do":"Save the logs and crash report","t":34800},{"level":"urgent","say":"OBS keeps crashing, so I've stopped reloading it.","t":34800},{"ask":"reload_obs","t":34800}],"streams":1,"title":"OBS keeps crashing","total":60000},{"id":"encoder","lanes":[{"guard":"watching","net":"up","obs":"live","t":-5000,"twitch":"live"},{"guard":"closing OBS","net":"up","obs":"closed","t":0,"twitch":"over"},{"guard":"loading OBS","net":"up","obs":"loading","t":1700,"twitch":"over"},{"guard":"going live","net":"up","obs":"ready","t":8700,"twitch":"over"},{"guard":"going live","net":"up","obs":"connecting","t":10000,"twitch":"over"},{"guard":"going live","net":"up","obs":"live","t":10300,"twitch":"live"},{"guard":"watching","net":"up","obs":"live","t":14300,"twitch":"live"}],"log":[{"do":"Save the logs and crash report","t":0},{"level":"urgent","say":"OBS stopped streaming by itself. Restarting it, but this will probably be a new stream.","t":0},{"do":"Force close OBS","t":0},{"do":"Clear the crash marker, apply quick fixes","t":200},{"do":"Open OBS","t":1700},{"do":"Put the scene and mutes back","t":8700},{"do":"Go live","t":10000},{"level":"good","say":"Back on air after 10 seconds. This is probably a new stream.","t":14300}],"streams":2,"title":"OBS's video encoder fails","total":30000},{"id":"line","lanes":[{"guard":"watching","net":"up","obs":"live","t":-5000,"twitch":"live"},{"guard":"watching","net":"down","obs":"sending to nobody","t":0,"twitch":"holding"},{"guard":"leaving it to OBS","net":"down","obs":"reconnecting","t":5000,"twitch":"holding"},{"guard":"leaving it to OBS","net":"up","obs":"reconnecting","t":20000,"twitch":"holding"},{"guard":"watching","net":"up","obs":"live","t":22000,"twitch":"live"}],"log":[{"level":"warning","say":"OBS lost its connection to Twitch. It reconnects by itself, so I'm leaving it alone.","t":5000},{"level":"good","say":"OBS reconnected by itself.","t":22000}],"streams":1,"title":"The internet drops","total":40000},{"id":"stop","lanes":[{"guard":"watching","net":"up","obs":"live","t":-5000,"twitch":"live"},{"guard":"off duty","net":"up","obs":"ready","t":0,"twitch":"over"},{"guard":"off duty","net":"up","obs":"closed","t":8000,"twitch":"over"}],"log":[{"level":"info","say":"The stream was ended on purpose. Standing down.","t":0}],"streams":1,"title":"You press Stop Streaming","total":25000}];
+const $=i=>document.getElementById(i),C={live:'--live',up:'--live',watching:'--live',down:'--bad',crashed:'--bad',frozen:'--bad','frozen picture':'--bad','asking you':'--bad',closed:'--off',ready:'--off','off duty':'--off',over:'--off',holding:'--wait'};
+const Q={reload_obs:'OBS keeps failing. Load it again?'};
+const say={live:'live',holding:'holding the stream',over:'stream over','frozen picture':'frozen picture'};
+const END={crash:'Ends as one stream and one recording.',encoder:'Ends as two streams. OBS says goodbye to Twitch when its encoder fails, and that will probably end the first one.',loop:'Ends with a question for you. Nothing more happens until you answer.',line:'Ends as one stream. OBS did the work, because Sync Plumber doesn\u2019t cover internet drops for now.',stop:'Ends the stream, as you asked. Even when OBS dies later, nothing comes back.'};
+let R,t=-5,on=false,sp=4,last=0;
+const pct=s=>(s+5)/(R.total/1000+5)*100;
+function load(r){R=r;t=-5;on=true;
+ document.querySelectorAll('#pick button').forEach((b,i)=>b.setAttribute('aria-pressed',D[i]===r));
+ const end=r.total/1000,lanes=[['guard','Sync Plumber'],['obs','OBS'],['twitch','Twitch']];if(r.id=='line')lanes.unshift(['net','Internet']);
+ let h='';for(let s=0;s<=end;s+=10)h+=`<div class="v" style="left:${pct(s)}%"></div>`;
+ for(const[k,n]of lanes){const seg=[];for(const l of r.lanes){const p=seg.at(-1);if(!p||p.v!==l[k])seg.push({v:l[k],a:l.t/1000})}
+  h+=`<div class="lane"><b>${n}</b>`+seg.map((g,i)=>{const a=pct(Math.max(-5,g.a)),b=pct(seg[i+1]?seg[i+1].a:end),w=b-a;const v=k=='twitch'?say[g.v]:g.v,c=k=='twitch'&&g.v=='live'?'--tw':C[g.v]||'--wait';return`<i class="${w>22?'w':''}" title="${v}" style="left:${a}%;width:${w}%;background:var(${c})">${w>5?v:''}</i>`}).join('')+'</div>'}
+ h+='<div class="axis">';for(let s=0;s<=end;s+=end>60?20:10)h+=`<span style="left:${Math.min(97,pct(s))}%">${s} s</span>`;
+ $('strip').innerHTML=h+'</div><div id="cover"></div><div id="head"></div>';
+ $('seek').max=end;$('end').textContent=END[r.id]||END.crash;
+ $('log').innerHTML=r.log.map(l=>`<li class="${l.do?'do':l.ask?'ask':''}"><span class="num">${(l.t/1000).toFixed(1)}</span><span>${l.do||l.say||'Asks you: '+Q[l.ask]}</span></li>`).join('');
+ draw()}
+function draw(){const p=pct(t);$('head').style.left=p+'%';$('cover').style.left=p+'%';$('seek').value=t;$('play').textContent=on?'Pause':'Play';
+ let cur=R.lanes[0];for(const l of R.lanes)if(l.t/1000<=t)cur=l;
+ let hold=null;for(const l of R.lanes)if(l.t/1000<=t){if(l.twitch=='holding'){if(hold===null)hold=l.t/1000}else hold=null}
+ const over=cur.twitch=='over',held=cur.twitch=='holding';$('left').textContent=over?0:held?Math.max(0,Math.ceil(90-(t-hold))):90;
+ let m='You\u2019re live.';if(cur.obs=='frozen')m='OBS stopped responding. Making sure it\u2019s really frozen.';if(cur.net=='down')m='Twitch stopped getting the stream. OBS hasn\u2019t noticed yet.';const seen=R.log.filter(l=>l.t/1000<=t);const x=seen.at(-1);if(x)m=x.do||x.say||Q[x.ask];$('now').textContent=m;
+ [...$('log').children].forEach((e,i)=>e.classList.toggle('off',R.log[i].t/1000>t))}
+function step(n){const dt=Math.min(.1,(n-last)/1000);last=n;if(on){t+=dt*sp;if(t>=R.total/1000){t=R.total/1000;on=false}draw()}requestAnimationFrame(step)}
+$('pick').innerHTML=D.map(d=>`<button>${d.title}</button>`).join('');
+[...$('pick').children].forEach((b,i)=>b.onclick=()=>load(D[i]));
+$('play').onclick=()=>{if(t>=R.total/1000)t=-5;on=!on;draw()};
+$('seek').oninput=e=>{t=+e.target.value;on=false;draw()};
+$('speed').onclick=()=>{sp=sp==1?4:sp==4?10:1;$('speed').textContent=sp+'×'};
+load(D[0]);if(matchMedia('(prefers-reduced-motion:reduce)').matches){on=false;t=R.total/1000;draw()}
+requestAnimationFrame(step)}
+</script></body></html>

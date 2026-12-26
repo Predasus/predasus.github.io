@@ -3,54 +3,477 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sync Plumber</title>
-<meta name="description" content="A Windows program beside OBS that keeps your sources in sync, guards OBS performance, and brings your stream back with a be-right-back screen when OBS crashes, on your own PC.">
+<title>Sync Plumber — Every source in sync. Every stream on time.</title>
+<meta name="description" content="Sync Plumber sits beside OBS on Windows: keeps every source in sync, guards render, encoder and network performance, sets audio up right, and keeps your stream on air with a be-right-back standby when OBS fails.">
+<meta name="theme-color" content="#05070b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sync Plumber — Every source in sync. Every stream on time.">
+<meta property="og:description" content="A quiet companion for OBS Studio on Windows: sync, audio setup, a performance guardian, and recovery inside Twitch's 90-second hold.">
+<meta property="og:url" content="https://predasus.github.io/sync-plumber/">
+<meta property="og:image" content="https://predasus.github.io/sync-plumber/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body><div class="page">
-<nav><a href="./">Sync Plumber</a><a href="terms.html">Terms of service</a><a href="privacy.html">Privacy policy</a></nav>
-<img class="icon" src="icon.png" alt="">
-<h1>Sync Plumber</h1>
-<p class="small">December 26, 2026</p>
-<p class="lead">A Windows program that sits beside OBS and guards your stream. It keeps every source in sync at the lowest latency it can, spends spare CPU and GPU on protecting the stream, sets audio up right every time, and gets you live faster. If OBS crashes or freezes, it puts a be-right-back screen on air inside Twitch's 90 second hold, reloads OBS and goes live again.</p>
-<p>Sync Plumber is being made for one streaming channel. It is still in development: it is not for sale and cannot be downloaded here yet.</p>
-<h2>What it is being built to do</h2>
-<ul>
-<li>Read OBS's state many times a second, with as little lag as possible.</li>
-<li>Keep your sources in sync: save each device's audio offset, apply it before you go live rather than under the stream, and prove it with a short test recording.</li>
-<li>Set audio up right every time: same sample rate on every device, the right inputs, tracks and mutes, offsets that match the gear.</li>
-<li>Guard performance: tell trouble on the PC, in the encoder and on the network apart, and handle spikes before they reach the stream.</li>
-<li>Get you live faster with a one-button Get ready check.</li>
-<li>Sign in to Twitch to read your stream key, so the warm standby can take over without you copying keys by hand.</li>
-<li>Build a be-right-back screen: your own text, gradients, patterns made from your logo and a library of icons, including a tongue-in-cheek “technical difficulties” card with your logo in its hands.</li>
-<li>Keep a second OBS warm, so when the main one dies the be-right-back screen goes on air inside Twitch's hold instead of the Twitch error screen.</li>
-<li>Ask for help when it is not sure: open a ticket to you, Aegis and your mods through a private Discord channel. If nobody answers in time, a small local triage model trained on the cases you provide picks among the safe choices and says why.</li>
-<li>Watch OBS for a crash, a freeze or a sudden close while you are live.</li>
-<li>Save OBS's logs and crash report, and try safe fixes before reloading it.</li>
-<li>Reload OBS, put the same scene, the same mutes and the same sync offsets back, and go live again in time.</li>
-<li>Wait at least 10 seconds after the drop before going live again, so Twitch sees the drop and keeps the stream open.</li>
-<li>Never raid, and never bring back a stream you ended yourself.</li>
-<li>Start in practice mode: it watches and reports what it would have done, without touching OBS.</li>
-</ul>
-<h2>What it does not do yet</h2>
-<p>Sync Plumber covers OBS on the same PC. A phone hand-off and cover for a dropped internet connection are not part of this version. Only the rescue decisions are written and tested so far, against a simulated OBS. The sync guardian, the Get ready check, the be-right-back builder, the warm standby, the Discord help tickets and the triage model are researched and planned; the parts that talk to a real OBS come next.</p>
-<h2>Sign-in</h2>
-<p>Sync Plumber has no account of its own and never asks for your password. It asks you to sign in to two services, each only when a feature needs it:</p>
-<ul>
-<li><strong>Twitch</strong> (permission <em>channel:read:stream_key</em> only): to read your stream key so the warm standby can go live for you, and to confirm which channel is signed in.</li>
-<li><strong>Discord</strong> (to choose your private help-ticket channel and who gets pinged), plus a ticket bot in that channel. Tickets are posted only there, and never include your stream key, passwords or tokens.</li>
-</ul>
-<p>Watching OBS, the rescue rules in practice mode and the Get ready check work without signing in to anything. Sign-in happens in your browser, and the tokens stay on your PC, encrypted with Windows DPAPI.</p>
-<h2>Icon credits</h2>
-<p>The icon is a collage. The pieces below were cut out, turned, scaled and shaded, then put together with five lines that run wavy into the OBS Studio logo and straight out of it on the right, plus a tile drawn in code.</p>
-<ul>
-<li>Sledgehammer: <a href="https://commons.wikimedia.org/wiki/File:Setzhammer.jpg">Setzhammer.jpg</a> by Reiner Flassig, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/deed.en">CC BY-SA 2.0 DE</a>.</li>
-<li>Bandaid: <a href="https://commons.wikimedia.org/wiki/File:BandageWhiteBackground.jpg">BandageWhiteBackground.jpg</a> by Raysonho @ Open Grid Scheduler / Grid Engine, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</li>
-<li>OBS Studio logo: <a href="https://commons.wikimedia.org/wiki/File:OBS_Studio_logo.png">OBS Studio logo.png</a> by Hugh &quot;Jim&quot; Bailey / OBS Project, <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html">GPL-2.0</a>. It is a trademark of the OBS Project, used here only to refer to OBS Studio; nothing here is endorsed by OBS.</li>
-</ul>
-<p>Because of the sledgehammer photo, the icon is shared under <a href="https://creativecommons.org/licenses/by-sa/2.0/de/deed.en">CC BY-SA 2.0 DE</a>.</p>
-<h2>Contact</h2>
-<p>Write a message to Predasus <a href="https://github.com/Predasus/predasus.github.io/issues">on GitHub</a>. Messages there are public.</p>
-</div></body>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="./"><img src="icon.png" alt="">Sync Plumber</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#sync">Sync</a>
+      <a href="#guardian">Guardian</a>
+      <a href="#recovery">Recovery</a>
+      <a href="#accessibility">Accessibility</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+    <a class="nav-cta" href="progress.html">View progress</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-in">
+    <span class="eyebrow">For OBS Studio on Windows</span>
+    <h1 class="hero-title">Every source in sync.<br><span class="grad">Every stream on time.</span></h1>
+    <p class="hero-sub">Sync Plumber sits beside OBS, reads its state many times a second, and quietly protects the thing you can't get back: a stream that looks and sounds right.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="progress.html">See the progress</a>
+      <a class="btn btn-ghost" href="#sync">How it works</a>
+    </div>
+    <div class="status-pill"><span class="dot"></span>In development · Stage 1 of 14 complete</div>
+  </div>
+  <div class="hero-shot">
+    <div class="frame">
+      <div class="frame-bar"><i></i><i></i><i></i><span>Sync Plumber — interface design preview</span></div>
+      <img src="assets/app-main.png" width="1480" height="940" alt="Sync Plumber interface design preview: OBS-style dark window with signal guard, recovery plan and settings.">
+    </div>
+    <p class="caption">Interface design preview. The app itself is in development — nothing here is a screenshot of finished software.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>10,000</b><span>simulated OBS disasters run through the rescue logic — every safety rule held</span></div>
+      <div class="stat"><b>90 <em>s</em></b><span>Twitch Disconnect Protection holds a dropped broadcast this long</span></div>
+      <div class="stat"><b>16.7 <em>ms</em></b><span>frame budget at 60 fps — the line the guardian watches</span></div>
+      <div class="stat"><b>48 <em>kHz</em></b><span>one sample rate on every device, checked before you go live</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section band" id="sync">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Sync</span>
+      <h2 class="section-title">Sync first. Everything else follows.</h2>
+      <p class="lede">The name is the job: read OBS at the lowest latency it will give, keep every source aligned, and spend spare CPU and GPU keeping it that way. Sync Plumber is designed around three rules.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg></div>
+        <h3>Reads OBS fast</h3>
+        <p>One persistent local WebSocket connection to OBS. Events arrive pushed; <code>GetStats</code> and <code>GetStreamStatus</code> are polled on a fast tick, with small ring buffers so the guardian acts on the trend between polls, not one noisy reading.</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="8" cy="7" r="1.6" fill="currentColor"/><circle cx="15" cy="12" r="1.6" fill="currentColor"/><circle cx="18" cy="17" r="1.6" fill="currentColor"/></svg></div>
+        <h3>Offsets that belong to the gear</h3>
+        <p>Every device gets its own saved audio offset, from −950 ms to +20,000 ms, plus optional Render Delay (0–500 ms) and Video Delay (0–20,000 ms). Get ready compares the live setup with that table and writes the difference back once.</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v6m0 6v6M3 12h6m6 0h6"/><circle cx="12" cy="12" r="2.5"/></svg></div>
+        <h3>Tune on a pause. Never under the voice.</h3>
+        <p>Real OBS ignores the first offset change to a source, and nudging 1 ms every half second clicked at all 23 bench steps. So Sync Plumber makes one clean move while the stream is quiet, then proves it with a short recording — meters cannot confirm sync.</p>
+      </article>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3>What OBS buffers: the audio latency you can reclaim</h3>
+        <span>OBS's own setting · checked, not replaced</span>
+      </div>
+      <div class="chart">
+        <svg viewBox="0 0 860 160" role="img" aria-label="Bar chart: OBS dynamic buffering can reach about 1,000 milliseconds, while Low Latency Audio Buffering caps buffering near 20 milliseconds.">
+          <defs>
+            <linearGradient id="gBufWarn" x1="0" x2="1"><stop offset="0" stop-color="#f5b83d"/><stop offset="1" stop-color="#e08a2e"/></linearGradient>
+            <linearGradient id="gBufCyan" x1="0" x2="1"><stop offset="0" stop-color="#49c6ff"/><stop offset="1" stop-color="#5b8cff"/></linearGradient>
+          </defs>
+          <line x1="427.5" y1="14" x2="427.5" y2="128" class="grid-line"/>
+          <line x1="565" y1="14" x2="565" y2="128" class="grid-line"/>
+          <line x1="702.5" y1="14" x2="702.5" y2="128" class="grid-line"/>
+          <text x="0" y="38" font-size="14" class="c-text">OBS dynamic buffering</text>
+          <text x="0" y="55" font-size="12" class="c-faint">can reach about 1,000 ms</text>
+          <rect x="290" y="26" width="550" height="20" rx="6" fill="url(#gBufWarn)"/>
+          <text x="830" y="40" font-size="12.5" font-weight="700" text-anchor="end" fill="#1b1404">≈ 1,000 ms</text>
+          <text x="0" y="90" font-size="14" class="c-text">Low Latency Audio Buffering</text>
+          <text x="0" y="107" font-size="12" class="c-faint">caps buffering near 20 ms</text>
+          <rect x="290" y="78" width="11" height="20" rx="4" fill="url(#gBufCyan)"/>
+          <text x="311" y="92" font-size="12.5" font-weight="600" class="c-bright">≈ 20 ms cap</text>
+          <line x1="290" y1="128" x2="840" y2="128" class="grid-line"/>
+          <text x="290" y="147" font-size="11" text-anchor="start" class="c-faint">0 ms</text>
+          <text x="427.5" y="147" font-size="11" text-anchor="middle" class="c-faint">250</text>
+          <text x="565" y="147" font-size="11" text-anchor="middle" class="c-faint">500</text>
+          <text x="702.5" y="147" font-size="11" text-anchor="middle" class="c-faint">750</text>
+          <text x="840" y="147" font-size="11" text-anchor="end" class="c-faint">1,000 ms</text>
+        </svg>
+      </div>
+      <p class="chart-foot">Low Latency Audio Buffering is an OBS setting (about 20 ms cap instead of dynamic buffering up to roughly 1,000 ms), at the cost of possible dropouts on some devices. Sync Plumber checks it and recommends it — a buffer of its own would add exactly the latency the app exists to remove.</p>
+    </div>
+
+    <div class="pills" aria-label="Planned sync capabilities">
+      <span class="pill accent">Stats polled 4–10× a second · target</span>
+      <span class="pill accent">Local WebSocket round trip under 10 ms · target</span>
+      <span class="pill">Events pushed, not polled</span>
+      <span class="pill">Per-device offsets saved and restored</span>
+      <span class="pill">48 kHz stereo, every device</span>
+      <span class="pill">Verified by recording</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="guardian">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Performance guardian</span>
+      <h2 class="section-title">Three problems look alike. It tells them apart.</h2>
+      <p class="lede">A stuttering stream can mean the PC cannot draw the scene, the encoder cannot keep up, or the network is struggling. Each needs the opposite remedy. Sync Plumber reads OBS's counters and names the cause before it touches anything.</p>
+    </div>
+
+    <div class="table-scroll">
+      <table class="matrix">
+        <thead>
+          <tr><th scope="col">Signal from OBS</th><th scope="col">Render-bound</th><th scope="col">Encoder-bound</th><th scope="col">Network-bound</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Render-skipped frames rising</td><td><span class="yes">● Yes</span></td><td>○ No</td><td>○ No</td></tr>
+          <tr><td>Frame render time near the 16.7 ms budget</td><td><span class="yes">● Yes</span></td><td>○ No</td><td>○ No</td></tr>
+          <tr><td>Output-skipped frames rising</td><td><span class="yes">● Yes</span> <span style="color:var(--faint)">(starved)</span></td><td><span class="yes">● Yes</span></td><td><span class="maybe">◐ Maybe</span></td></tr>
+          <tr><td>Output congestion or reconnecting</td><td>○ No</td><td>○ No</td><td><span class="yes">● Yes</span></td></tr>
+          <tr><td>Output bitrate below target</td><td>○ No</td><td><span class="maybe">◐ Maybe</span></td><td><span class="yes">● Yes</span></td></tr>
+          <tr><td>CPU high / memory near the limit</td><td><span class="maybe">◐ Often</span></td><td><span class="maybe">◐ Sometimes</span></td><td>○ No</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="ladder" aria-label="Guardian action ladder, least to most intrusive">
+      <div class="rung hot"><b>0 · WATCH</b><span>Practice mode: report the numbers, change nothing</span></div>
+      <div class="rung"><b>1 · TELL</b><span>Say what is wrong, plainly, in the app</span></div>
+      <div class="rung"><b>2 · PRE-LIVE</b><span>Apply saved offsets and settings before going live</span></div>
+      <div class="rung"><b>3 · BOUNDED</b><span>Armed live actions that never restart the stream</span></div>
+      <div class="rung"><b>4 · ASK</b><span>Anything needing a restart is your call, first</span></div>
+      <div class="rung"><b>5 · RESCUE</b><span>If OBS is gone, the recovery rules take over</span></div>
+    </div>
+    <p class="chart-foot">Practice mode is the default. The guardian never restarts or stops your stream to “fix” performance — anything live that needs that asks first.</p>
+  </div>
+</section>
+
+<section class="section band" id="recovery">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Recovery</span>
+      <h2 class="section-title">When OBS falls over, the clock is already running.</h2>
+      <p class="lede">Twitch's Disconnect Protection holds a dropped broadcast open for up to 90 seconds. Sync Plumber's rescue logic is written to get OBS back, put the scene and mutes back, and go live again inside that window — and to know when not to.</p>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3>Time to back on air, against Twitch's 90-second hold</h3>
+        <span>Stage 1 decision logic · simulated OBS and Twitch</span>
+      </div>
+      <div class="chart">
+        <svg viewBox="0 0 860 440" role="img" aria-label="Horizontal timeline chart. Against Twitch's 90-second hold: OBS crashes 11 seconds; OBS freezes 19 seconds; OBS crashes again while loading 18 seconds; OBS takes too long to load 36 seconds; encoder failure 10 seconds and starts a new stream; internet drop 22 seconds while OBS reconnects itself; OBS keeps crashing stops at 35 seconds and asks; Stop Streaming stays down.">
+          <defs>
+            <linearGradient id="gRecOk" x1="0" x2="1"><stop offset="0" stop-color="#49c6ff"/><stop offset="1" stop-color="#5b8cff"/></linearGradient>
+            <linearGradient id="gRecWarn" x1="0" x2="1"><stop offset="0" stop-color="#f5b83d"/><stop offset="1" stop-color="#e08a2e"/></linearGradient>
+          </defs>
+          <rect x="250" y="0" width="590" height="402" class="hold-zone"/>
+          <line x1="348.3" y1="26" x2="348.3" y2="402" class="grid-line"/>
+          <line x1="446.7" y1="26" x2="446.7" y2="402" class="grid-line"/>
+          <line x1="545" y1="26" x2="545" y2="402" class="grid-line"/>
+          <line x1="643.3" y1="26" x2="643.3" y2="402" class="grid-line"/>
+          <line x1="741.7" y1="26" x2="741.7" y2="402" class="grid-line"/>
+          <line x1="840" y1="0" x2="840" y2="402" class="hold-line"/>
+          <text x="840" y="15" font-size="12" font-weight="600" text-anchor="end" class="c-warn">Twitch hold ends · 90 s</text>
+
+          <text x="0" y="55" font-size="14" class="c-text">OBS crashes</text>
+          <rect x="250" y="43" width="72.1" height="14" rx="7" fill="url(#gRecOk)"/>
+          <text x="331" y="55" font-size="13" font-weight="600" class="c-bright">11 s</text>
+
+          <text x="0" y="100" font-size="14" class="c-text">OBS freezes</text>
+          <rect x="250" y="88" width="124.6" height="14" rx="7" fill="url(#gRecOk)"/>
+          <text x="384" y="100" font-size="13" font-weight="600" class="c-bright">19 s</text>
+
+          <text x="0" y="145" font-size="14" class="c-text">OBS crashes again while loading</text>
+          <rect x="250" y="133" width="118" height="14" rx="7" fill="url(#gRecOk)"/>
+          <text x="377" y="145" font-size="13" font-weight="600" class="c-bright">18 s</text>
+
+          <text x="0" y="190" font-size="14" class="c-text">OBS takes too long to load</text>
+          <rect x="250" y="178" width="236" height="14" rx="7" fill="url(#gRecOk)"/>
+          <text x="495" y="190" font-size="13" font-weight="600" class="c-bright">36 s</text>
+
+          <text x="0" y="235" font-size="14" class="c-text">OBS's video encoder fails</text>
+          <rect x="250" y="223" width="65.6" height="14" rx="7" fill="url(#gRecWarn)"/>
+          <text x="325" y="235" font-size="13" font-weight="600" class="c-bright">10 s · new stream</text>
+
+          <text x="0" y="280" font-size="14" class="c-text">The internet drops</text>
+          <rect x="250" y="268" width="144.2" height="14" rx="7" fill="url(#gRecWarn)"/>
+          <text x="403" y="280" font-size="13" font-weight="600" class="c-bright">22 s · OBS reconnects itself</text>
+
+          <text x="0" y="325" font-size="14" class="c-text">OBS keeps crashing</text>
+          <polygon points="478.1,311 485.1,318 478.1,325 471.1,318" fill="#8b98ad"/>
+          <text x="493" y="325" font-size="13" font-weight="600" class="c-muted">stops and asks at 35 s</text>
+
+          <text x="0" y="370" font-size="14" class="c-text">You press Stop Streaming</text>
+          <line x1="250" y1="363" x2="266" y2="363" stroke="#6f7c91" stroke-width="3" stroke-linecap="round"/>
+          <text x="278" y="370" font-size="13" font-weight="600" class="c-faint">stays down</text>
+
+          <line x1="250" y1="402" x2="840" y2="402" class="grid-line"/>
+          <text x="250" y="422" font-size="11" text-anchor="middle" class="c-faint">0 s</text>
+          <text x="348.3" y="422" font-size="11" text-anchor="middle" class="c-faint">15 s</text>
+          <text x="446.7" y="422" font-size="11" text-anchor="middle" class="c-faint">30 s</text>
+          <text x="545" y="422" font-size="11" text-anchor="middle" class="c-faint">45 s</text>
+          <text x="643.3" y="422" font-size="11" text-anchor="middle" class="c-faint">60 s</text>
+          <text x="741.7" y="422" font-size="11" text-anchor="middle" class="c-faint">75 s</text>
+          <text x="840" y="422" font-size="11" text-anchor="middle" class="c-faint">90 s</text>
+        </svg>
+      </div>
+      <div class="legend">
+        <span><i style="background:#49c6ff"></i>Sync Plumber recovers; same broadcast</span>
+        <span><i style="background:#f5b83d"></i>Different outcome: new stream or OBS handled it</span>
+        <span><i style="background:#8b98ad"></i>Stops and asks</span>
+      </div>
+      <p class="chart-foot">Model results from the Stage 1 rescue logic against a pretend OBS (taking a made-up 7 seconds to open) and a pretend Twitch. The 10-second minimum gap and the other timings are starting values; real OBS and Twitch tests will replace them. <a href="replays.html">Watch the eight replays second by second →</a></p>
+    </div>
+
+    <div class="grid grid-3 mt-32">
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+        <h3>A be-right-back that's yours</h3>
+        <p>First template: a tongue-in-cheek “technical difficulties” card with your own logo in its hands. Then text, gradient and logo-pattern backgrounds, plus a credited icon and meme library. Exports as a browser source, a PNG, or a pre-encoded loop.</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Warm standby</h3>
+        <p>A second, lightweight portable OBS stays warm in the tray with your BRB scene. It only streams when the main OBS is lost, resuming the held broadcast so viewers see your card instead of an error screen. Twitch allows one connection per stream key, so it never streams while the main OBS is live.</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 1 1-3.2-6.4"/><path d="M21 4v5h-5"/></svg></div>
+        <h3>Help when it's unsure</h3>
+        <p>It opens a private Discord help ticket to you, Aegis and your mods, with the safe choices as buttons. If nobody answers before the deadline, a small local triage model trained on your own cases picks among the safe options and shows its reasoning. Stream keys, passwords and tokens never appear in a ticket.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="accessibility">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Accessibility</span>
+        <h2 class="section-title">Colour, done properly.</h2>
+        <p class="lede">State never relies on colour alone: every state has a label, a shape and a pattern. On top of four OBS-dark skins sit two switches — Beautiful mode for ramps and gradients, and Colour-blind mode with three published palettes.</p>
+        <div class="pills">
+          <span class="pill accent">Okabe–Ito · default, all colour types</span>
+          <span class="pill">Paul Tol Bright · red–green</span>
+          <span class="pill">Paul Tol Vibrant · red–green</span>
+          <span class="pill ok">2,005 checks pass · 0 fail</span>
+        </div>
+        <div class="swatches" aria-label="Okabe–Ito chart palette">
+          <span class="swatch"><i style="background:#56B4E9"></i>#56B4E9</span>
+          <span class="swatch"><i style="background:#F0E442"></i>#F0E442</span>
+          <span class="swatch"><i style="background:#E69F00"></i>#E69F00</span>
+          <span class="swatch"><i style="background:#0072B2"></i>#0072B2</span>
+          <span class="swatch"><i style="background:#D55E00"></i>#D55E00</span>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <img src="assets/theme-colourblind.png" width="1480" height="940" alt="Theme and accessibility window design preview: four skins, Beautiful mode and Colour-blind mode with Okabe–Ito, Paul Tol Bright and Paul Tol Vibrant palettes.">
+        <figcaption class="caption">Theme &amp; accessibility window, design preview.</figcaption>
+      </figure>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3>State-colour separation under colour-blindness simulation</h3>
+        <span>Worst-case CIEDE2000 ΔE00 · higher is better</span>
+      </div>
+      <div class="chart">
+        <svg viewBox="0 0 860 208" role="img" aria-label="Bar chart of worst-case state colour separation: regular OBS Dark 4.4, Okabe–Ito 23.7, Paul Tol Bright 15.3, Paul Tol Vibrant 14.4. All colour-blind palettes sit above the heuristic threshold of 10; regular mode does not.">
+          <defs>
+            <linearGradient id="gSepOk" x1="0" x2="1"><stop offset="0" stop-color="#49c6ff"/><stop offset="1" stop-color="#5b8cff"/></linearGradient>
+          </defs>
+          <line x1="360" y1="6" x2="360" y2="178" class="grid-line"/>
+          <line x1="470" y1="6" x2="470" y2="178" class="grid-line"/>
+          <line x1="580" y1="6" x2="580" y2="178" class="grid-line"/>
+          <line x1="690" y1="6" x2="690" y2="178" class="grid-line"/>
+          <line x1="800" y1="6" x2="800" y2="178" class="grid-line"/>
+          <line x1="470" y1="4" x2="470" y2="178" stroke="rgba(255,255,255,.38)" stroke-width="1.2" stroke-dasharray="4 4"/>
+          <text x="478" y="14" font-size="11" class="c-muted">ΔE00 10 · useful-separation heuristic</text>
+
+          <text x="0" y="47" font-size="14" class="c-text">OBS Dark · regular mode</text>
+          <rect x="250" y="36" width="96.8" height="14" rx="7" fill="rgba(255,255,255,.22)"/>
+          <text x="355" y="48" font-size="13" font-weight="600" class="c-bright">4.4</text>
+
+          <text x="0" y="85" font-size="14" class="c-text">Okabe–Ito · default</text>
+          <rect x="250" y="74" width="521.4" height="14" rx="7" fill="url(#gSepOk)"/>
+          <text x="779" y="86" font-size="13" font-weight="600" class="c-bright">23.7</text>
+
+          <text x="0" y="123" font-size="14" class="c-text">Paul Tol Bright</text>
+          <rect x="250" y="112" width="336.6" height="14" rx="7" fill="#66ccee"/>
+          <text x="594" y="124" font-size="13" font-weight="600" class="c-bright">15.3</text>
+
+          <text x="0" y="161" font-size="14" class="c-text">Paul Tol Vibrant</text>
+          <rect x="250" y="150" width="316.8" height="14" rx="7" fill="#33bbee"/>
+          <text x="574" y="162" font-size="13" font-weight="600" class="c-bright">14.4</text>
+
+          <line x1="250" y1="178" x2="800" y2="178" class="grid-line"/>
+          <text x="250" y="196" font-size="11" text-anchor="start" class="c-faint">0</text>
+          <text x="360" y="196" font-size="11" text-anchor="middle" class="c-faint">5</text>
+          <text x="470" y="196" font-size="11" text-anchor="middle" class="c-faint">10</text>
+          <text x="580" y="196" font-size="11" text-anchor="middle" class="c-faint">15</text>
+          <text x="690" y="196" font-size="11" text-anchor="middle" class="c-faint">20</text>
+          <text x="800" y="196" font-size="11" text-anchor="end" class="c-faint">25 ΔE00</text>
+        </svg>
+      </div>
+      <p class="chart-foot">Checked under three published models — Machado 2009, Brettel 1997 and Viénot 1999 — for 2,005 pass, 0 fail and 4 flagged tritan warnings (the two Tol palettes cover red–green only). Simulation is not a user study, and ΔE00 ≥ 10 is a heuristic, not a standard. Regular OBS Dark is shown for comparison; it is the reason Colour-blind mode exists.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section band" id="quality">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Partner quality</span>
+      <h2 class="section-title">Tested where it counts.</h2>
+      <p class="lede">Tuning and acceptance runs happen at 1440p60, 9,000 kbps with Enhanced Broadcasting on — not just at a light 720p stream. The guardian's numbers are calibrated there.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>1440<em>p</em></b><span>2560 × 1440 canvas and output</span></div>
+      <div class="stat"><b>60 <em>fps</em></b><span>16.7 ms per frame; the guardian's budget</span></div>
+      <div class="stat"><b>9,000 <em>kbps</em></b><span>Twitch's 2K upload target with added server-side transcoding</span></div>
+      <div class="stat"><b>EB <em>on</em></b><span>Enhanced Broadcasting: OBS encodes several tracks on the PC</span></div>
+    </div>
+    <p class="chart-foot" style="text-align:center;margin-left:auto;margin-right:auto">2K streaming requires Enhanced Broadcasting and is limited to Affiliates and Partners. Twitch's 2K help lists 9 Mbps upstream with added server-side transcode support (20 Mbps without) and recommends 7.5 Mbps for 1440p HEVC.</p>
+  </div>
+</section>
+
+<section class="section" id="progress">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Progress</span>
+      <h2 class="section-title">Built in the open, stage by stage.</h2>
+      <p class="lede">Fourteen stages, each leaving something real to look at. Stage 1 — the rescue decision logic — is done and tested against a simulated OBS. Nothing connects to real OBS yet.</p>
+    </div>
+
+    <div class="progress-card">
+      <div class="progress-top">
+        <div class="big">1<small> / 14 stages</small></div>
+        <p>Stage 1 done · Stage 2 next: the OBS link and telemetry. <span class="muted">Last updated December 26, 2026.</span></p>
+      </div>
+      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stage 2 next, stages 3 to 14 not started.">
+        <span class="seg done"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span>
+      </div>
+      <div class="phases">
+        <div class="phase"><b>Foundation · 1 of 1</b><span>Stage 1 · rescue rules</span></div>
+        <div class="phase"><b>Sync guardian · 0 of 4</b><span>Stages 2–5</span></div>
+        <div class="phase"><b>Resilience &amp; help · 0 of 4</b><span>Stages 6–9</span></div>
+        <div class="phase"><b>Ship · 0 of 5</b><span>Stages 10–14</span></div>
+      </div>
+      <div class="stage-chips" aria-label="Stage statuses">
+        <span class="chip done">01 Rescue rules ✓</span>
+        <span class="chip next">02 OBS link · next</span>
+        <span class="chip">03 Get ready</span>
+        <span class="chip">04 Guardian diagnosis</span>
+        <span class="chip">05 Audio sync</span>
+        <span class="chip">06 BRB builder</span>
+        <span class="chip">07 BRB standby</span>
+        <span class="chip">08 Tickets &amp; Discord</span>
+        <span class="chip">09 Triage model</span>
+        <span class="chip">10 PC watcher</span>
+        <span class="chip">11 Engine &amp; handover</span>
+        <span class="chip">12 Crash drills</span>
+        <span class="chip">13 Window</span>
+        <span class="chip">14 Windows build</span>
+      </div>
+      <div class="progress-cta">
+        <p>What each stage does, what it leaves to look at, and what is proven so far.</p>
+        <a class="btn btn-primary" href="progress.html">See the full progress</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section band" id="faq">
+  <div class="wrap" style="max-width:860px">
+    <div class="section-head">
+      <span class="eyebrow">Questions</span>
+      <h2 class="section-title">The short answers.</h2>
+    </div>
+    <details class="faq" open>
+      <summary>Is Sync Plumber available yet?</summary>
+      <p>No. It is in development for one streaming channel, not for sale, and there is nothing to download yet. Stage 1 of 14 is complete; the progress page is the place to see what has actually been built and tested.</p>
+    </details>
+    <details class="faq">
+      <summary>Does it replace OBS?</summary>
+      <p>No. OBS stays exactly where it is. Sync Plumber works alongside OBS through OBS's built-in WebSocket remote control, and its interface deliberately follows the OBS dark style so the two sit together.</p>
+    </details>
+    <details class="faq">
+      <summary>Does it need an account or a cloud service?</summary>
+      <p>No Sync Plumber account and no paid cloud. It runs on your own PC. It signs in to Twitch only when a feature needs your stream key for the standby, and to Discord only for help tickets — in your browser, never with your password. See the <a href="privacy.html">privacy policy</a>.</p>
+    </details>
+    <details class="faq">
+      <summary>What happens if OBS crashes?</summary>
+      <p>When OBS crashes, freezes or closes while you are live on this PC, the rescue logic saves the logs, tries safe fixes, reloads OBS, restores the scene and mutes, and goes live again inside Twitch's 90-second Disconnect Protection hold. A warm standby can put your be-right-back screen on air during the gap. It never raids, and it never brings back a stream you ended yourself.</p>
+    </details>
+    <details class="faq">
+      <summary>Can I use it with colour blindness?</summary>
+      <p>Yes — that was designed in from the start. Every state has a label, a shape and a pattern as well as a colour. Four skins each work in Beautiful mode and Colour-blind mode, with three published palettes checked against three colour-vision models. Colour-blind mode changes signal and chart colours, not your layout or features.</p>
+    </details>
+    <details class="faq">
+      <summary>Where do updates go?</summary>
+      <p>The <a href="progress.html">progress page</a> is updated as each stage starts and finishes. Legal terms live in the <a href="terms.html">terms of service</a> and <a href="privacy.html">privacy policy</a>.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./"><img src="icon.png" alt="">Sync Plumber</a>
+        <p>A Windows companion for OBS Studio: sync, audio setup, a performance guardian, and a be-right-back standby when OBS fails. Built and used by one streaming channel.</p>
+        <p class="legal-meta">In development · Not for sale · No download yet</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#sync">Sync</a></li>
+          <li><a href="#guardian">Performance guardian</a></li>
+          <li><a href="#recovery">Recovery</a></li>
+          <li><a href="#accessibility">Accessibility</a></li>
+          <li><a href="progress.html">Progress</a></li>
+          <li><a href="replays.html">Recovery replays</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="terms.html">Terms of service</a></li>
+          <li><a href="https://github.com/Predasus/predasus.github.io/issues" rel="noopener">Contact on GitHub</a></li>
+          <li><a href="../">Predasus apps</a></li>
+        </ul>
+      </div>
+      <div class="credits">
+        <p><strong>Icon credits.</strong> The icon is a collage: the OBS Studio logo (<a href="https://commons.wikimedia.org/wiki/File:OBS_Studio_logo.png" rel="noopener">Hugh “Jim” Bailey / OBS Project</a>, GPL-2.0; a trademark of the OBS Project, used only to refer to OBS Studio — not endorsed by OBS), the band aid from <a href="https://commons.wikimedia.org/wiki/File:BandageWhiteBackground.jpg" rel="noopener">BandageWhiteBackground.jpg</a> by Raysonho @ Open Grid Scheduler / Grid Engine (CC0 1.0), and the sledgehammer from <a href="https://commons.wikimedia.org/wiki/File:Setzhammer.jpg" rel="noopener">Setzhammer.jpg</a> by Reiner Flassig (CC BY-SA 2.0 DE). The icon is shared under <a href="https://creativecommons.org/licenses/by-sa/2.0/de/deed.en" rel="noopener">CC BY-SA 2.0 DE</a>. Sync Plumber is an independent project, not affiliated with or endorsed by OBS Project or Twitch.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
 </html>
