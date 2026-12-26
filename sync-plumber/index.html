@@ -167,6 +167,77 @@
       <div class="rung"><b>5 · RESCUE</b><span>If OBS is gone, the recovery rules take over</span></div>
     </div>
     <p class="chart-foot">Practice mode is the default. The guardian never restarts or stops your stream to “fix” performance — anything live that needs that asks first.</p>
+
+    <div class="split mt-32" style="align-items:center">
+      <div>
+        <span class="eyebrow">Scene complexity warning</span>
+        <h3 class="section-title" style="font-size:clamp(1.7rem,3.2vw,2.4rem)">A heavy scene gets named, not guessed at.</h3>
+        <p class="lede">A scene, one source or a whole collection can quietly eat the frame budget. Sync Plumber scores every scene from the scene collection, links scene switches to OBS's own render time and skipped frames while you are live, and — with the stream stopped — measures each scene's real render cost.</p>
+        <div class="pills">
+          <span class="pill accent">Measured vs estimated, always labelled</span>
+          <span class="pill">Fixes from 15 years of field rules</span>
+          <span class="pill">Never rewrites a scene</span>
+        </div>
+        <p class="chart-foot" style="margin-left:0">Fixes are a ladder of buttons: before going live, on the next pause, or ask me first. Nothing that reloads a source, a browser or a device runs while you are live; the only live action is switching to a Safe scene you prepared, and only when armed. Stock OBS cannot report per-source cost, so Sync Plumber never pretends to know one.</p>
+      </div>
+      <figure style="margin:0">
+        <img src="assets/scene-check.png" width="1480" height="940" alt="Scene check dialog design preview: scenes scored Calm, Watch and Heavy, estimated and measured cost against the 16.7 ms frame budget, and fixes with rung tags.">
+        <figcaption class="caption">Scene check dialog, design preview with sample scenes — not a screenshot of finished software.</figcaption>
+      </figure>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3>One scene against the 16.7 ms frame budget</h3>
+        <span>Design cost model · illustrative scene, not a measurement</span>
+      </div>
+      <div class="chart">
+        <svg viewBox="0 0 860 240" role="img" aria-label="Horizontal bar chart against the 16.7 ms frame budget at 60 fps. Illustrative scene Live: estimated 66 percent (11.0 ms), made of a full-canvas browser overlay 33, a capture card at 4K shown at 1080p 12, three shader filters 9, a 1440p webcam 6 and Studio Mode 6. Measured by live correlation: 89 percent (14.9 ms) over 42 samples. Scene Talking: estimated 7 percent. Warn line at 70 percent of the budget (11.7 ms).">
+          <defs>
+            <linearGradient id="gSceneWarn" x1="0" x2="1"><stop offset="0" stop-color="#f5b83d"/><stop offset="1" stop-color="#e08a2e"/></linearGradient>
+          </defs>
+          <line x1="230" y1="6" x2="230" y2="206" class="grid-line"/>
+          <line x1="375" y1="6" x2="375" y2="206" class="grid-line"/>
+          <line x1="520" y1="6" x2="520" y2="206" class="grid-line"/>
+          <line x1="665" y1="6" x2="665" y2="206" class="grid-line"/>
+          <line x1="810" y1="0" x2="810" y2="206" class="hold-line"/>
+          <line x1="636" y1="6" x2="636" y2="206" stroke="rgba(255,255,255,.38)" stroke-width="1.2" stroke-dasharray="4 4"/>
+          <text x="632" y="18" font-size="11" text-anchor="end" class="c-muted">warn line · 70% (11.7 ms)</text>
+          <text x="810" y="18" font-size="11" text-anchor="end" class="c-muted">frame budget · 16.7 ms</text>
+
+          <text x="0" y="44" font-size="14" class="c-text">Live · estimated</text>
+          <rect x="230" y="33" width="191.4" height="14" fill="#49c6ff"/>
+          <rect x="421.4" y="33" width="69.6" height="14" fill="#5b8cff"/>
+          <rect x="491" y="33" width="52.2" height="14" fill="#8a7cf0"/>
+          <rect x="543.2" y="33" width="34.8" height="14" fill="#33a6dd"/>
+          <rect x="578" y="33" width="34.8" height="14" fill="#8b98ad"/>
+          <text x="622" y="45" font-size="13" font-weight="600" class="c-bright">66% · 11.0 ms</text>
+
+          <text x="0" y="104" font-size="14" class="c-text">Live · measured</text>
+          <rect x="230" y="93" width="516.2" height="14" rx="7" fill="url(#gSceneWarn)"/>
+          <text x="756" y="105" font-size="13" font-weight="600" class="c-bright">89% · 14.9 ms</text>
+
+          <text x="0" y="164" font-size="14" class="c-text">Talking · estimated</text>
+          <rect x="230" y="153" width="40.6" height="14" rx="7" fill="#49c6ff"/>
+          <text x="280" y="165" font-size="13" font-weight="600" class="c-bright">7%</text>
+
+          <line x1="230" y1="206" x2="810" y2="206" class="grid-line"/>
+          <text x="230" y="226" font-size="11" text-anchor="middle" class="c-faint">0%</text>
+          <text x="375" y="226" font-size="11" text-anchor="middle" class="c-faint">25%</text>
+          <text x="520" y="226" font-size="11" text-anchor="middle" class="c-faint">50%</text>
+          <text x="665" y="226" font-size="11" text-anchor="middle" class="c-faint">75%</text>
+          <text x="810" y="226" font-size="11" text-anchor="middle" class="c-faint">100%</text>
+        </svg>
+      </div>
+      <div class="legend">
+        <span><i style="background:#49c6ff"></i>Browser overlay, full canvas, 3D, uncapped · 33</span>
+        <span><i style="background:#5b8cff"></i>Capture card at 4K shown at 1080p · 12</span>
+        <span><i style="background:#8a7cf0"></i>Three shader filters · 9</span>
+        <span><i style="background:#33a6dd"></i>Webcam at 1440p · 6</span>
+        <span><i style="background:#8b98ad"></i>Studio Mode · 6</span>
+      </div>
+      <p class="chart-foot">Illustrative scene scored with the design's starting weights (percent of the 16.7 ms budget at 60 fps): browser overlay 20 + 6 + 4 + 3, capture card 12, filters 9, webcam 6, Studio Mode 6 = 66% estimated → <strong>Heavy</strong>. The measured bar shows what the live correlation reports when a scene is heavier than the rest of the session (here 42 samples). Neither bar is a measurement of a real stream; the weights are calibrated on the streaming PC, and every value is labelled Measured or Estimated wherever it appears.</p>
+    </div>
   </div>
 </section>
 
