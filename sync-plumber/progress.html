@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#05070b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Progress — Sync Plumber">
-<meta property="og:description" content="26% built: rescue rules done, the OBS link, the Get ready audit and the performance guardian with the scene complexity warning written and tested against a fake OBS. Stage 5, audio sync, is in progress.">
+<meta property="og:description" content="30% built: rescue rules done; the OBS link, the Get ready audit, the performance guardian with the scene complexity warning, and audio sync written and tested against a fake OBS. Stage 6, the BRB builder, is in progress.">
 <meta property="og:url" content="https://predasus.github.io/sync-plumber/progress.html">
 <meta property="og:image" content="https://predasus.github.io/sync-plumber/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -36,8 +36,8 @@
 <section class="inner-hero">
   <div class="wrap">
     <span class="eyebrow">Progress</span>
-    <h1>Stage 1 of 14 complete.<br><span class="grad">Three more in code. Stage 5 under way.</span></h1>
-    <p class="lede">A measured percentage, not a vibe. Each of the 14 stages is worth the same; inside a stage, progress is the share of its deliverables that are built and tested. Each stage leaves something concrete behind: a test that passes, a page you can play, a number measured on real OBS. This page is updated at every step. Last updated December 26, 2026, 14:15 ET.</p>
+    <h1>Stage 1 of 14 complete.<br><span class="grad">Four more in code. Stage 6 under way.</span></h1>
+    <p class="lede">A measured percentage, not a vibe. Each of the 14 stages is worth the same; inside a stage, progress is the share of its deliverables that are built and tested. Each stage leaves something concrete behind: a test that passes, a page you can play, a number measured on real OBS. This page is updated at every step. Last updated December 26, 2026, 15:05 ET.</p>
   </div>
 </section>
 
@@ -45,16 +45,16 @@
   <div class="wrap">
     <div class="progress-card">
       <div class="progress-top">
-        <div class="big">26<small>% built · 1 of 14 stages complete</small></div>
-        <p>Stage 1 — rescue decision logic — <span style="color:#8ff0c0;font-weight:600">done</span>. Stages 2, 3 and 4 — the OBS link and telemetry, the Get ready audit with its pre-live scene check, and the performance guardian with the scene complexity warning — <span style="color:#9fe0ff;font-weight:600">written and tested against a fake OBS</span>; their live checks wait for real OBS. Stage 5 — audio sync and setup — <span style="color:#9fe0ff;font-weight:600">in progress</span>.</p>
+        <div class="big">30<small>% built · 1 of 14 stages complete</small></div>
+        <p>Stage 1 — rescue decision logic — <span style="color:#8ff0c0;font-weight:600">done</span>. Stages 2, 3, 4 and 5 — the OBS link and telemetry, the Get ready audit with its pre-live scene check, the performance guardian with the scene complexity warning, and audio sync (pause-only apply, session lock, the clap test) — <span style="color:#9fe0ff;font-weight:600">written and tested against a fake OBS</span>; their live checks wait for real OBS. Stage 6 — the BRB builder — <span style="color:#9fe0ff;font-weight:600">in progress</span>.</p>
       </div>
-      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stages 2 to 5 in progress, stages 6 to 14 not started.">
-        <span class="seg done"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span>
+      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stages 2 to 6 in progress, stages 7 to 14 not started.">
+        <span class="seg done"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span>
       </div>
       <div class="phases">
         <div class="phase"><b>Foundation · 1 of 1</b><span>Stage 1 · rescue rules</span></div>
-        <div class="phase"><b>Sync guardian · in progress</b><span>Stages 2–5</span></div>
-        <div class="phase"><b>Resilience &amp; help · 0 of 4</b><span>Stages 6–9</span></div>
+        <div class="phase"><b>Sync guardian · 4 of 4 in code</b><span>Stages 2–5</span></div>
+        <div class="phase"><b>Resilience &amp; help · in progress</b><span>Stages 6–9</span></div>
         <div class="phase"><b>Ship · 0 of 5</b><span>Stages 10–14</span></div>
       </div>
     </div>
@@ -63,7 +63,7 @@
       <div class="stat"><b>1 <em>/ 14</em></b><span>stages complete</span></div>
       <div class="stat"><b>10,000</b><span>simulated disasters passed with every safety rule intact</span></div>
       <div class="stat"><b>2,005</b><span>colour checks pass · 0 fail · 4 flagged tritan warnings</span></div>
-      <div class="stat"><b>17</b><span>offline tests against a fake OBS — connection, auth, requests, events, snapshot, telemetry, the Get ready audit, and the scene guard applying fixes and running the scene check</span></div>
+      <div class="stat"><b>18</b><span>offline tests against a fake OBS — connection, auth, requests, events, snapshot, telemetry, the Get ready audit, the scene guard, and the sync offsets applied on a pause and locked</span></div>
     </div>
   </div>
 </section>
@@ -90,7 +90,7 @@
         <div class="num">02</div>
         <div>
           <h3>OBS link and telemetry</h3>
-          <p>Connect to OBS's built-in WebSocket, subscribe to events, poll <code>GetStats</code> and <code>GetStreamStatus</code> on a fast tick, and snapshot every input, filter, sync offset, scene and output. Follow a stream, start one, and tell a person's Stop Streaming from a failure. <strong style="color:#c8d1e0">Done in code:</strong> the obs-websocket v5 protocol with authentication, typed read and change requests, events, a full snapshot in one pass, telemetry deltas, and a fake OBS with 17 offline tests. <strong style="color:#c8d1e0">Left:</strong> the live readout and measured round-trip and reaction times on real OBS.</p>
+          <p>Connect to OBS's built-in WebSocket, subscribe to events, poll <code>GetStats</code> and <code>GetStreamStatus</code> on a fast tick, and snapshot every input, filter, sync offset, scene and output. Follow a stream, start one, and tell a person's Stop Streaming from a failure. <strong style="color:#c8d1e0">Done in code:</strong> the obs-websocket v5 protocol with authentication, typed read and change requests, events, a full snapshot in one pass, telemetry deltas, and a fake OBS with 18 offline tests. <strong style="color:#c8d1e0">Left:</strong> the live readout and measured round-trip and reaction times on real OBS.</p>
         </div>
         <span class="pill accent">Code done · waits for OBS</span>
       </article>
@@ -117,18 +117,18 @@
         <div class="num">05</div>
         <div>
           <h3>Audio sync and setup</h3>
-          <p>A saved offset table per device; apply only on a pause (write ±1 ms, then the target — a real OBS bench finding); verify with a short test recording; lock for the session; watch for device, rate or offset changes; check Low Latency Audio Buffering. <strong style="color:#c8d1e0">In progress:</strong> the saved offset table is written; the pause-only apply plan, the clap-gap verifier, the lock and drift watch, and the buffering check are next. <strong style="color:#c8d1e0">Done when:</strong> the guided check aligns a real mic and camera and the recording proves it.</p>
+          <p>A saved offset table per device; apply only on a pause (write ±1 ms, then the target — a real OBS bench finding); verify with a short test recording; lock for the session; watch for device, rate or offset changes; check Low Latency Audio Buffering. <strong style="color:#c8d1e0">Done in code:</strong> the saved per-device offset table; the pause-only apply plan (one move: target ±1 ms, wait 100 ms, target; refused while live; read back and verified); the session lock, which reports a moved offset, a swapped device or a missing input and fixes nothing live; the clap-gap test, which reads one clap on two tracks, names a late or early track and suggests the new offset; and the 48 kHz + Low Latency Audio Buffering check. <strong style="color:#c8d1e0">Left:</strong> verified with a real recording of a clap on Chris's PC.</p>
         </div>
-        <span class="pill accent">In progress</span>
+        <span class="pill accent">Code done · waits for OBS</span>
       </article>
 
-      <article class="stage-row">
+      <article class="stage-row next">
         <div class="num">06</div>
         <div>
           <h3>BRB builder</h3>
-          <p>First template: the “technical difficulties” hands-over-face parody, using the streamer's own logo. Then text and placement, gradients, logo-derived patterns and a credited icon and meme library. Exports a browser-source HTML page, a PNG still and a pre-encoded loop.</p>
+          <p>First template: the “technical difficulties” hands-over-face parody, using the streamer's own logo. Then text and placement, gradients, logo-derived patterns and a credited icon and meme library. Exports a browser-source HTML page, a PNG still and a pre-encoded loop. <strong style="color:#c8d1e0">In progress:</strong> the BRB spec model and the hands-over-face template first.</p>
         </div>
-        <span class="pill">Planned</span>
+        <span class="pill accent">In progress</span>
       </article>
 
       <article class="stage-row">
@@ -245,6 +245,10 @@
       <h2 class="section-title">Latest first.</h2>
     </div>
     <details class="faq" open>
+      <summary>December 26, 2026 — Audio sync written and tested against a fake OBS (30% built)</summary>
+      <p>Stage 5 is in code. Offsets are changed only on a pause, and the way real OBS demanded: write the target nudged 1 ms, wait 100 ms, write the target, read it back and check it — one move instead of a staircase. While live, the offsets are locked: a moved offset, a swapped device or a missing input is reported and fixed on the next pause, never under the stream. The clap test reads a short recording of one clap on two tracks (the source and a reference), names which track is late or early and suggests the new offset, ignoring room noise and implausible gaps. The 48 kHz and Low Latency Audio Buffering check gives plain advice for each state. Everything runs end to end against the fake OBS: plan, two writes, read-back, lock, a drift reported, the fix on the pause. 139 core tests and 18 OBS tests pass. What waits for real OBS: a real recording of a clap on Chris's PC. Stage 6, the BRB builder with the “technical difficulties” hands-over-face template, is under way.</p>
+    </details>
+    <details class="faq">
       <summary>December 26, 2026 — Performance guardian and scene complexity warning written and tested against a fake OBS (26% built)</summary>
       <p>The guardian now reads OBS's counters and tells render-bound, encoder-bound and network-bound trouble apart, confirms a cause before it speaks, spots a burst of skipped frames against a quiet baseline, and returns a ladder of steps: practice mode only watches; nothing on the ladder starts, stops or restarts the stream. The scene complexity warning is in: a static estimate per scene with bands, per-source factors and red flags (for example a 4K capture shown at 1080p); fixes as a ladder of buttons, with exact changes for the safe ones and never offered while live; live correlation that names a scene measurably heavier than the others once it has enough samples; and the pre-live scene check that measures each scene for 10 seconds with the stream stopped. Everything runs end to end against the fake OBS: audit, apply four safe fixes, re-audit, then check two scenes. 115 core tests and 17 OBS tests pass. What waits for real OBS: the practice-mode check on a real overload, and calibrating the weights against OBS's own frame time. Stage 5, audio sync and setup, is under way.</p>
     </details>
