@@ -42,7 +42,7 @@
       <a class="btn btn-primary" href="progress.html">See the progress</a>
       <a class="btn btn-ghost" href="#sync">How it works</a>
     </div>
-    <div class="status-pill"><span class="dot"></span>In development · Stage 1 of 14 complete</div>
+    <div class="status-pill"><span class="dot"></span><!-- sp:pill -->In development · 26% built<!-- /sp:pill --></div>
   </div>
   <div class="hero-shot">
     <div class="frame">
@@ -435,39 +435,42 @@
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Progress</span>
-      <h2 class="section-title">Built in the open, stage by stage.</h2>
-      <p class="lede">Fourteen stages, each leaving something real to look at. Stage 1 — the rescue decision logic — is done and tested against a simulated OBS. Stages 2 to 11 — the OBS link and telemetry, the Get ready audit with its pre-live scene check, the performance guardian with the scene complexity warning, audio sync (pause-only apply, session lock, the clap test), the BRB builder with its “technical difficulties” card, the warm standby OBS that shows that card inside Twitch's hold, help tickets through Discord (a redacted ticket board with deadlines, and an offline-tested Discord bot), the triage model (a small case-based reasoner that picks only among a ticket's safe options when nobody answers, and falls back to the safest default), and the PC watcher (noticing OBS crash, freeze or vanish, saving its logs and crash report, clearing the crash marker, quick fixes with a backup, and starting OBS again), and the engine (one loop joining it all: an append-only journal, the scene, mutes and sync offsets put back before the stream goes live again, ticket deadlines decided by the triage model, and a standby that hands the stream back to the main OBS) — are written and tested offline; their live checks wait for real OBS and Twitch, and tickets wait for your Discord set-up. Stage 12, the real crash drills on your PC, is next. The percentage below is worked out from the deliverables in each stage and updated at every step.</p>
+      <h2 class="section-title">Written. Joined up. Proven.</h2>
+      <p class="lede">Three steps before any part of Sync Plumber counts as finished. The first is done for eleven of the fourteen stages. The next two are happening now.</p>
     </div>
 
     <div class="progress-card">
+      <!-- sp:top -->
       <div class="progress-top">
-        <div class="big">69<small>% built · 1 of 14 stages complete</small></div>
-        <p>Stage 1 done · Stages 2 to 11 written and tested offline · Stage 12 next: real crash drills. <span class="muted">Last updated December 26, 2026, 15:05 ET.</span></p>
+        <div class="big">26<small>% built · 0 of 14 stages finished</small></div>
+        <p>The parts are written. Now they are being joined into one working app and tried against a real OBS. It is not ready to use. <span class="muted">Last updated December 26, 2026, 16:55 ET.</span></p>
       </div>
-      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stages 2 to 11 code done, stages 12 to 14 not started.">
-        <span class="seg done"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span>
+      <!-- /sp:top -->
+      <!-- sp:table -->
+      <div class="steps-table" role="img" aria-label="written: 11 of 11 parts, joined up: 0 of 11 parts, proven: 0 of 11 parts.">
+        <div class="steps-row"><b>Written</b><span class="cells"><i class="full" title="01 Rescue rules"></i><i class="full" title="02 OBS link"></i><i class="full" title="03 Get ready"></i><i class="full" title="04 Guardian &amp; scene check"></i><i class="full" title="05 Audio sync"></i><i class="full" title="06 BRB builder"></i><i class="full" title="07 BRB standby"></i><i class="full" title="08 Tickets &amp; Discord"></i><i class="full" title="09 Triage model"></i><i class="full" title="10 PC watcher"></i><i class="full" title="11 Engine &amp; handover"></i></span><em>11 of 11</em></div>
+        <div class="steps-row"><b>Joined up</b><span class="cells"><i class="none" title="01 Rescue rules"></i><i class="none" title="02 OBS link"></i><i class="none" title="03 Get ready"></i><i class="none" title="04 Guardian &amp; scene check"></i><i class="none" title="05 Audio sync"></i><i class="none" title="06 BRB builder"></i><i class="none" title="07 BRB standby"></i><i class="none" title="08 Tickets &amp; Discord"></i><i class="none" title="09 Triage model"></i><i class="none" title="10 PC watcher"></i><i class="none" title="11 Engine &amp; handover"></i></span><em>0 of 11</em></div>
+        <div class="steps-row"><b>Proven</b><span class="cells"><i class="none" title="01 Rescue rules"></i><i class="none" title="02 OBS link"></i><i class="none" title="03 Get ready"></i><i class="none" title="04 Guardian &amp; scene check"></i><i class="none" title="05 Audio sync"></i><i class="none" title="06 BRB builder"></i><i class="none" title="07 BRB standby"></i><i class="none" title="08 Tickets &amp; Discord"></i><i class="none" title="09 Triage model"></i><i class="none" title="10 PC watcher"></i><i class="none" title="11 Engine &amp; handover"></i></span><em>0 of 11</em></div>
       </div>
-      <div class="phases">
-        <div class="phase"><b>Foundation · 1 of 1</b><span>Stage 1 · rescue rules</span></div>
-        <div class="phase"><b>Sync guardian · 4 of 4 in code</b><span>Stages 2–5</span></div>
-        <div class="phase"><b>Resilience &amp; help · 4 of 4 in code</b><span>Stages 6–9</span></div>
-        <div class="phase"><b>Ship · 2 of 5</b><span>Stages 10–14</span></div>
-      </div>
-      <div class="stage-chips" aria-label="Stage statuses">
-        <span class="chip done">01 Rescue rules ✓</span>
-        <span class="chip next">02 OBS link · code done</span>
-        <span class="chip next">03 Get ready · code done</span>
-        <span class="chip next">04 Guardian &amp; scene check · code done</span>
-        <span class="chip next">05 Audio sync · code done</span>
-        <span class="chip next">06 BRB builder · code done</span>
-        <span class="chip next">07 BRB standby · code done</span>
-        <span class="chip next">08 Tickets &amp; Discord · code done</span>
-        <span class="chip next">09 Triage model · code done</span>
-        <span class="chip next">10 PC watcher · code done</span>
-        <span class="chip next">11 Engine &amp; handover · code done</span>
-        <span class="chip next">12 Crash drills · now</span>
+      <p class="steps-note">One block for each of the first eleven parts. Then come the crash drills (0 of 3), the window (0 of 5), the Windows build (0 of 4).</p>
+      <!-- /sp:table -->
+      <div class="stage-chips" aria-label="The fourteen stages">
+        <!-- sp:chips -->
+        <span class="chip next">01 Rescue rules</span>
+        <span class="chip next">02 OBS link</span>
+        <span class="chip next">03 Get ready</span>
+        <span class="chip next">04 Guardian &amp; scene check</span>
+        <span class="chip next">05 Audio sync</span>
+        <span class="chip next">06 BRB builder</span>
+        <span class="chip next">07 BRB standby</span>
+        <span class="chip next">08 Tickets &amp; Discord</span>
+        <span class="chip next">09 Triage model</span>
+        <span class="chip next">10 PC watcher</span>
+        <span class="chip next">11 Engine &amp; handover</span>
+        <span class="chip">12 Crash drills</span>
         <span class="chip">13 Window</span>
         <span class="chip">14 Windows build</span>
+        <!-- /sp:chips -->
       </div>
       <div class="progress-cta">
         <p>What each stage does, what it leaves to look at, and what is proven so far.</p>
@@ -485,7 +488,7 @@
     </div>
     <details class="faq" open>
       <summary>Is Sync Plumber available yet?</summary>
-      <p>No. It is in development for one streaming channel, not for sale, and there is nothing to download yet. Stage 1 of 14 is complete and Stages 2 to 11 are code done, waiting on checks against real OBS and Twitch, and tickets on your Discord set-up; the progress page is the place to see what has actually been built and tested.</p>
+      <p>No. It is in development for one streaming channel, not for sale, and there is nothing to download yet. The parts are written and are now being joined into one app and tried against a real OBS. The progress page shows what has actually been proven.</p>
     </details>
     <details class="faq">
       <summary>Does it replace OBS?</summary>
