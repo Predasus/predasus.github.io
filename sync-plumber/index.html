@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sync Plumber</title>
-<meta name="description" content="A Windows program beside OBS that brings your Twitch stream back when OBS crashes, on your own PC.">
+<meta name="description" content="A Windows program beside OBS that keeps your sources in sync, guards OBS performance, and brings your stream back with a be-right-back screen when OBS crashes, on your own PC.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -13,21 +13,28 @@
 <img class="icon" src="icon.png" alt="">
 <h1>Sync Plumber</h1>
 <p class="small">December 26, 2026</p>
-<p class="lead">A Windows program that sits beside OBS. When OBS crashes, freezes or closes during a stream, it reloads OBS and goes live again inside Twitch's 90 second hold.</p>
+<p class="lead">A Windows program that sits beside OBS and guards your stream. It keeps every source in sync at the lowest latency it can, spends spare CPU and GPU on protecting the stream, sets audio up right every time, and gets you live faster. If OBS crashes or freezes, it puts a be-right-back screen on air inside Twitch's 90 second hold, reloads OBS and goes live again.</p>
 <p>Sync Plumber is being made for one streaming channel. It is still in development: it is not for sale and cannot be downloaded here yet.</p>
 <h2>What it is being built to do</h2>
 <ul>
+<li>Read OBS's state many times a second, with as little lag as possible.</li>
+<li>Keep your sources in sync: save each device's audio offset, apply it before you go live rather than under the stream, and prove it with a short test recording.</li>
+<li>Set audio up right every time: same sample rate on every device, the right inputs, tracks and mutes, offsets that match the gear.</li>
+<li>Guard performance: tell trouble on the PC, in the encoder and on the network apart, and handle spikes before they reach the stream.</li>
+<li>Get you live faster with a one-button Get ready check.</li>
+<li>Build a be-right-back screen: your own text, gradients, patterns made from your logo and a library of icons, including a tongue-in-cheek “technical difficulties” card with your logo in its hands.</li>
+<li>Keep a second OBS warm, so when the main one dies the be-right-back screen goes on air inside Twitch's hold instead of the Twitch error screen.</li>
 <li>Watch OBS for a crash, a freeze or a sudden close while you are live.</li>
 <li>Save OBS's logs and crash report, and try safe fixes before reloading it.</li>
-<li>Reload OBS, put the same scene and the same mutes back, and go live again in time.</li>
+<li>Reload OBS, put the same scene, the same mutes and the same sync offsets back, and go live again in time.</li>
 <li>Wait at least 10 seconds after the drop before going live again, so Twitch sees the drop and keeps the stream open.</li>
 <li>Never raid, and never bring back a stream you ended yourself.</li>
 <li>Start in practice mode: it watches and reports what it would have done, without touching OBS.</li>
 </ul>
 <h2>What it does not do yet</h2>
-<p>Sync Plumber only covers OBS failing on the same PC. A phone hand-off, cover for a dropped internet connection and audio sync are not part of this version. The decision code is written and tested against a simulated OBS; the parts that talk to a real OBS come next.</p>
+<p>Sync Plumber covers OBS on the same PC. A phone hand-off and cover for a dropped internet connection are not part of this version. Only the rescue decisions are written and tested so far, against a simulated OBS. The sync guardian, the Get ready check, the be-right-back builder and the warm standby are researched and planned; the parts that talk to a real OBS come next.</p>
 <h2>No sign-in</h2>
-<p>Sync Plumber has no account and does not ask you to sign in to anything. It talks only to OBS on your PC.</p>
+<p>Sync Plumber has no account and does not ask you to sign in to anything. It talks to OBS on your PC, and to Twitch only to check the connection and to send the be-right-back screen through OBS when the standby covers a gap.</p>
 <h2>Icon credits</h2>
 <p>The icon is a collage. The pieces below were cut out, turned, scaled and shaded, then put together with five lines that run wavy into the OBS Studio logo and straight out of it on the right, plus a tile drawn in code.</p>
 <ul>
