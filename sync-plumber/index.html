@@ -22,8 +22,10 @@
 <li>Set audio up right every time: same sample rate on every device, the right inputs, tracks and mutes, offsets that match the gear.</li>
 <li>Guard performance: tell trouble on the PC, in the encoder and on the network apart, and handle spikes before they reach the stream.</li>
 <li>Get you live faster with a one-button Get ready check.</li>
+<li>Sign in to Twitch to read your stream key, so the warm standby can take over without you copying keys by hand.</li>
 <li>Build a be-right-back screen: your own text, gradients, patterns made from your logo and a library of icons, including a tongue-in-cheek “technical difficulties” card with your logo in its hands.</li>
 <li>Keep a second OBS warm, so when the main one dies the be-right-back screen goes on air inside Twitch's hold instead of the Twitch error screen.</li>
+<li>Ask for help when it is not sure: open a ticket to you, Aegis and your mods through a private Discord channel. If nobody answers in time, a small local triage model trained on the cases you provide picks among the safe choices and says why.</li>
 <li>Watch OBS for a crash, a freeze or a sudden close while you are live.</li>
 <li>Save OBS's logs and crash report, and try safe fixes before reloading it.</li>
 <li>Reload OBS, put the same scene, the same mutes and the same sync offsets back, and go live again in time.</li>
@@ -32,9 +34,14 @@
 <li>Start in practice mode: it watches and reports what it would have done, without touching OBS.</li>
 </ul>
 <h2>What it does not do yet</h2>
-<p>Sync Plumber covers OBS on the same PC. A phone hand-off and cover for a dropped internet connection are not part of this version. Only the rescue decisions are written and tested so far, against a simulated OBS. The sync guardian, the Get ready check, the be-right-back builder and the warm standby are researched and planned; the parts that talk to a real OBS come next.</p>
-<h2>No sign-in</h2>
-<p>Sync Plumber has no account and does not ask you to sign in to anything. It talks to OBS on your PC, and to Twitch only to check the connection and to send the be-right-back screen through OBS when the standby covers a gap.</p>
+<p>Sync Plumber covers OBS on the same PC. A phone hand-off and cover for a dropped internet connection are not part of this version. Only the rescue decisions are written and tested so far, against a simulated OBS. The sync guardian, the Get ready check, the be-right-back builder, the warm standby, the Discord help tickets and the triage model are researched and planned; the parts that talk to a real OBS come next.</p>
+<h2>Sign-in</h2>
+<p>Sync Plumber has no account of its own and never asks for your password. It asks you to sign in to two services, each only when a feature needs it:</p>
+<ul>
+<li><strong>Twitch</strong> (permission <em>channel:read:stream_key</em> only): to read your stream key so the warm standby can go live for you, and to confirm which channel is signed in.</li>
+<li><strong>Discord</strong> (to choose your private help-ticket channel and who gets pinged), plus a ticket bot in that channel. Tickets are posted only there, and never include your stream key, passwords or tokens.</li>
+</ul>
+<p>Watching OBS, the rescue rules in practice mode and the Get ready check work without signing in to anything. Sign-in happens in your browser, and the tokens stay on your PC, encrypted with Windows DPAPI.</p>
 <h2>Icon credits</h2>
 <p>The icon is a collage. The pieces below were cut out, turned, scaled and shaded, then put together with five lines that run wavy into the OBS Studio logo and straight out of it on the right, plus a tile drawn in code.</p>
 <ul>
