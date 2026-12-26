@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#05070b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Progress — Sync Plumber">
-<meta property="og:description" content="17% built: rescue rules done, the OBS link and the Get ready audit written and tested against a fake OBS. Stage 4, the performance guardian and scene check, is in progress.">
+<meta property="og:description" content="26% built: rescue rules done, the OBS link, the Get ready audit and the performance guardian with the scene complexity warning written and tested against a fake OBS. Stage 5, audio sync, is in progress.">
 <meta property="og:url" content="https://predasus.github.io/sync-plumber/progress.html">
 <meta property="og:image" content="https://predasus.github.io/sync-plumber/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -36,8 +36,8 @@
 <section class="inner-hero">
   <div class="wrap">
     <span class="eyebrow">Progress</span>
-    <h1>Stage 1 of 14 complete.<br><span class="grad">Two more in code. Thirteen stages to close.</span></h1>
-    <p class="lede">A measured percentage, not a vibe. Each of the 14 stages is worth the same; inside a stage, progress is the share of its deliverables that are built and tested. Each stage leaves something concrete behind: a test that passes, a page you can play, a number measured on real OBS. This page is updated at every step. Last updated December 26, 2026.</p>
+    <h1>Stage 1 of 14 complete.<br><span class="grad">Three more in code. Stage 5 under way.</span></h1>
+    <p class="lede">A measured percentage, not a vibe. Each of the 14 stages is worth the same; inside a stage, progress is the share of its deliverables that are built and tested. Each stage leaves something concrete behind: a test that passes, a page you can play, a number measured on real OBS. This page is updated at every step. Last updated December 26, 2026, 14:15 ET.</p>
   </div>
 </section>
 
@@ -45,11 +45,11 @@
   <div class="wrap">
     <div class="progress-card">
       <div class="progress-top">
-        <div class="big">17<small>% built · 1 of 14 stages complete</small></div>
-        <p>Stage 1 — rescue decision logic — <span style="color:#8ff0c0;font-weight:600">done</span>. Stage 2 — OBS link and telemetry — <span style="color:#9fe0ff;font-weight:600">written and tested against a fake OBS</span>; its live check waits for real OBS. Stage 3 — Get ready and sync audit — <span style="color:#9fe0ff;font-weight:600">written and tested against a fake OBS</span>; the pre-live scene check and the live run remain. Stage 4 — the guardian's diagnosis and the scene complexity warning — <span style="color:#9fe0ff;font-weight:600">in progress</span>.</p>
+        <div class="big">26<small>% built · 1 of 14 stages complete</small></div>
+        <p>Stage 1 — rescue decision logic — <span style="color:#8ff0c0;font-weight:600">done</span>. Stages 2, 3 and 4 — the OBS link and telemetry, the Get ready audit with its pre-live scene check, and the performance guardian with the scene complexity warning — <span style="color:#9fe0ff;font-weight:600">written and tested against a fake OBS</span>; their live checks wait for real OBS. Stage 5 — audio sync and setup — <span style="color:#9fe0ff;font-weight:600">in progress</span>.</p>
       </div>
-      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stages 2 to 4 in progress, stages 5 to 14 not started.">
-        <span class="seg done"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span>
+      <div class="seg-bar" role="img" aria-label="14-segment progress bar: stage 1 complete, stages 2 to 5 in progress, stages 6 to 14 not started.">
+        <span class="seg done"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg next"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span>
       </div>
       <div class="phases">
         <div class="phase"><b>Foundation · 1 of 1</b><span>Stage 1 · rescue rules</span></div>
@@ -63,7 +63,7 @@
       <div class="stat"><b>1 <em>/ 14</em></b><span>stages complete</span></div>
       <div class="stat"><b>10,000</b><span>simulated disasters passed with every safety rule intact</span></div>
       <div class="stat"><b>2,005</b><span>colour checks pass · 0 fail · 4 flagged tritan warnings</span></div>
-      <div class="stat"><b>16</b><span>offline tests against a fake OBS — connection, auth, requests, events, snapshot, telemetry, and the Get ready audit applying a fix</span></div>
+      <div class="stat"><b>17</b><span>offline tests against a fake OBS — connection, auth, requests, events, snapshot, telemetry, the Get ready audit, and the scene guard applying fixes and running the scene check</span></div>
     </div>
   </div>
 </section>
@@ -90,7 +90,7 @@
         <div class="num">02</div>
         <div>
           <h3>OBS link and telemetry</h3>
-          <p>Connect to OBS's built-in WebSocket, subscribe to events, poll <code>GetStats</code> and <code>GetStreamStatus</code> on a fast tick, and snapshot every input, filter, sync offset, scene and output. Follow a stream, start one, and tell a person's Stop Streaming from a failure. <strong style="color:#c8d1e0">Done in code:</strong> the obs-websocket v5 protocol with authentication, typed read and change requests, events, a full snapshot in one pass, telemetry deltas, and a fake OBS with 16 offline tests. <strong style="color:#c8d1e0">Left:</strong> the live readout and measured round-trip and reaction times on real OBS.</p>
+          <p>Connect to OBS's built-in WebSocket, subscribe to events, poll <code>GetStats</code> and <code>GetStreamStatus</code> on a fast tick, and snapshot every input, filter, sync offset, scene and output. Follow a stream, start one, and tell a person's Stop Streaming from a failure. <strong style="color:#c8d1e0">Done in code:</strong> the obs-websocket v5 protocol with authentication, typed read and change requests, events, a full snapshot in one pass, telemetry deltas, and a fake OBS with 17 offline tests. <strong style="color:#c8d1e0">Left:</strong> the live readout and measured round-trip and reaction times on real OBS.</p>
         </div>
         <span class="pill accent">Code done · waits for OBS</span>
       </article>
@@ -99,7 +99,7 @@
         <div class="num">03</div>
         <div>
           <h3>Get ready and sync audit</h3>
-          <p>One button checks the setup before you go live: profile, scenes and sources alive, video settings, 48 kHz and devices, tracks, mutes and monitoring, saved sync offsets per device, encoder, BRB scene and standby. A pre-live scene check measures each scene's real render cost with the stream stopped. Safe fixes are applied; the rest is reported as pass, fixed or needs you. <strong style="color:#c8d1e0">Done in code:</strong> the pre-flight checks (profile, scenes and sources, video, 48 kHz and devices, tracks, mutes, monitoring, saved offsets, encoder, outputs), the pass / fixed / needs-you report, the safe-fix planner that is only offered while the stream is stopped, and the saved per-device offset table. <strong style="color:#c8d1e0">Left:</strong> the pre-live scene check (built with Stage 4), and the one-button run on real OBS.</p>
+          <p>One button checks the setup before you go live: profile, scenes and sources alive, video settings, 48 kHz and devices, tracks, mutes and monitoring, saved sync offsets per device, encoder, BRB scene and standby. A pre-live scene check measures each scene's real render cost with the stream stopped. Safe fixes are applied; the rest is reported as pass, fixed or needs you. <strong style="color:#c8d1e0">Done in code:</strong> the pre-flight checks (profile, scenes and sources, video, 48 kHz and devices, tracks, mutes, monitoring, saved offsets, encoder, outputs), the pass / fixed / needs-you report, the safe-fix planner that is only offered while the stream is stopped, the saved per-device offset table, and the pre-live scene check: it visits each scene through OBS, holds it for 10 seconds with the stream stopped, and refuses to run while live. <strong style="color:#c8d1e0">Left:</strong> the one-button run on real OBS.</p>
         </div>
         <span class="pill accent">Code done · waits for OBS</span>
       </article>
@@ -108,18 +108,18 @@
         <div class="num">04</div>
         <div>
           <h3>The guardian's diagnosis</h3>
-          <p>Classify trouble from OBS's counters into render-bound, encoder-bound or network-bound; detect spikes from poll-to-poll differences; climb the action ladder from report to pre-live fix, armed bounded live action, ask, and rescue. Never stops the stream normally. Includes the <strong style="color:#c8d1e0">scene complexity warning</strong>: a static audit of every scene and the collection, scene switches correlated with OBS's render time and skipped frames while live, and fixes from 15 years of field rules as a ladder of buttons — it never rewrites a scene. <strong style="color:#c8d1e0">In progress:</strong> the diagnosis from OBS counters, spike detection, the scene cost audit and the live scene-switch correlation. <strong style="color:#c8d1e0">Done when:</strong> in practice mode it names the right cause on a real overload, and a heavy scene is named with cost close to OBS's own frame time.</p>
+          <p>Classify trouble from OBS's counters into render-bound, encoder-bound or network-bound; detect spikes from poll-to-poll differences; climb the action ladder from report to pre-live fix, armed bounded live action, ask, and rescue. Never stops the stream normally. Includes the <strong style="color:#c8d1e0">scene complexity warning</strong>: a static audit of every scene and the collection, scene switches correlated with OBS's render time and skipped frames while live, and fixes from 15 years of field rules as a ladder of buttons — it never rewrites a scene. <strong style="color:#c8d1e0">Done in code:</strong> render / encoder / network classification from the counters, cause confirmation and clearing, spike detection against a quiet baseline, the six-rung action ladder (practice mode only ever watches), the static scene audit with bands, per-source factors and red flags, the fix ladder (safe fixes with exact changes, never offered live; Ask steps; the Safe-scene switch only when armed and allowed), the live scene-switch correlation, and the pre-live scene check. <strong style="color:#c8d1e0">Left:</strong> verified in practice mode on a real overload on Chris's PC, and the weights calibrated against OBS's own frame time.</p>
         </div>
-        <span class="pill accent">In progress</span>
+        <span class="pill accent">Code done · waits for OBS</span>
       </article>
 
-      <article class="stage-row">
+      <article class="stage-row next">
         <div class="num">05</div>
         <div>
           <h3>Audio sync and setup</h3>
-          <p>A saved offset table per device; apply only on a pause (write ±1 ms, then the target — a real OBS bench finding); verify with a short test recording; lock for the session; watch for device, rate or offset changes; check Low Latency Audio Buffering. <strong style="color:#c8d1e0">Done when:</strong> the guided check aligns a real mic and camera and the recording proves it.</p>
+          <p>A saved offset table per device; apply only on a pause (write ±1 ms, then the target — a real OBS bench finding); verify with a short test recording; lock for the session; watch for device, rate or offset changes; check Low Latency Audio Buffering. <strong style="color:#c8d1e0">In progress:</strong> the saved offset table is written; the pause-only apply plan, the clap-gap verifier, the lock and drift watch, and the buffering check are next. <strong style="color:#c8d1e0">Done when:</strong> the guided check aligns a real mic and camera and the recording proves it.</p>
         </div>
-        <span class="pill">Planned</span>
+        <span class="pill accent">In progress</span>
       </article>
 
       <article class="stage-row">
@@ -245,6 +245,10 @@
       <h2 class="section-title">Latest first.</h2>
     </div>
     <details class="faq" open>
+      <summary>December 26, 2026 — Performance guardian and scene complexity warning written and tested against a fake OBS (26% built)</summary>
+      <p>The guardian now reads OBS's counters and tells render-bound, encoder-bound and network-bound trouble apart, confirms a cause before it speaks, spots a burst of skipped frames against a quiet baseline, and returns a ladder of steps: practice mode only watches; nothing on the ladder starts, stops or restarts the stream. The scene complexity warning is in: a static estimate per scene with bands, per-source factors and red flags (for example a 4K capture shown at 1080p); fixes as a ladder of buttons, with exact changes for the safe ones and never offered while live; live correlation that names a scene measurably heavier than the others once it has enough samples; and the pre-live scene check that measures each scene for 10 seconds with the stream stopped. Everything runs end to end against the fake OBS: audit, apply four safe fixes, re-audit, then check two scenes. 115 core tests and 17 OBS tests pass. What waits for real OBS: the practice-mode check on a real overload, and calibrating the weights against OBS's own frame time. Stage 5, audio sync and setup, is under way.</p>
+    </details>
+    <details class="faq">
       <summary>December 26, 2026 — Get ready audit written and tested against a fake OBS (17% built)</summary>
       <p>The pre-flight audit for Stage 3 is in: one pass checks profile, scenes and sources, video settings, 48 kHz and devices, tracks, mutes, monitoring, saved sync offsets per device, encoder and outputs. Each check comes back as pass, fixed, needs you or a note, and a fix is only offered while the stream is stopped. The audit runs end to end against the fake OBS and applies a fix through it. Still to come: the pre-live scene check, and the one-button run on real OBS. Stage 4, the performance guardian and the scene complexity warning, is under way.</p>
     </details>
@@ -276,7 +280,7 @@
       <summary>December 26, 2026 — Testing standard set at partner quality</summary>
       <p>Tuning and acceptance runs are done at 1440p60, 9,000 kbps with Enhanced Broadcasting on — not only at 720p — with routine tests on a separate account and true broadcasts only when a specific test requires one.</p>
     </details>
-    <p class="chart-foot">Next update: as Stage 4 (the guardian's diagnosis and the scene complexity warning) takes shape.</p>
+    <p class="chart-foot">Next update: as Stage 5 (audio sync and setup) takes shape, or sooner if the first live readout from real OBS changes a number.</p>
   </div>
 </section>
 </main>
