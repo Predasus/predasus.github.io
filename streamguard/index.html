@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StreamGuard</title>
+<meta name="description" content="A Windows program beside OBS that brings your Twitch stream back when OBS crashes, on your own PC.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body><div class="page">
+<nav><a href="./">StreamGuard</a><a href="terms.html">Terms of service</a><a href="privacy.html">Privacy policy</a></nav>
+<img class="icon" src="icon.png" alt="">
+<h1>StreamGuard</h1>
+<p class="lead">A Windows program that sits beside OBS. When OBS crashes, freezes or closes during a stream, it reloads OBS and goes live again inside Twitch's 90 second hold.</p>
+<p>StreamGuard is being made for one streaming channel. It is still in development: it is not for sale and cannot be downloaded here yet.</p>
+<h2>What it is being built to do</h2>
+<ul>
+<li>Watch OBS for a crash, a freeze or a sudden close while you are live.</li>
+<li>Save OBS's logs and crash report, and try safe fixes before reloading it.</li>
+<li>Reload OBS, put the same scene and the same mutes back, and go live again in time.</li>
+<li>Wait at least 10 seconds after the drop before going live again, so Twitch sees the drop and keeps the stream open.</li>
+<li>Never raid, and never bring back a stream you ended yourself.</li>
+<li>Start in practice mode: it watches and reports what it would have done, without touching OBS.</li>
+</ul>
+<h2>What it does not do yet</h2>
+<p>StreamGuard only covers OBS failing on the same PC. A phone hand-off, cover for a dropped internet connection and audio sync are not part of this version. The decision code is written and tested against a simulated OBS; the parts that talk to a real OBS come next.</p>
+<h2>No sign-in</h2>
+<p>StreamGuard has no account and does not ask you to sign in to anything. It talks only to OBS on your PC.</p>
+<h2>Contact</h2>
+<p>Write a message to Predasus <a href="https://github.com/Predasus/predasus.github.io/issues">on GitHub</a>. Messages there are public.</p>
+</div></body>
+</html>
