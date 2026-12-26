@@ -170,6 +170,13 @@ table.matrix{width:100%;border-collapse:collapse;min-width:620px}
 .steps-row i{height:16px;border-radius:5px;background:rgba(255,255,255,.05);box-shadow:0 0 0 1px rgba(255,255,255,.12) inset}
 .steps-row i.full{background:linear-gradient(90deg,#49c6ff,#5b8cff);box-shadow:none}
 .steps-row i.some{background:linear-gradient(135deg,#5b8cff 50%,rgba(255,255,255,.05) 50%);box-shadow:0 0 0 1px rgba(91,140,255,.6) inset}
+.milestones{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:2px}
+.milestones li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:16px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.45;color:var(--soft)}
+.milestones b{font-size:12.5px;font-weight:600;text-align:center;padding:3px 0;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.milestones .done b{color:#8ff0c0;border-color:rgba(50,213,131,.32);background:rgba(50,213,131,.09)}
+.milestones .now{color:var(--text);font-weight:600}
+.milestones .now b{color:#06121c;border-color:#49c6ff;background:#49c6ff}
+.milestones .later{color:var(--muted)}
 .steps-note{margin-top:14px;font-size:13px;color:var(--muted)}
 .phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
 .phase b{display:block;font-size:14px;letter-spacing:-.01em}
