@@ -42,7 +42,7 @@
       <a class="btn btn-primary" href="progress.html">See the progress</a>
       <a class="btn btn-ghost" href="#sync">How it works</a>
     </div>
-    <div class="status-pill"><span class="dot"></span><!-- sp:pill -->In development · 60% built<!-- /sp:pill --></div>
+    <div class="status-pill"><span class="dot"></span><!-- sp:pill -->In development · 63% built<!-- /sp:pill --></div>
   </div>
   <div class="hero-shot">
     <div class="frame">
@@ -131,8 +131,24 @@
       <span class="eyebrow">Performance guardian</span>
       <h2 class="section-title">Three problems look alike. It tells them apart.</h2>
       <p class="lede">A stuttering stream can mean the PC cannot draw the scene, the encoder cannot keep up, or the network is struggling. Each needs a different remedy. Sync Plumber reads OBS's own numbers and names the cause before it does anything.</p>
-      <div class="pills"><span class="pill accent">Tried on test machines</span><span class="pill">Planned · tuning OBS by itself</span></div>
+      <div class="pills"><span class="pill accent">Tried on test machines</span><span class="pill accent">Eases OBS by itself, on a test machine</span></div>
     </div>
+
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>A source too heavy</h3>
+        <p><strong>27 → 0</strong> frames lost a second. It found the source, and hid it 7 seconds after it began.</p>
+      </article>
+      <article class="card">
+        <h3>Other programs take the PC</h3>
+        <p><strong>46 → 1</strong> frames lost a second, without a change in the picture.</p>
+      </article>
+      <article class="card">
+        <h3>The upload too slow</h3>
+        <p>The bitrate went down in the running stream, and back up once there was room.</p>
+      </article>
+    </div>
+    <p class="chart-foot">Measured beside a real OBS on a test machine. It starts with what nobody notices, checks whether each step helped, undoes it if not, and gives everything back. It only hides a source, switches off a filter or lowers the bitrate if you allowed that one. It is off until you switch it on, and has not run on the streaming PC yet.</p>
 
     <div class="table-scroll">
       <table class="matrix">
@@ -158,7 +174,7 @@
       <div class="rung"><b>4 · ASK</b><span>Anything needing a restart is your call, first</span></div>
       <div class="rung"><b>5 · RESCUE</b><span>If OBS is gone, the recovery rules take over</span></div>
     </div>
-    <p class="chart-foot">Practice mode is the default. The guardian never restarts or stops your stream to “fix” performance. Today it works with fixed limits; learning what is normal on your PC is planned.</p>
+    <p class="chart-foot">Practice mode is the default. The guardian never restarts or stops your stream to “fix” performance. It learns what is normal for each of your scenes, and names one that has become heavier before a frame is lost.</p>
 
     <div class="split mt-32" style="align-items:center">
       <div>
@@ -464,27 +480,26 @@
     <div class="progress-card">
       <!-- sp:top -->
       <div class="progress-top">
-        <div class="big">60<small>% built</small></div>
+        <div class="big">63<small>% built</small></div>
         <ul class="facts">
-          <li class="tried"><b>15 of 20</b><span>stages run together in one program, tried on test machines only</span></li>
+          <li class="tried"><b>16 of 20</b><span>stages run together in one program, tried on test machines only</span></li>
           <li class="proven"><b>0 of 20</b><span>are proven on the streaming PC, the real Twitch or the real Discord</span></li>
-          <li class="fresh"><b>1 of 20</b><span>are not started</span></li>
+          <li class="fresh"><b>0 of 20</b><span>are not started</span></li>
         </ul>
       </div>
-      <div class="stage-bar" role="img" aria-label="20 stages, each filled as far as it is built" style="--n:20"><i title="01 Rescue rules"><b style="width:67%"></b></i><i title="02 OBS link"><b style="width:67%"></b></i><i title="03 Get ready"><b style="width:67%"></b></i><i title="04 Guardian and scene check"><b style="width:67%"></b></i><i title="05 Sync by hand"><b style="width:67%"></b></i><i title="06 Be-right-back card"><b style="width:67%"></b></i><i title="07 Standby"><b style="width:67%"></b></i><i title="08 Questions and Discord"><b style="width:67%"></b></i><i title="09 Learning from answers"><b style="width:67%"></b></i><i title="10 PC watcher"><b style="width:67%"></b></i><i title="11 Engine"><b style="width:67%"></b></i><i title="12 Crash drills"><b style="width:50%"></b></i><i title="13 Window"><b style="width:89%"></b></i><i title="14 Windows build"><b style="width:0%"></b></i><i title="15 Automatic sync"><b style="width:61%"></b></i><i title="16 Auto tuning"><b style="width:0%"></b></i><i title="17 Audio buffer"><b style="width:67%"></b></i><i title="18 Sign-in"><b style="width:67%"></b></i><i title="21 Raid mode"><b style="width:67%"></b></i><i title="22 Chat window"><b style="width:67%"></b></i></div>
+      <div class="stage-bar" role="img" aria-label="20 stages, each filled as far as it is built" style="--n:20"><i title="01 Rescue rules"><b style="width:67%"></b></i><i title="02 OBS link"><b style="width:67%"></b></i><i title="03 Get ready"><b style="width:67%"></b></i><i title="04 Guardian and scene check"><b style="width:67%"></b></i><i title="05 Sync by hand"><b style="width:67%"></b></i><i title="06 Be-right-back card"><b style="width:67%"></b></i><i title="07 Standby"><b style="width:67%"></b></i><i title="08 Questions and Discord"><b style="width:67%"></b></i><i title="09 Learning from answers"><b style="width:67%"></b></i><i title="10 PC watcher"><b style="width:67%"></b></i><i title="11 Engine"><b style="width:67%"></b></i><i title="12 Crash drills"><b style="width:50%"></b></i><i title="13 Window"><b style="width:89%"></b></i><i title="14 Windows build"><b style="width:0%"></b></i><i title="15 Automatic sync"><b style="width:61%"></b></i><i title="16 Auto tuning"><b style="width:67%"></b></i><i title="17 Audio buffer"><b style="width:67%"></b></i><i title="18 Sign-in"><b style="width:67%"></b></i><i title="21 Raid mode"><b style="width:67%"></b></i><i title="22 Chat window"><b style="width:67%"></b></i></div>
       <!-- /sp:top -->
       <!-- sp:latest -->
       <ul class="milestones">
-        <li class="now"><b>Now</b><span>NDI and Teleport sources found on the network, and a word when OBS can't receive them</span></li>
-        <li class="next"><b>Next</b><span>Auto tuning: a source that comes in unevenly gets a longer buffer, and a struggling OBS is eased, without a click</span></li>
-        <li class="later"><b>Later</b><span>All of it tried in a real OBS on a test machine</span></li>
+        <li class="now"><b>Now</b><span>Get ready by itself when OBS opens, with the rate each sound device really runs at</span></li>
+        <li class="next"><b>Next</b><span>All of it tried in a real OBS on a test machine</span></li>
         <li class="later"><b>Later</b><span>One installer with everything</span></li>
         <li class="now"><b>Now</b><span>An icon beside the clock, hotkeys, Windows notifications and starting with Windows</span></li>
         <li class="done"><b>Done</b><span>The chat window, with a pretend Twitch: reading, writing, answering, and back by itself after a drop</span></li>
       </ul>
       <!-- /sp:latest -->
       <div class="progress-cta">
-        <p>Every feature on one list: what works, what is being built, and what waits. Last updated <!-- sp:when -->December 27, 2026, 04:42 ET<!-- /sp:when -->.</p>
+        <p>Every feature on one list: what works, what is being built, and what waits. Last updated <!-- sp:when -->December 27, 2026, 08:06 ET<!-- /sp:when -->.</p>
         <a class="btn btn-primary" href="progress.html#features">See every feature</a>
       </div>
     </div>
@@ -560,6 +575,6 @@
   </div>
 </footer>
 
-<!-- words read at: 60% 3fb0cd2e -->
+<!-- words read at: 63% 90cfdfb9 -->
 </body>
 </html>
