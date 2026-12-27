@@ -42,12 +42,12 @@
       <a class="btn btn-primary" href="progress.html">See the progress</a>
       <a class="btn btn-ghost" href="#sync">How it works</a>
     </div>
-    <div class="status-pill"><span class="dot"></span><!-- sp:pill -->In development · 44% built<!-- /sp:pill --></div>
+    <div class="status-pill"><span class="dot"></span><!-- sp:pill -->In development · 43% built<!-- /sp:pill --></div>
   </div>
   <div class="hero-shot">
     <div class="frame">
       <div class="frame-bar"><i></i><i></i><i></i><span>Sync Plumber</span></div>
-      <img src="assets/app-live.png" width="2720" height="1720" alt="The Sync Plumber window beside OBS: live and protected, with the four steps of a rescue and OBS's performance.">
+      <img src="assets/app-live.png" width="2720" height="1720" alt="The Live page of Sync Plumber: eight sources as moving signals, how long each takes to arrive, its place in the mix, and what the app would change.">
     </div>
     <p class="caption">The real app beside a real OBS, on a test machine. It has not run on a streaming PC yet.</p>
   </div>
@@ -230,6 +230,28 @@
       </div>
       <p class="chart-foot">A made-up scene, scored with the starting weights in percent of the 16.7 ms that a frame has at 60 fps. Together they make 66%, which counts as <strong>Heavy</strong>. The second bar shows how a measured value would look beside it. Neither comes from a real stream, and the weights still have to be checked on the streaming PC.</p>
     </div>
+  </div>
+</section>
+
+<section class="section" id="window">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">The window</span>
+      <h2 class="section-title">See every signal. Then change it.</h2>
+      <p class="lede">Every source moves through its own lane, from the moment its sound comes in to its place in the mix. Lay two sources over each other, or before and after a change. Beside the graphs stands what the app would change, with a button for it.</p>
+      <div class="pills"><span class="pill accent">Tried on a test machine</span><span class="pill warn">Not yet · how full each buffer is</span></div>
+    </div>
+    <div class="split" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))">
+      <figure style="margin:0">
+        <img src="assets/app-compare.png" loading="lazy" width="2720" height="1720" alt="A vs B: the sound of two sources over each other, how far apart they play, and a button that makes them play together.">
+        <figcaption class="caption">A vs B: two sources, 40 ms apart.</figcaption>
+      </figure>
+      <figure style="margin:0">
+        <img src="assets/app-performance.png" loading="lazy" width="2720" height="1720" alt="Performance: graphs of drawing time against the time a frame has, frames a second, CPU, memory and lost frames.">
+        <figcaption class="caption">Performance: what OBS manages, and what it costs.</figcaption>
+      </figure>
+    </div>
+    <p class="caption">Real pictures of the window's pages beside a real OBS with eight pretend sources, on a test machine.</p>
   </div>
 </section>
 
@@ -438,14 +460,14 @@
     <div class="progress-card">
       <!-- sp:top -->
       <div class="progress-top">
-        <div class="big">44<small>% built</small></div>
+        <div class="big">43<small>% built</small></div>
         <ul class="facts">
           <li class="tried"><b>11 of 20</b><span>stages run together in one program, tried on test machines only</span></li>
           <li class="proven"><b>0 of 20</b><span>are proven on the streaming PC, the real Twitch or the real Discord</span></li>
           <li class="fresh"><b>3 of 20</b><span>are not started. The main job, automatic sync, has only just begun</span></li>
         </ul>
       </div>
-      <div class="stage-bar" role="img" aria-label="20 stages, each filled as far as it is built" style="--n:20"><i title="01 Rescue rules"><b style="width:67%"></b></i><i title="02 OBS link"><b style="width:67%"></b></i><i title="03 Get ready"><b style="width:67%"></b></i><i title="04 Guardian and scene check"><b style="width:67%"></b></i><i title="05 Sync by hand"><b style="width:67%"></b></i><i title="06 Be-right-back card"><b style="width:67%"></b></i><i title="07 Standby"><b style="width:67%"></b></i><i title="08 Questions and Discord"><b style="width:67%"></b></i><i title="09 Learning from answers"><b style="width:67%"></b></i><i title="10 PC watcher"><b style="width:67%"></b></i><i title="11 Engine"><b style="width:67%"></b></i><i title="12 Crash drills"><b style="width:50%"></b></i><i title="13 Window"><b style="width:71%"></b></i><i title="14 Windows build"><b style="width:0%"></b></i><i title="15 Automatic sync"><b style="width:0%"></b></i><i title="16 Auto tuning"><b style="width:0%"></b></i><i title="17 Audio buffer"><b style="width:17%"></b></i><i title="18 Sign-in"><b style="width:0%"></b></i><i title="21 Raid mode"><b style="width:0%"></b></i><i title="22 Chat window"><b style="width:0%"></b></i></div>
+      <div class="stage-bar" role="img" aria-label="20 stages, each filled as far as it is built" style="--n:20"><i title="01 Rescue rules"><b style="width:67%"></b></i><i title="02 OBS link"><b style="width:67%"></b></i><i title="03 Get ready"><b style="width:67%"></b></i><i title="04 Guardian and scene check"><b style="width:67%"></b></i><i title="05 Sync by hand"><b style="width:67%"></b></i><i title="06 Be-right-back card"><b style="width:67%"></b></i><i title="07 Standby"><b style="width:67%"></b></i><i title="08 Questions and Discord"><b style="width:67%"></b></i><i title="09 Learning from answers"><b style="width:67%"></b></i><i title="10 PC watcher"><b style="width:67%"></b></i><i title="11 Engine"><b style="width:67%"></b></i><i title="12 Crash drills"><b style="width:50%"></b></i><i title="13 Window"><b style="width:67%"></b></i><i title="14 Windows build"><b style="width:0%"></b></i><i title="15 Automatic sync"><b style="width:0%"></b></i><i title="16 Auto tuning"><b style="width:0%"></b></i><i title="17 Audio buffer"><b style="width:17%"></b></i><i title="18 Sign-in"><b style="width:0%"></b></i><i title="21 Raid mode"><b style="width:0%"></b></i><i title="22 Chat window"><b style="width:0%"></b></i></div>
       <!-- /sp:top -->
       <!-- sp:latest -->
       <ul class="milestones">
@@ -457,13 +479,15 @@
         <li class="later"><b>Later</b><span>Auto tuning: a source that comes in unevenly gets a longer buffer, and a struggling OBS is eased, without a click</span></li>
         <li class="later"><b>Later</b><span>All of it tried in a real OBS on a test machine</span></li>
         <li class="later"><b>Later</b><span>One installer with everything</span></li>
+        <li class="now"><b>Now</b><span>The rest of the window in the same new look</span></li>
+        <li class="next"><b>Next</b><span>Sign in to Twitch and Discord</span></li>
         <li class="now"><b>Now</b><span>Raid mode, with a pretend Twitch</span></li>
         <li class="next"><b>Next</b><span>The chat window, with a pretend Twitch</span></li>
-        <li class="done"><b>Done</b><span>Every feature on one list, finished, pending and on the backburner</span></li>
+        <li class="done"><b>Done</b><span>The new window: performance graphs, a page for the buffers, and "What I'd change" with a button for each suggestion</span></li>
       </ul>
       <!-- /sp:latest -->
       <div class="progress-cta">
-        <p>Every feature on one list: what works, what is being built, and what waits. Last updated <!-- sp:when -->December 27, 2026, 03:20 ET<!-- /sp:when -->.</p>
+        <p>Every feature on one list: what works, what is being built, and what waits. Last updated <!-- sp:when -->December 27, 2026, 04:20 ET<!-- /sp:when -->.</p>
         <a class="btn btn-primary" href="progress.html#features">See every feature</a>
       </div>
     </div>
@@ -539,6 +563,6 @@
   </div>
 </footer>
 
-<!-- words read at: 44% d0c01361 -->
+<!-- words read at: 43% bffe910e -->
 </body>
 </html>
