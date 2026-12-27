@@ -55,7 +55,7 @@
   <p>Nothing goes to Sync Plumber's maker. Sync Plumber talks to OBS on the same PC. When you use a feature that needs it, it also talks to:</p>
   <ul>
     <li><strong>Your other PC</strong>, on your home network only: while Sync Plumber is open it calls out its PC's name there, so that two of them can find each other. It also asks there which NDI sources can be received. Once you press Link on both, they compare clocks and tell each other the names of the sound sources, when their sound was made, and one number for how loud it was in every thousandth of a second. This is encrypted. The sound itself is never sent, and can't be made from those numbers.</li>
-    <li><strong>Twitch</strong>: when the standby covers a gap, OBS sends your be-right-back screen to Twitch. If you sign in to Twitch, Sync Plumber also asks Twitch whether the sign-in is still good, renews it, and reads your stream key when it sets up the standby and your OBS has none. It also reads your chat, sends what you write in it, looks up channels and who of those you follow is live, and starts or cancels a raid when you press the button.</li>
+    <li><strong>Twitch</strong>: when the standby covers a gap, OBS sends your be-right-back screen to Twitch. If you sign in to Twitch, Sync Plumber also asks Twitch whether the sign-in is still good, renews it, and reads your stream key: when it sets up the standby and your OBS has none, and to compare it with the key in your OBS, so that nobody raids from the wrong channel. That comparison is made on your PC, and the key is not kept for it. It also reads your chat, sends what you write in it, looks up channels and who of those you follow is live, and starts or cancels a raid when you press the button.</li>
     <li><strong>Discord</strong>: only if you sign in there or set up your own bot. Signing in reads who you are and which servers you are on. The bot looks up the channels of your servers when you press the button for it. When Sync Plumber asks a question there, what happened, the OBS performance readings and a short log excerpt go to the private channel you chose, with the stream key, passwords and tokens removed. The answers and button clicks come back the same way.</li>
   </ul>
   <p>Your stream key, your OBS password and your tokens are never sent in a ticket.</p>
@@ -63,7 +63,7 @@
   <h2>Twitch</h2>
   <p>You sign in on Twitch's own page, in your browser, and Sync Plumber never sees your password. It asks for these permissions:</p>
   <ul>
-    <li>Read your stream key, so that the standby can send your be-right-back screen.</li>
+    <li>Read your stream key, so that the standby can send your be-right-back screen, and so that Sync Plumber can tell whether OBS streams to the account you signed in with.</li>
     <li>Read chat, write in chat, start or stop a raid, and see which channels you follow. These are for the chat window and for raids. Sync Plumber only writes in chat when you press Send, and only starts or stops a raid when you press the button.</li>
     <li>Read what moderators can see: blocked terms, chat settings, unban requests, bans, chat messages, warnings, and who the moderators and VIPs are. Twitch only tells an app about a raid that you start on Twitch's own page if it has all of these. Sync Plumber uses them only for that.</li>
   </ul>
@@ -116,6 +116,6 @@
   </div>
 </footer>
 
-<!-- words read at: 60% ada56e1a -->
+<!-- words read at: 60% 775f986b -->
 </body>
 </html>
