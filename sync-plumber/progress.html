@@ -38,7 +38,7 @@
     <span class="eyebrow">Progress</span>
     <h1>Tried on test machines.<br><span class="grad">The real PC is ahead.</span></h1>
     <p class="lede"><!-- sp:line -->The parts run together in one program, but only on test machines. It has never run on the streaming PC or with the real Twitch. The main job, keeping every source in sync by itself, works there now: two real OBSs with pretend NDI and Teleport sources, lined up without a click. NDI and Teleport sources are found on the network, and auto tuning is still missing. It is not ready to use.<!-- /sp:line --></p>
-    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 04:40 ET<!-- /sp:when --></p>
+    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 04:42 ET<!-- /sp:when --></p>
   </div>
 </section>
 
@@ -144,7 +144,7 @@
       <p class="lede">“Works” means it runs in the app and was seen working on a test machine, with a pretend Twitch and Discord. What needs the streaming PC or the real Twitch is a line of its own, and is marked only when it was seen there.</p>
     </div>
     <!-- sp:features -->
-      <p class="feature-count"><b>69</b> work on a test machine · <b>7</b> being built now · <b>20</b> to do · <b>10</b> on the backburner</p>
+      <p class="feature-count"><b>70</b> work on a test machine · <b>7</b> being built now · <b>20</b> to do · <b>10</b> on the backburner</p>
       <div class="features">
         <section class="feature-area">
           <h3>Sync: every source together<small>14 of 15</small></h3>
@@ -229,7 +229,7 @@
           </ul>
         </section>
         <section class="feature-area">
-          <h3>Raids<small>8 of 9</small></h3>
+          <h3>Raids<small>9 of 10</small></h3>
           <p>It never raids by itself. A person picks the channel and starts the raid, every time.</p>
           <ul class="milestones">
             <li class="done"><b>Works</b><span>It notices a raid you start, in the window or on Twitch</span></li>
@@ -239,6 +239,7 @@
             <li class="done"><b>Works</b><span>When a channel can't be raided, it says why and lets you pick another</span></li>
             <li class="done"><b>Works</b><span>When OBS can't come back in time, you can still raid out from the window</span></li>
             <li class="done"><b>Works</b><span>When the raid has landed, it holds the stream a little longer and asks if it should end</span></li>
+            <li class="done"><b>Works</b><span>A raid only starts when the signed-in account is the channel OBS streams to</span></li>
             <li class="done"><b>Works</b><span>A test that shows no raid can start without a person</span></li>
             <li class="later"><b>To do</b><span>A real raid from a test channel</span></li>
           </ul>
@@ -810,6 +811,7 @@
       <ul>
         <li><strong>Raids:</strong> pick a channel you follow that is live, or find one by name, and press Raid. Protection stays on until the raid has landed. If OBS doesn't come back, you can still raid out from the window.</li>
         <li><strong>Never by itself.</strong> Only the button starts a raid, and a test watches that it stays that way.</li>
+        <li><strong>Never from the wrong channel.</strong> If you are signed in with another account than the one OBS streams to, raids are off and the page says why.</li>
         <li><strong>Chat:</strong> read it, write in it and answer someone. Subs, raids and announcements stand out.</li>
       </ul>
       <p>Tried on a test machine beside a real OBS, with a pretend Twitch. In that try OBS was closed in the middle of a raid and was live again about 14 seconds later. It has not met the real Twitch yet: Sync Plumber has to be registered there first. The number goes from 47% to 53%.</p>
@@ -1192,6 +1194,6 @@
   </div>
 </footer>
 
-<!-- words read at: 60% d3c888db -->
+<!-- words read at: 60% 3fb0cd2e -->
 </body>
 </html>
