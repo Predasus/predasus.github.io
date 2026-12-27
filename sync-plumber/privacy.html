@@ -41,7 +41,9 @@
     <li>Your settings, such as the timings, saved audio offsets for each device, the be-right-back screens you make and a copy of the logo on them, the training cases you give the triage model, and what Sync Plumber remembers about your OBS setup.</li>
     <li>The password OBS uses for its remote control, if Sync Plumber is given one, so it can talk to OBS on the same PC.</li>
     <li>The token of your own Discord bot, if you use one, encrypted by Windows so that only your Windows user can read it. It is never written to logs or tickets.</li>
-    <li>The standby OBS's own setup, kept apart from your main OBS settings. It holds a copy of the stream key from your OBS, so that the standby can go live.</li>
+    <li>If you sign in to Twitch: your channel's name and number, and the tokens Twitch gives Sync Plumber, encrypted by Windows so that only your Windows user can read them.</li>
+    <li>If you sign in to Discord: your name and number there and the names of your servers, encrypted the same way. Discord's token is given back as soon as those are read, and is not kept.</li>
+    <li>The standby OBS's own setup, kept apart from your main OBS settings. It holds a copy of the stream key, from your OBS or from Twitch if you signed in, so that the standby can go live.</li>
     <li>For the clap test, OBS makes one short recording. Sync Plumber listens to it on your PC and deletes it straight after.</li>
     <li>OBS's logs and crash reports, and notes Sync Plumber makes from them.</li>
     <li>A record of what Sync Plumber did and when, the help tickets it opened, and the OBS performance readings it saw, so it can show you what happened.</li>
@@ -50,22 +52,28 @@
   <h2>What is sent, and to whom</h2>
   <p>Nothing goes to Sync Plumber's maker. Sync Plumber talks to OBS on the same PC. When you use a feature that needs it, it also talks to:</p>
   <ul>
-    <li><strong>Twitch</strong>: when the standby covers a gap, OBS sends your be-right-back screen to Twitch. Sync Plumber itself doesn't sign in to Twitch and doesn't talk to it.</li>
-    <li><strong>Discord</strong>: only if you set up your own bot. When Sync Plumber asks a question there, what happened, the OBS performance readings and a short log excerpt go to the private channel you chose, with the stream key, passwords and tokens removed. The answers and button clicks come back the same way.</li>
+    <li><strong>Twitch</strong>: when the standby covers a gap, OBS sends your be-right-back screen to Twitch. If you sign in to Twitch, Sync Plumber also asks Twitch whether the sign-in is still good, renews it, and reads your stream key when it sets up the standby and your OBS has none.</li>
+    <li><strong>Discord</strong>: only if you sign in there or set up your own bot. Signing in reads who you are and which servers you are on. The bot looks up the channels of your servers when you press the button for it. When Sync Plumber asks a question there, what happened, the OBS performance readings and a short log excerpt go to the private channel you chose, with the stream key, passwords and tokens removed. The answers and button clicks come back the same way.</li>
   </ul>
   <p>Your stream key, your OBS password and your tokens are never sent in a ticket.</p>
 
   <h2>Twitch</h2>
-  <p>Sync Plumber does not keep your Twitch account, chat or stream data. It keeps only the copy of the stream key that the standby needs, on your PC. Your stream goes from OBS to Twitch the same way whether Sync Plumber is running or not; if the standby covers a gap, it sends a be-right-back screen to Twitch through OBS, and Twitch's own privacy policy applies to it.</p>
+  <p>You sign in on Twitch's own page, in your browser, and Sync Plumber never sees your password. It asks for these permissions:</p>
+  <ul>
+    <li>Read your stream key, so that the standby can send your be-right-back screen.</li>
+    <li>Read chat, write in chat, start or stop a raid, and see which channels you follow. These are for the chat window and for raids, which are being built. Nothing uses them yet.</li>
+    <li>Read what moderators can see: blocked terms, chat settings, unban requests, bans, chat messages, warnings, and who the moderators and VIPs are. Twitch only tells an app about a raid that you start on Twitch's own page if it has all of these. They are also for raids, and nothing uses them yet.</li>
+  </ul>
+  <p>Sync Plumber keeps no chat and no stream data. Your stream goes from OBS to Twitch the same way whether Sync Plumber is running or not; if the standby covers a gap, it sends a be-right-back screen to Twitch through OBS, and Twitch's own privacy policy applies to it.</p>
 
   <h2>Discord</h2>
   <p>Ticket messages and the ticket bot are in your own private Discord server and channel, chosen by you. Discord handles those messages under its own privacy policy. The triage model trains and runs on your PC; your training cases are not sent anywhere.</p>
 
   <h2>Taking it back</h2>
-  <p>Everything Sync Plumber saves is in one folder, <code>%APPDATA%\Sync Plumber</code>. Uninstall Sync Plumber in Windows, delete that folder, and it is gone, the stream key and the bot's token with it. The bot's token can also be thrown away inside the app. The be-right-back scene in OBS stays until you delete it there.</p>
+  <p>Everything Sync Plumber saves is in one folder, <code>%APPDATA%\Sync Plumber</code>. Uninstall Sync Plumber in Windows, delete that folder, and it is gone, the stream key and the bot's token with it. Signing out inside the app asks Twitch to forget the permission and deletes what was kept. You can also take the permission back on Twitch, under Settings, Connections. The bot's token can be thrown away inside the app too. The be-right-back scene in OBS stays until you delete it there.</p>
 
   <h2>What is planned</h2>
-  <p>Signing in to Twitch and Discord in your browser, your Twitch chat in the window and raids are planned and not built. This page will change before each of them arrives.</p>
+  <p>Your Twitch chat in the window, and raids, are being built. This page will change before each of them arrives.</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, the new version appears on this page with its date.</p>
@@ -107,6 +115,6 @@
   </div>
 </footer>
 
-<!-- words read at: 43% bffe910e -->
+<!-- words read at: 47% 8a5a5b20 -->
 </body>
 </html>
