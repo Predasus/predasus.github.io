@@ -340,7 +340,8 @@
           <p>The main job: every source in OBS lined up by itself, picture and sound, the whole stream long.</p>
           <dl>
             <div><dt>Works</dt><dd>Two real OBSs on a test machine, linked by Sync Plumber. A voice, music and a picture came over from the second one. OBS alone played them 54 to 96 ms behind the microphone. Switched on, the sound was within 0.2 ms, also after everything had connected again, and the picture within half a frame.</dd></div>
-            <div><dt>Being built</dt><dd>Finding NDI and Teleport sources on the network, and saying why when OBS can't receive them.</dd></div>
+            <div><dt>Found</dt><dd>NDI and Teleport sources, put into OBS with one command. When OBS can't receive them, it says why and what to do.</dd></div>
+            <div><dt>Being built</dt><dd>The list of those sources in the window.</dd></div>
             <div><dt>Left</dt><dd>Real NDI and Teleport, and two real PCs. Only pretend sources have been tried.</dd></div>
           </dl>
         </div>
@@ -745,7 +746,17 @@
       <span class="eyebrow">Update log</span>
       <h2 class="section-title">Latest first.</h2>
     </div>
-    <details class="faq" open id="buffers">
+    <details class="faq" open id="ndi-and-teleport">
+      <summary>December 27, 2026 — NDI and Teleport: found, put in, and a reason when they can't come in</summary>
+      <ul>
+        <li><strong>Found by itself:</strong> every NDI and Teleport source that OBS can receive. One command puts it into the scene. While OBS streams or records it comes in hidden, so nothing pops up on the stream.</li>
+        <li><strong>A reason:</strong> when OBS can't receive NDI, it says why. In one try the add-on's folder was there but the add-on itself was missing, and it said to install it again. It still showed what was waiting on the network.</li>
+        <li><strong>Honest numbers:</strong> without the second PC linked, the delay of NDI and Teleport is an estimate, and the app now says so by name.</li>
+        <li><strong>Two faults mended:</strong> after a crash the app couldn't switch off the add-on that caused it in the newest OBS. And it no longer fills OBS's log with a line for every source.</li>
+      </ul>
+      <p>Tried beside a real OBS on a test machine, with pretend senders. Next: auto tuning. The number goes from 59% to 60%.</p>
+    </details>
+    <details class="faq" id="buffers">
       <summary>December 27, 2026 — See the buffers fill, and measure two sources by their sound</summary>
       <ul>
         <li><strong>Buffers:</strong> each source has a tank that shows how much of it waits, right now, in numbers from inside OBS.</li>
