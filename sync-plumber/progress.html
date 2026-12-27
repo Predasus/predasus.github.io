@@ -38,7 +38,7 @@
     <span class="eyebrow">Progress</span>
     <h1>Tried on test machines.<br><span class="grad">The real PC is ahead.</span></h1>
     <p class="lede"><!-- sp:line -->The parts run together in one program, but only on test machines. It has never run on the streaming PC or with the real Twitch. The main job, keeping every source in sync by itself, works there now: two real OBSs with pretend NDI and Teleport sources, lined up without a click. NDI and Teleport sources are found on the network, and when OBS struggles, the app eases it by itself and gives everything back. It is not ready to use.<!-- /sp:line --></p>
-    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 08:25 ET<!-- /sp:when --></p>
+    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 08:31 ET<!-- /sp:when --></p>
   </div>
 </section>
 
@@ -754,7 +754,17 @@
       <span class="eyebrow">Update log</span>
       <h2 class="section-title">Latest first.</h2>
     </div>
-    <details class="faq" open id="together">
+    <details class="faq" open id="window-walk">
+      <summary>December 27, 2026 — Every page of the window gone through once more</summary>
+      <ul>
+        <li><strong>A fault found and mended:</strong> auto tuning switched OBS's preview off to save time, and "Give it back" could not switch it on again. Now it comes back.</li>
+        <li><strong>Auto tuning while streaming:</strong> with one source made far too heavy, 31 frames were lost a second. Sync Plumber hid that source, and none were.</li>
+        <li><strong>Scenes</strong> shows what each source really costs OBS, measured, above what is only estimated.</li>
+        <li><strong>Get ready</strong> has a choice for when OBS opens: do nothing, look it over, or put it right.</li>
+      </ul>
+      <p>All of it on a test machine, with pretend sources and a pretend Twitch. The window itself has not been opened on Windows in this new look yet. The number stays at 64%. Next: one installer with everything in it.</p>
+    </details>
+    <details class="faq" id="together">
       <summary>December 27, 2026 — Everything together, in one stream</summary>
       <ul>
         <li><strong>One try with all of it switched on:</strong> a real OBS on a test machine, streaming to a pretend Twitch, with a microphone and pretend NDI and Teleport sources.</li>
