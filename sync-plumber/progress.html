@@ -38,7 +38,7 @@
     <span class="eyebrow">Progress</span>
     <h1>Tried on test machines.<br><span class="grad">The real PC is ahead.</span></h1>
     <p class="lede"><!-- sp:line -->The parts run together in one program, but only on test machines. It has never run on the streaming PC or with the real Twitch. The main job, keeping every source in sync by itself, works there now: two real OBSs with pretend NDI and Teleport sources, lined up without a click. NDI and Teleport sources are found on the network, and when OBS struggles, the app eases it by itself and gives everything back. It is not ready to use.<!-- /sp:line --></p>
-    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 08:17 ET<!-- /sp:when --></p>
+    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 08:25 ET<!-- /sp:when --></p>
   </div>
 </section>
 
@@ -64,21 +64,21 @@
         <h2 class="card-title">Next, and just done</h2>
       <!-- sp:milestones -->
       <ul class="milestones">
-        <li class="now"><b>Now</b><span>All of it tried in a real OBS on a test machine</span></li>
-        <li class="next"><b>Next</b><span>One installer with everything</span></li>
+        <li class="now"><b>Now</b><span>One installer with everything</span></li>
         <li class="now"><b>Now</b><span>An icon beside the clock, hotkeys, Windows notifications and starting with Windows</span></li>
         <li class="done"><b>Done</b><span>The chat window, with a pretend Twitch: reading, writing, answering, and back by itself after a drop</span></li>
         <li class="done"><b>Done</b><span>Raid mode, with a pretend Twitch: OBS killed in the middle of a raid, and back before it landed</span></li>
         <li class="done"><b>Done</b><span>Signing in to Twitch and Discord in the browser, with a pretend Twitch and Discord</span></li>
       </ul>
       <details class="older">
-        <summary>43 earlier milestones</summary>
+        <summary>44 earlier milestones</summary>
         <ul class="milestones">
           <li class="done"><b>Done</b><span>The be-right-back card with your own picture and icons, saved as a picture or a loop, on a test machine</span></li>
           <li class="done"><b>Done</b><span>The rest of the window in the same new look</span></li>
           <li class="done"><b>Done</b><span>The new window: performance graphs, a page for the buffers, and "What I'd change" with a button for each suggestion</span></li>
           <li class="done"><b>Done</b><span>The new window: every source as a moving signal, and two sources or two moments laid over each other, beside a real OBS on a test machine</span></li>
           <li class="done"><b>Done</b><span>Every feature on one list, finished, pending and on the backburner</span></li>
+          <li class="done"><b>Done</b><span>All of it tried together in a real OBS on a test machine</span></li>
           <li class="done"><b>Done</b><span>Get ready by itself when OBS opens, with the rate each sound device really runs at</span></li>
           <li class="done"><b>Done</b><span>Auto tuning: a source that comes in unevenly gets a longer buffer, and a struggling OBS is eased, without a click</span></li>
           <li class="done"><b>Done</b><span>NDI and Teleport sources found on the network, and a word when OBS can't receive them</span></li>
@@ -348,8 +348,7 @@
           <p>The main job: every source in OBS lined up by itself, picture and sound, the whole stream long.</p>
           <dl>
             <div><dt>Works</dt><dd>Two real OBSs on a test machine, linked by Sync Plumber. A voice, music and a picture came over from the second one. OBS alone played them 54 to 96 ms behind the microphone. Switched on, the sound was within 0.2 ms, also after everything had connected again, and the picture within half a frame.</dd></div>
-            <div><dt>Found</dt><dd>NDI and Teleport sources, put into OBS with one command. When OBS can't receive them, it says why and what to do.</dd></div>
-            <div><dt>Being built</dt><dd>The list of those sources in the window.</dd></div>
+            <div><dt>Found</dt><dd>NDI and Teleport sources, put into OBS with one click. When OBS can't receive them, it says why and what to do.</dd></div>
             <div><dt>Left</dt><dd>Real NDI and Teleport, and two real PCs. Only pretend sources have been tried.</dd></div>
           </dl>
         </div>
@@ -755,7 +754,17 @@
       <span class="eyebrow">Update log</span>
       <h2 class="section-title">Latest first.</h2>
     </div>
-    <details class="faq" open id="ready-by-itself">
+    <details class="faq" open id="together">
+      <summary>December 27, 2026 — Everything together, in one stream</summary>
+      <ul>
+        <li><strong>One try with all of it switched on:</strong> a real OBS on a test machine, streaming to a pretend Twitch, with a microphone and pretend NDI and Teleport sources.</li>
+        <li><strong>A source became too heavy.</strong> Sync Plumber hid it and measured that it helped, 12 seconds after it began. The sound stayed lined up within 0.2 ms.</li>
+        <li><strong>Then OBS was killed.</strong> The stream was back after 10 seconds, in the same broadcast, with every sound lined up within 0.1 ms again.</li>
+        <li><strong>Afterwards</strong> OBS was as it had been before.</li>
+      </ul>
+      <p>One fault only showed when everything ran at once, and is mended: when trouble began with single stutters, it waited a minute before the next step. Next: one installer with everything, for both PCs.</p>
+    </details>
+    <details class="faq" id="ready-by-itself">
       <summary>December 27, 2026 — Get ready by itself, and what sound devices really do</summary>
       <ul>
         <li><strong>By itself:</strong> five seconds after OBS opens, the whole setup is looked over, and what isn't right is named. It only looks at first. If you want, it also puts right what is safe to.</li>
