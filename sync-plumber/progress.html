@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#05070b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Progress — Sync Plumber">
-<meta property="og:description" content="60% built, not ready to use. The parts run together in one program. It has run on a real gaming PC for the first time, where Twitch and Discord let a real person sign in, but never on the streaming PC or during a real stream. The main job, keeping every source in sync by itself, works on test machines: three real OBSs with pretend NDI and Teleport sources, lined up without a click. It is not ready to use. New since that first try: every computer shows its part, and a third one can join. On the list now: simple screens over the full data, and a cleaner for heavy websites.">
+<meta property="og:description" content="60% built, not ready to use. It ran on a real gaming PC and a real streaming PC for the first time, and there OBS crashed over a question that Sync Plumber asked it. The cause is found and repeated on a test machine, and that question is never asked again. New because of it: when OBS crashes, stands still or is open twice, Sync Plumber says so at once, names what is most likely behind it, and opens OBS again with one button. Keeping every source in sync by itself works on test machines, never yet through a real stream. It is not ready to use.">
 <meta property="og:url" content="https://predasus.github.io/sync-plumber/progress.html">
 <meta property="og:image" content="https://predasus.github.io/sync-plumber/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -37,8 +37,8 @@
   <div class="wrap">
     <span class="eyebrow">Progress</span>
     <h1>Tried on test machines.<br><span class="grad">The real PC is ahead.</span></h1>
-    <p class="lede"><!-- sp:line -->The parts run together in one program. It has run on a real gaming PC for the first time, where Twitch and Discord let a real person sign in, but never on the streaming PC or during a real stream. The main job, keeping every source in sync by itself, works on test machines: three real OBSs with pretend NDI and Teleport sources, lined up without a click. It is not ready to use. New since that first try: every computer shows its part, and a third one can join. On the list now: simple screens over the full data, and a cleaner for heavy websites.<!-- /sp:line --></p>
-    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 10:03 ET<!-- /sp:when --></p>
+    <p class="lede"><!-- sp:line -->It ran on a real gaming PC and a real streaming PC for the first time, and there OBS crashed over a question that Sync Plumber asked it. The cause is found and repeated on a test machine, and that question is never asked again. New because of it: when OBS crashes, stands still or is open twice, Sync Plumber says so at once, names what is most likely behind it, and opens OBS again with one button. Keeping every source in sync by itself works on test machines, never yet through a real stream. It is not ready to use.<!-- /sp:line --></p>
+    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 11:25 ET<!-- /sp:when --></p>
   </div>
 </section>
 
@@ -74,13 +74,16 @@
         <li class="done"><b>Done</b><span>Signing in to Twitch and Discord in the browser, with a pretend Twitch and Discord</span></li>
       </ul>
       <details class="older">
-        <summary>48 earlier milestones</summary>
+        <summary>51 earlier milestones</summary>
         <ul class="milestones">
           <li class="done"><b>Done</b><span>The be-right-back card with your own picture and icons, saved as a picture or a loop, on a test machine</span></li>
           <li class="done"><b>Done</b><span>The rest of the window in the same new look</span></li>
           <li class="done"><b>Done</b><span>The new window: performance graphs, a page for the buffers, and "What I'd change" with a button for each suggestion</span></li>
           <li class="done"><b>Done</b><span>The new window: every source as a moving signal, and two sources or two moments laid over each other, beside a real OBS on a test machine</span></li>
           <li class="done"><b>Done</b><span>Every feature on one list, finished, pending and on the backburner</span></li>
+          <li class="done"><b>Done</b><span>Test 3, an installer with only these repairs, tried on a test machine</span></li>
+          <li class="done"><b>Done</b><span>A crashed, frozen or doubled OBS is noticed at once and explained, and put right with one button, beside a real OBS on a test machine</span></li>
+          <li class="done"><b>Done</b><span>OBS crashed on a real streaming PC over a question that Sync Plumber asked: the cause found, repeated on a test machine, and never asked again</span></li>
           <li class="done"><b>Done</b><span>Every computer shows its part, streaming or gaming, and a third one joins: three real OBSs on a test machine, 123 ms apart before and within 0.6 ms after</span></li>
           <li class="done"><b>Done</b><span>Discord set up in four steps, each one checked with Discord itself</span></li>
           <li class="done"><b>Done</b><span>Test 2 on a real gaming PC: OBS took the add-on, real Teleport sources came in, and Twitch and Discord let a real person sign in</span></li>
@@ -152,7 +155,7 @@
       <p class="lede">“Works” means it runs in the app and was seen working on a test machine, with a pretend Twitch and Discord. What needs the streaming PC or the real Twitch is a line of its own, and is marked only when it was seen there.</p>
     </div>
     <!-- sp:features -->
-      <p class="feature-count"><b>86</b> work on a test machine · <b>6</b> being built now · <b>22</b> to do · <b>10</b> on the backburner</p>
+      <p class="feature-count"><b>90</b> work on a test machine · <b>6</b> being built now · <b>23</b> to do · <b>10</b> on the backburner</p>
       <div class="features">
         <section class="feature-area">
           <h3>Sync: every source together<small>16 of 17</small></h3>
@@ -210,12 +213,17 @@
           </ul>
         </section>
         <section class="feature-area">
-          <h3>When OBS crashes, freezes or closes<small>8 of 11</small></h3>
+          <h3>When OBS crashes, freezes or closes<small>12 of 16</small></h3>
           <ul class="milestones">
             <li class="done"><b>Works</b><span>It notices a crash, a freeze and a closed OBS, and tells them apart</span></li>
             <li class="done"><b>Works</b><span>It saves OBS's logs and crash report</span></li>
             <li class="done"><b>Works</b><span>It tries safe fixes, with a backup first</span></li>
             <li class="done"><b>Works</b><span>It ends a frozen OBS and opens OBS again</span></li>
+            <li class="done"><b>Works</b><span>It says at once when OBS crashed or stands still, live or not, and one button closes it and opens it again</span></li>
+            <li class="done"><b>Works</b><span>It looks at what every part of a frozen OBS waits for, and names the add-on or driver most likely behind it</span></li>
+            <li class="done"><b>Works</b><span>It reads OBS's own crash reports, and says who was behind each crash, the earlier ones too</span></li>
+            <li class="done"><b>Works</b><span>It notices when OBS is open twice, or never finishes closing, and puts that right with one button</span></li>
+            <li class="later"><b>To do</b><span>The culprit of a freeze named on the streaming PC</span></li>
             <li class="done"><b>Works</b><span>It puts the scene, the mutes and the sync offsets back before going live</span></li>
             <li class="done"><b>Works</b><span>It waits long enough for the drop to count, then goes live inside the 90 seconds that Twitch allows</span></li>
             <li class="done"><b>Works</b><span>It never brings back a stream you ended yourself</span></li>
@@ -465,8 +473,8 @@
           <h4>PC watcher</h4>
           <p>Notices that OBS is gone or frozen, saves its logs, and opens it again.</p>
           <dl>
-            <div><dt>Works</dt><dd>A killed, frozen, closed and crashed OBS told apart.</dd></div>
-            <div><dt>Left</dt><dd>A crash that OBS has by itself.</dd></div>
+            <div><dt>Works</dt><dd>A killed, frozen, closed and crashed OBS told apart, a second one noticed, and the part named that a frozen one hangs in.</dd></div>
+            <div><dt>Left</dt><dd>The same on the streaming PC.</dd></div>
           </dl>
         </div>
         <!-- sp:stage10 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage10 -->
@@ -635,7 +643,7 @@
           <p>One program that starts in practice mode, where it does nothing by itself while you are live.</p>
           <dl>
             <div><dt>Works</dt><dd>It is built, and it opens on a Windows test machine.</dd></div>
-            <div><dt>Left</dt><dd>The streaming PC. It has never run there.</dd></div>
+            <div><dt>Left</dt><dd>The streaming PC. It ran there for a morning, before OBS crashed.</dd></div>
           </dl>
         </div>
         <!-- sp:stage14 --><span class="pill">Not tried yet</span><!-- /sp:stage14 -->
@@ -743,7 +751,7 @@
       <div class="stat"><b>10,000</b><span>random disasters played against the rescue rules in a simulation, every safety rule kept</span></div>
       <div class="stat"><b>70 of 70</b><span>crash drills handled right on a real OBS, on a Linux test machine</span></div>
       <div class="stat"><b>14 of 14</b><span>drills passed on a Windows test machine, over two runs and never all in one</span></div>
-      <div class="stat"><b>0</b><span>tries on the streaming PC, the real Twitch or the real Discord so far</span></div>
+      <div class="stat"><b>1</b><span>morning on the streaming PC so far. It ended with a crash of OBS that is mended since</span></div>
     </div>
 
     <div class="grid grid-3 mt-24">
@@ -772,7 +780,19 @@
       <span class="eyebrow">Update log</span>
       <h2 class="section-title">Latest first.</h2>
     </div>
-    <details class="faq" open id="three-pcs">
+    <details class="faq" open id="obs-crash">
+      <summary>December 27, 2026 — OBS crashed on the streaming PC, and Sync Plumber set it off. Mended.</summary>
+      <ul>
+        <li><strong>What happened.</strong> OBS keeps a report when it crashes. This one shows that OBS was answering a question that Sync Plumber asked it again and again: what do you send and record right now? After OBS's virtual camera was stopped, that question makes OBS read something it has already thrown away. The mistake is in OBS, but Sync Plumber stepped on it.</li>
+        <li><strong>Repeated on purpose.</strong> On a test machine a real OBS was gone 7 seconds after that question. Asked in a new way, more than a thousand times in a minute, it was fine. The old question is never asked again.</li>
+        <li><strong>A crashed or frozen OBS is noticed at once.</strong> Sync Plumber says so on top of every page, looks at what each part of OBS was waiting for, and names the add-on or driver most likely behind it. One button closes OBS and opens it again. A list shows every time it happened, from OBS's and Windows' own records too.</li>
+        <li><strong>OBS open twice</strong> is noticed as well. The first one still holds the capture card, the browser sources and the remote control, so one button closes both and opens OBS once.</li>
+        <li><strong>A second danger taken out.</strong> The add-on of the first two tests could also freeze OBS when another add-on listens to the same sound. The new one doesn't. OBS can even do this to itself while it saves its scenes, and then Sync Plumber names the add-on behind it.</li>
+        <li><strong>A hole in the rescue, found on the way.</strong> A frozen OBS could pass for a healthy one when other parts of it were still busy. Now only a picture that moves counts.</li>
+      </ul>
+      <p>Tried beside a real OBS on a test machine, with a freeze and a crash made on purpose. The next version for the real PCs carries only these repairs.</p>
+    </details>
+    <details class="faq" id="three-pcs">
       <summary>December 27, 2026 — Every computer has a part, and a third one joins</summary>
       <ul>
         <li><strong>A page for your computers.</strong> Each one shows whether it is the streaming PC, a gaming PC or a helper, what its OBS is doing, and what it sends. The part of the PC you are sitting at is always at the top of the window.</li>
@@ -1291,6 +1311,6 @@
   </div>
 </footer>
 
-<!-- words read at: 60% 30344747 -->
+<!-- words read at: 60% 0c0a95a6 -->
 </body>
 </html>
