@@ -37,7 +37,7 @@
   <div class="wrap">
     <span class="eyebrow">Progress</span>
     <h1>The parts are written.<br><span class="grad">Now they get joined.</span></h1>
-    <p class="lede">Sync Plumber is not ready to use. A part only counts as finished when it is written, joined up inside the running app, and proven on the real thing. Last updated <!-- sp:when -->December 26, 2026, 22:25 ET<!-- /sp:when -->.</p>
+    <p class="lede">Sync Plumber is not ready to use. A part only counts as finished when it is written, joined up inside the running app, and proven on the real thing. Last updated <!-- sp:when -->December 26, 2026, 22:48 ET<!-- /sp:when -->.</p>
   </div>
 </section>
 
@@ -47,7 +47,7 @@
       <!-- sp:top -->
       <div class="progress-top">
         <div class="big">73<small>% built · 6 of 14 stages finished</small></div>
-        <p>One program now runs most of the parts together, and it has recovered a real OBS on a test machine. It also puts the be-right-back card into OBS. A standby OBS shows it when the main one can't come back in time. It asks when it isn't sure, and learns from the answers. It can put those questions on Discord. It measures from one clap how far two sources are apart. Its window has pages for getting ready, sync, scenes, the be-right-back card, the standby and Discord. It is not ready to use. <span class="muted">Last updated December 26, 2026, 22:25 ET.</span></p>
+        <p>One program now runs most of the parts together, and it has recovered a real OBS on a test machine. It also puts the be-right-back card into OBS. A standby OBS shows it when the main one can't come back in time. It asks when it isn't sure, and learns from the answers. It can put those questions on Discord. It measures from one clap how far two sources are apart. Its window has pages for getting ready, sync, scenes, the be-right-back card, the standby and Discord. It is not ready to use. <span class="muted">Last updated December 26, 2026, 22:48 ET.</span></p>
       </div>
       <!-- /sp:top -->
       <!-- sp:table -->
@@ -87,7 +87,8 @@
         <li class="done"><b>Done</b><span>The program beside a real OBS on a Windows test machine, first checks</span></li>
         <li class="done"><b>Done</b><span>The standby OBS on that Windows machine</span></li>
         <li class="done"><b>Done</b><span>The first crash and the first freeze rescued on that Windows machine</span></li>
-        <li class="now"><b>Now</b><span>Find out why OBS sometimes hangs while it opens on Windows</span></li>
+        <li class="done"><b>Done</b><span>Find out why OBS sometimes hangs while it opens on Windows</span></li>
+        <li class="now"><b>Now</b><span>Prove on Windows that the hang is gone</span></li>
         <li class="later"><b>Next</b><span>All crash drills and the window on that Windows machine</span></li>
         <li class="later"><b>Next</b><span>The Windows build, tried on the streaming PC</span></li>
       </ul>
@@ -95,7 +96,7 @@
     </div>
 
     <div class="stats mt-32">
-      <div class="stat"><b>384</b><span>automatic tests pass, most of them against a pretend OBS</span></div>
+      <div class="stat"><b>385</b><span>automatic tests pass, most of them against a pretend OBS</span></div>
       <div class="stat"><b>10,000</b><span>simulated disasters passed with every safety rule intact</span></div>
       <div class="stat"><b>70 of 70</b><span>crash drills handled right on a real OBS, on a Linux test machine</span></div>
       <div class="stat"><b>0.1 ms</b><span>for a real OBS to answer one question about its health, measured on a Linux test machine</span></div>
@@ -280,6 +281,11 @@
       <h2 class="section-title">Latest first.</h2>
     </div>
     <details class="faq" open>
+      <summary>December 26, 2026 — The cause of the hang</summary>
+      <p>OBS answers its remote control before it has finished opening, and a request for a new scene in that moment can freeze it. Sync Plumber now waits until OBS has finished opening before it changes anything. All crash drills still pass on Linux, with no extra time off air. Next: proving on Windows that the hang is gone.</p>
+      <p>The window also ran on Windows for the first time. The questions, the settings and the be-right-back card passed.</p>
+    </details>
+    <details class="faq">
       <summary>December 26, 2026 — Hunting a hang on Windows</summary>
       <p>On the Windows test machine, OBS sometimes hangs while it is opening. A rescue has to open OBS again, so this comes before anything else. It can now be made to happen on purpose, and the next test looks inside OBS while it hangs. Four rescues on that machine worked.</p>
     </details>
