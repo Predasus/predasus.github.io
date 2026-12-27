@@ -38,7 +38,7 @@
     <span class="eyebrow">Progress</span>
     <h1>Tried on test machines.<br><span class="grad">The real PC is ahead.</span></h1>
     <p class="lede"><!-- sp:line -->The window has two sides now. In front are simple screens that say how everything is, what is good and what isn't, and what Sync Plumber saves you, before and after. One button takes the access panel off, and the full circuit board with every number is underneath. Websites in OBS, such as alerts and stickers, can rest while nothing happens on them, which works on a test machine with pretend pages. It ran on a real gaming PC and a real streaming PC for one morning, where OBS crashed over a question that Sync Plumber asked it; that is found and mended. Keeping every source in sync by itself works on test machines, never yet through a real stream. It is not ready to use.<!-- /sp:line --></p>
-    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 17:15 ET<!-- /sp:when --></p>
+    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 17:22 ET<!-- /sp:when --></p>
   </div>
 </section>
 
@@ -157,14 +157,15 @@
       <p class="lede">“Works” means it runs in the app and was seen working on a test machine, with a pretend Twitch and Discord. What needs the streaming PC or the real Twitch is a line of its own, and is marked only when it was seen there.</p>
     </div>
     <!-- sp:features -->
-      <p class="feature-count"><b>97</b> work on a test machine · <b>6</b> being built now · <b>17</b> to do · <b>10</b> on the backburner</p>
+      <p class="feature-count"><b>98</b> work on a test machine · <b>6</b> being built now · <b>17</b> to do · <b>10</b> on the backburner</p>
       <div class="features">
         <section class="feature-area">
-          <h3>Sync: every source together<small>16 of 17</small></h3>
+          <h3>Sync: every source together<small>17 of 18</small></h3>
           <ul class="milestones">
             <li class="done"><b>Works</b><span>Your sync offset for each source is saved, and put back when it changed</span></li>
             <li class="done"><b>Works</b><span>One clap in front of two sources shows how far their sound is apart, and one click corrects it</span></li>
             <li class="done"><b>Works</b><span>A page shows when each source's sound arrives, and names an offset that OBS shows but doesn't use</span></li>
+            <li class="done"><b>Works</b><span>When OBS leaves an offset out, it is said within seconds, and one button or Get ready sets it again</span></li>
             <li class="done"><b>Works</b><span>Two PCs find each other, are linked with one click on each, and compare their clocks</span></li>
             <li class="done"><b>Works</b><span>A buffer for each source inside OBS, which can move its sound without a click</span></li>
             <li class="done"><b>Works</b><span>A buffer for pictures inside OBS, so that they can be held as long as the sound</span></li>
@@ -783,7 +784,15 @@
       <span class="eyebrow">Update log</span>
       <h2 class="section-title">Latest first.</h2>
     </div>
-    <details class="faq" open id="silent-obs">
+    <details class="faq" open id="offset-left-out">
+      <summary>December 27, 2026 — An offset that OBS shows but doesn't use</summary>
+      <ul>
+        <li>When NDI or Teleport connects again, OBS can go on showing a source's sync offset and play without it. Sync Plumber now notices that within seconds, and one button sets it again. Get ready does it too.</li>
+        <li>During a stream it only says so, because offsets are left alone while you're live. Automatic sync can place the source then.</li>
+        <li>Seen beside a real OBS on a test machine, with a pretend NDI source. It comes with the next installer.</li>
+      </ul>
+    </details>
+    <details class="faq" id="silent-obs">
       <summary>December 27, 2026 — An OBS that froze before Sync Plumber was opened</summary>
       <ul>
         <li>It used to say "Connecting to OBS" for ever when OBS's picture stood still but the rest of OBS went on. Now it says after 30 seconds that OBS doesn't answer, and what to do. It closes nothing by itself.</li>
@@ -1353,6 +1362,6 @@
   </div>
 </footer>
 
-<!-- words read at: 63% c4236578 -->
+<!-- words read at: 63% 9ba8283b -->
 </body>
 </html>
