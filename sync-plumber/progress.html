@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Progress — Sync Plumber</title>
-<meta name="description" content="Sync Plumber's progress, stage by stage: what is built, what is tested, what is next, and what is still only a plan.">
+<meta name="description" content="Sync Plumber's progress, stage by stage: what works, where it was tried, and what is left.">
 <meta name="theme-color" content="#05070b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Progress — Sync Plumber">
-<meta property="og:description" content="77% built, not ready to use. One program now runs most of the parts together, and it has recovered a real OBS on a test machine. It also puts the be-right-back card into OBS. A standby OBS shows it when the main one can&#x27;t come back in time. It asks when it isn&#x27;t sure, and learns from the answers. It can put those questions on Discord. It measures from one clap how far two sources are apart. Its window has pages for getting ready, sync, scenes, the be-right-back card, the standby and Discord. It is not ready to use.">
+<meta property="og:description" content="47% built, not ready to use. The parts run together in one program, but only on test machines. It has never run on the streaming PC or with the real Twitch. The main job, keeping every source in sync by itself, is not built yet. It is not ready to use.">
 <meta property="og:url" content="https://predasus.github.io/sync-plumber/progress.html">
 <meta property="og:image" content="https://predasus.github.io/sync-plumber/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="assets/icon-512.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -36,8 +36,9 @@
 <section class="inner-hero">
   <div class="wrap">
     <span class="eyebrow">Progress</span>
-    <h1>The parts are written.<br><span class="grad">Now they get joined.</span></h1>
-    <p class="lede">Sync Plumber is not ready to use. A part only counts as finished when it is written, joined up inside the running app, and proven on the real thing. Last updated <!-- sp:when -->December 27, 2026, 00:10 ET<!-- /sp:when -->.</p>
+    <h1>Tried on test machines.<br><span class="grad">The main job is ahead.</span></h1>
+    <p class="lede"><!-- sp:line -->The parts run together in one program, but only on test machines. It has never run on the streaming PC or with the real Twitch. The main job, keeping every source in sync by itself, is not built yet. It is not ready to use.<!-- /sp:line --></p>
+    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 00:38 ET<!-- /sp:when --></p>
   </div>
 </section>
 
@@ -46,61 +47,74 @@
     <div class="progress-card">
       <!-- sp:top -->
       <div class="progress-top">
-        <div class="big">77<small>% built · 6 of 14 stages finished</small></div>
-        <p>One program now runs most of the parts together, and it has recovered a real OBS on a test machine. It also puts the be-right-back card into OBS. A standby OBS shows it when the main one can't come back in time. It asks when it isn't sure, and learns from the answers. It can put those questions on Discord. It measures from one clap how far two sources are apart. Its window has pages for getting ready, sync, scenes, the be-right-back card, the standby and Discord. It is not ready to use. <span class="muted">Last updated December 27, 2026, 00:10 ET.</span></p>
+        <div class="big">47<small>% built</small></div>
+        <ul class="facts">
+          <li class="tried"><b>11 of 18</b><span>stages run together in one program, tried on test machines only</span></li>
+          <li class="proven"><b>0 of 18</b><span>are proven on the streaming PC, the real Twitch or the real Discord</span></li>
+          <li class="fresh"><b>4 of 18</b><span>are not started, and one of them is the main job: automatic sync</span></li>
+        </ul>
       </div>
+      <div class="stage-bar" role="img" aria-label="18 stages, each filled as far as it is built" style="--n:18"><i title="01 Rescue rules"><b style="width:67%"></b></i><i title="02 OBS link"><b style="width:67%"></b></i><i title="03 Get ready"><b style="width:67%"></b></i><i title="04 Guardian and scene check"><b style="width:67%"></b></i><i title="05 Sync by hand"><b style="width:67%"></b></i><i title="06 Be-right-back card"><b style="width:67%"></b></i><i title="07 Standby"><b style="width:67%"></b></i><i title="08 Questions and Discord"><b style="width:67%"></b></i><i title="09 Learning from answers"><b style="width:67%"></b></i><i title="10 PC watcher"><b style="width:67%"></b></i><i title="11 Engine"><b style="width:67%"></b></i><i title="12 Crash drills"><b style="width:50%"></b></i><i title="13 Window"><b style="width:71%"></b></i><i title="14 Windows build"><b style="width:0%"></b></i><i title="15 Automatic sync"><b style="width:0%"></b></i><i title="16 Auto tuning"><b style="width:0%"></b></i><i title="17 Audio buffer"><b style="width:0%"></b></i><i title="18 Sign-in"><b style="width:0%"></b></i></div>
       <!-- /sp:top -->
-      <!-- sp:table -->
-      <div class="steps-table" role="img" aria-label="written: 11 of 11 parts, joined up: 11 of 11 parts, proven: 5 of 11 parts.">
-        <div class="steps-row"><b>Written</b><span class="cells"><i class="full" title="01 Rescue rules"></i><i class="full" title="02 OBS link"></i><i class="full" title="03 Get ready"></i><i class="full" title="04 Guardian &amp; scene check"></i><i class="full" title="05 Audio sync"></i><i class="full" title="06 BRB builder"></i><i class="full" title="07 BRB standby"></i><i class="full" title="08 Tickets &amp; Discord"></i><i class="full" title="09 Triage model"></i><i class="full" title="10 PC watcher"></i><i class="full" title="11 Engine &amp; handover"></i></span><em>11 of 11</em></div>
-        <div class="steps-row"><b>Joined up</b><span class="cells"><i class="full" title="01 Rescue rules"></i><i class="full" title="02 OBS link"></i><i class="full" title="03 Get ready"></i><i class="full" title="04 Guardian &amp; scene check"></i><i class="full" title="05 Audio sync"></i><i class="full" title="06 BRB builder"></i><i class="full" title="07 BRB standby"></i><i class="full" title="08 Tickets &amp; Discord"></i><i class="full" title="09 Triage model"></i><i class="full" title="10 PC watcher"></i><i class="full" title="11 Engine &amp; handover"></i></span><em>11 of 11</em></div>
-        <div class="steps-row"><b>Proven</b><span class="cells"><i class="full" title="01 Rescue rules"></i><i class="none" title="02 OBS link"></i><i class="none" title="03 Get ready"></i><i class="none" title="04 Guardian &amp; scene check"></i><i class="none" title="05 Audio sync"></i><i class="full" title="06 BRB builder"></i><i class="some" title="07 BRB standby"></i><i class="none" title="08 Tickets &amp; Discord"></i><i class="full" title="09 Triage model"></i><i class="full" title="10 PC watcher"></i><i class="full" title="11 Engine &amp; handover"></i></span><em>5 of 11</em></div>
-      </div>
-      <p class="steps-note">One block for each of the first eleven parts. Then come the crash drills (2 of 3), the window (5 of 5), the Windows build (0 of 4).</p>
-      <!-- /sp:table -->
+      <p class="steps-note">It said 77% until December 27. That counted test machines as proof, and left out missing work. No work was lost. <a href="#log">What changed</a></p>
     </div>
 
-    <div class="progress-card mt-32">
-      <h2 style="font-size:24px;letter-spacing:-.02em">Milestones</h2>
+    <div class="grid grid-2 mt-24 even">
+      <div class="progress-card">
+        <h2 class="card-title">Next, and just done</h2>
       <!-- sp:milestones -->
       <ul class="milestones">
-        <li class="done"><b>Done</b><span>The rescue code corrected against a real OBS</span></li>
-        <li class="done"><b>Done</b><span>14 kinds of crash, freeze and close, five times each: 70 of 70 handled right</span></li>
-        <li class="done"><b>Done</b><span>One program that runs the parts, and the same 14 drills passed through it</span></li>
-        <li class="done"><b>Done</b><span>Get ready run on a real OBS: four problems found and put right in half a second</span></li>
-        <li class="done"><b>Done</b><span>A real overload: the cause named, and the stream moved to the Safe scene</span></li>
-        <li class="done"><b>Done</b><span>OBS's remote control being off can no longer pass for a freeze; all 365 tests pass on Windows</span></li>
-        <li class="done"><b>Done</b><span>The be-right-back card, put into a real OBS by the program and drawn right at every size</span></li>
-        <li class="done"><b>Done</b><span>The standby's rules put right: handing back no longer ends the broadcast</span></li>
-        <li class="done"><b>Done</b><span>The standby OBS set up by the program, with the card in it</span></li>
-        <li class="done"><b>Done</b><span>Six drills with two real OBSs: the card goes up, the stream comes back, one broadcast</span></li>
-        <li class="done"><b>Done</b><span>Questions in the program: it asks, takes an answer, and decides from earlier answers when nobody is there</span></li>
-        <li class="done"><b>Done</b><span>Those questions on Discord, answered with a button or in words (with a pretend Discord)</span></li>
-        <li class="done"><b>Done</b><span>Asking before the bigger performance steps, tried on a real OBS that fell behind</span></li>
-        <li class="done"><b>Done</b><span>The clap test for audio sync, from a recording a real OBS made</span></li>
-        <li class="done"><b>Done</b><span>After a crash the sync offsets come back too: 14 of 14 drills passed</span></li>
-        <li class="done"><b>Done</b><span>The window opens: live numbers, protection on and off, and questions answered with a click</span></li>
-        <li class="done"><b>Done</b><span>The window: Get ready, sync with the clap test, and scenes</span></li>
-        <li class="done"><b>Done</b><span>The window: the card, the standby and Discord</span></li>
-        <li class="done"><b>Done</b><span>The window: settings and themes</span></li>
-        <li class="done"><b>Done</b><span>The window: closing it safely, a full click-through, and real pictures of it</span></li>
-        <li class="done"><b>Done</b><span>The program beside a real OBS on a Windows test machine, first checks</span></li>
-        <li class="done"><b>Done</b><span>The standby OBS on that Windows machine</span></li>
-        <li class="done"><b>Done</b><span>The first crash and the first freeze rescued on that Windows machine</span></li>
-        <li class="done"><b>Done</b><span>Find out why OBS sometimes hangs while it opens on Windows</span></li>
-        <li class="done"><b>Done</b><span>Prove on Windows that the hang is gone</span></li>
-        <li class="done"><b>Done</b><span>All 14 crash drills on that Windows machine</span></li>
-        <li class="done"><b>Done</b><span>The standby taking over, and the rest of the window, on that Windows machine</span></li>
-        <li class="now"><b>Now</b><span>The Windows build, tried on the streaming PC</span></li>
+        <li class="next"><b>Next</b><span>The first try on the streaming PC, without a stream</span></li>
+        <li class="later"><b>Later</b><span>A way to read each source's own timing</span></li>
+        <li class="later"><b>Later</b><span>Two sources kept in sync without a clap, then all of them</span></li>
+        <li class="done"><b>Done</b><span>An independent check of the work, and the plan, GitHub pages and website corrected after it</span></li>
+        <li class="done"><b>Done</b><span>The standby taking over on a Windows test machine, read from its records</span></li>
+        <li class="done"><b>Done</b><span>Each of the 14 crash drills passed on a Windows test machine, over two runs</span></li>
       </ul>
+      <details class="older">
+        <summary>25 earlier milestones</summary>
+        <ul class="milestones">
+          <li class="done"><b>Done</b><span>Prove on Windows that the hang is gone</span></li>
+          <li class="done"><b>Done</b><span>Find out why OBS sometimes hangs while it opens on Windows</span></li>
+          <li class="done"><b>Done</b><span>The first crash and the first freeze rescued on a Windows test machine</span></li>
+          <li class="done"><b>Done</b><span>The standby OBS on a Windows test machine</span></li>
+          <li class="done"><b>Done</b><span>The program beside a real OBS on a Windows test machine, first checks</span></li>
+          <li class="done"><b>Done</b><span>The window: closing it safely, a full click-through, and real pictures of it</span></li>
+          <li class="done"><b>Done</b><span>The window: settings and themes</span></li>
+          <li class="done"><b>Done</b><span>The window: the card, the standby and Discord</span></li>
+          <li class="done"><b>Done</b><span>The window: Get ready, sync with the clap test, and scenes</span></li>
+          <li class="done"><b>Done</b><span>The window opens: live numbers, protection on and off, and questions answered with a click</span></li>
+          <li class="done"><b>Done</b><span>After a crash the sync offsets come back too: 14 of 14 drills passed</span></li>
+          <li class="done"><b>Done</b><span>The clap test for audio sync, from a recording a real OBS made</span></li>
+          <li class="done"><b>Done</b><span>Asking before the bigger performance steps, tried on a real OBS that fell behind</span></li>
+          <li class="done"><b>Done</b><span>Those questions on Discord, answered with a button or in words (with a pretend Discord)</span></li>
+          <li class="done"><b>Done</b><span>Questions in the program: it asks, takes an answer, and decides from earlier answers when nobody is there</span></li>
+          <li class="done"><b>Done</b><span>Six drills with two real OBSs: the card goes up, the stream comes back, one broadcast</span></li>
+          <li class="done"><b>Done</b><span>The standby OBS set up by the program, with the card in it</span></li>
+          <li class="done"><b>Done</b><span>The standby's rules put right: handing back no longer ends the broadcast</span></li>
+          <li class="done"><b>Done</b><span>The be-right-back card, put into a real OBS by the program and drawn right at every size</span></li>
+          <li class="done"><b>Done</b><span>OBS's remote control being off can no longer pass for a freeze; all 365 tests pass on Windows</span></li>
+          <li class="done"><b>Done</b><span>A real overload: the cause named, and the stream moved to the Safe scene</span></li>
+          <li class="done"><b>Done</b><span>Get ready run on a real OBS: four problems found and put right in half a second</span></li>
+          <li class="done"><b>Done</b><span>One program that runs the parts, and the same 14 drills passed through it</span></li>
+          <li class="done"><b>Done</b><span>14 kinds of crash, freeze and close, five times each: 70 of 70 handled right</span></li>
+          <li class="done"><b>Done</b><span>The rescue code corrected against a real OBS on a test machine</span></li>
+        </ul>
+      </details>
       <!-- /sp:milestones -->
-    </div>
-
-    <div class="stats mt-32">
-      <div class="stat"><b>386</b><span>automatic tests pass, most of them against a pretend OBS</span></div>
-      <div class="stat"><b>10,000</b><span>simulated disasters passed with every safety rule intact</span></div>
-      <div class="stat"><b>70 of 70</b><span>crash drills handled right on a real OBS, on a Linux test machine</span></div>
-      <div class="stat"><b>0.1 ms</b><span>for a real OBS to answer one question about its health, measured on a Linux test machine</span></div>
+      </div>
+      <div class="progress-card">
+        <h2 class="card-title">How far the parts are</h2>
+      <!-- sp:table -->
+      <div class="steps-table">
+        <div class="steps-row written"><b>Written</b><span class="cells" aria-hidden="true"><i class="full" title="01 Rescue rules"></i><i class="full" title="02 OBS link"></i><i class="full" title="03 Get ready"></i><i class="full" title="04 Guardian and scene check"></i><i class="full" title="05 Sync by hand"></i><i class="full" title="06 Be-right-back card"></i><i class="full" title="07 Standby"></i><i class="full" title="08 Questions and Discord"></i><i class="full" title="09 Learning from answers"></i><i class="full" title="10 PC watcher"></i><i class="full" title="11 Engine"></i><i class="none" title="15 Automatic sync"></i><i class="none" title="16 Auto tuning"></i><i class="none" title="17 Audio buffer"></i><i class="none" title="18 Sign-in"></i></span><em>11 of 15</em></div>
+        <div class="steps-row joined"><b>Joined up</b><span class="cells" aria-hidden="true"><i class="full" title="01 Rescue rules"></i><i class="full" title="02 OBS link"></i><i class="full" title="03 Get ready"></i><i class="full" title="04 Guardian and scene check"></i><i class="full" title="05 Sync by hand"></i><i class="full" title="06 Be-right-back card"></i><i class="full" title="07 Standby"></i><i class="full" title="08 Questions and Discord"></i><i class="full" title="09 Learning from answers"></i><i class="full" title="10 PC watcher"></i><i class="full" title="11 Engine"></i><i class="none" title="15 Automatic sync"></i><i class="none" title="16 Auto tuning"></i><i class="none" title="17 Audio buffer"></i><i class="none" title="18 Sign-in"></i></span><em>11 of 15</em></div>
+        <div class="steps-row tried"><b>Tried on a test machine</b><span class="cells" aria-hidden="true"><i class="full" title="01 Rescue rules"></i><i class="full" title="02 OBS link"></i><i class="full" title="03 Get ready"></i><i class="full" title="04 Guardian and scene check"></i><i class="full" title="05 Sync by hand"></i><i class="full" title="06 Be-right-back card"></i><i class="full" title="07 Standby"></i><i class="full" title="08 Questions and Discord"></i><i class="full" title="09 Learning from answers"></i><i class="full" title="10 PC watcher"></i><i class="full" title="11 Engine"></i><i class="none" title="15 Automatic sync"></i><i class="none" title="16 Auto tuning"></i><i class="none" title="17 Audio buffer"></i><i class="none" title="18 Sign-in"></i></span><em>11 of 15</em></div>
+        <div class="steps-row proven"><b>Proven on the streaming PC</b><span class="cells" aria-hidden="true"><i class="none" title="01 Rescue rules"></i><i class="none" title="02 OBS link"></i><i class="none" title="03 Get ready"></i><i class="none" title="04 Guardian and scene check"></i><i class="none" title="05 Sync by hand"></i><i class="none" title="06 Be-right-back card"></i><i class="none" title="07 Standby"></i><i class="none" title="08 Questions and Discord"></i><i class="none" title="09 Learning from answers"></i><i class="none" title="10 PC watcher"></i><i class="none" title="11 Engine"></i><i class="none" title="15 Automatic sync"></i><i class="none" title="16 Auto tuning"></i><i class="none" title="17 Audio buffer"></i><i class="none" title="18 Sign-in"></i></span><em>0 of 15</em></div>
+      </div>
+      <p class="steps-note">One block for each of the 15 stages that are built in steps. Trying something on a test machine is shown, but adds nothing to the percentage. Counted by lists of their own: the crash drills (2 of 4), the window (5 of 7), the Windows build (0 of 4).</p>
+      <!-- /sp:table -->
+      </div>
     </div>
   </div>
 </section>
@@ -108,137 +122,233 @@
 <section class="section band" id="stages">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">The 14 stages</span>
-      <h2 class="section-title">What gets built, in order.</h2>
-      <p class="lede">Ordered around the prime directive: sync and the performance guardian first; rescue and the be-right-back standby as the last line of protection.</p>
+      <span class="eyebrow">All 18 stages</span>
+      <h2 class="section-title">What works, and what is left.</h2>
+      <p class="lede">Everything under “Works” was seen on a test machine. A stage is finished when it has worked on the streaming PC too.</p>
     </div>
 
+    <h3 class="stage-group">Sync and performance <span>What Sync Plumber is for.</span></h3>
     <div class="stage-list">
-      <article class="stage-row">
-        <div class="num">01</div>
+      <article class="stage-row" id="stage-15">
+        <div class="num">15</div>
         <div>
-          <h3>Rescue rules — the brain</h3>
-          <p>The decisions for OBS crashing, closing unexpectedly, freezing, failing to load and losing its stream; every timing in one settings file; a pretend Twitch to test against. <strong style="color:#c8d1e0">Written:</strong> eight recovery replays and 10,000 random simulated disasters, with every safety rule checked on every action. <strong style="color:#c8d1e0">Joined up and proven:</strong> the program rescues a real OBS with these rules, in 14 kinds of drill on the test machine. <a href="replays.html">Watch the eight replays →</a></p>
+          <h4>Automatic sync</h4>
+          <p>The main job: every source in OBS lined up by itself, picture and sound, the whole stream long.</p>
+          <dl>
+            <div><dt>Left</dt><dd>All of it. The first step is a way to read each source's own timing, because OBS's remote control doesn't give it.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage1 --><span class="pill ok">Finished</span><!-- /sp:stage1 -->
+        <!-- sp:stage15 --><span class="pill">Not started</span><!-- /sp:stage15 -->
       </article>
-
-      <article class="stage-row">
-        <div class="num">02</div>
-        <div>
-          <h3>OBS link and telemetry</h3>
-          <p>Connect to OBS's built-in WebSocket, subscribe to events, poll <code>GetStats</code> and <code>GetStreamStatus</code> on a fast tick, and snapshot every input, filter, sync offset, scene and output. Follow a stream, start one, and tell a person's Stop Streaming from a failure. <strong style="color:#c8d1e0">Written:</strong> the obs-websocket v5 protocol with authentication, typed read and change requests, events, a full snapshot in one pass, telemetry deltas, and a fake OBS with 18 offline tests. <strong style="color:#c8d1e0">Joined up:</strong> the program reads a real OBS several times a second and follows its events. <strong style="color:#c8d1e0">Left:</strong> the same on the streaming PC, with round-trip and reaction times written down.</p>
-        </div>
-        <!-- sp:stage2 --><span class="pill accent">Written · Joined up</span><!-- /sp:stage2 -->
-      </article>
-
-      <article class="stage-row">
-        <div class="num">03</div>
-        <div>
-          <h3>Get ready and sync audit</h3>
-          <p>One button checks the setup before you go live: profile, scenes and sources alive, video settings, 48 kHz and devices, tracks, mutes and monitoring, saved sync offsets per device, encoder, BRB scene and standby. A pre-live scene check measures each scene's real render cost with the stream stopped. Safe fixes are applied; the rest is reported as pass, fixed or needs you. <strong style="color:#c8d1e0">Written:</strong> the pre-flight checks (profile, scenes and sources, video, 48 kHz and devices, tracks, mutes, monitoring, saved offsets, encoder, outputs), the pass / fixed / needs-you report, the safe-fix planner that is only offered while the stream is stopped, the saved per-device offset table, and the pre-live scene check: it visits each scene through OBS, holds it for 10 seconds with the stream stopped, and refuses to run while live. <strong style="color:#c8d1e0">Joined up:</strong> one command checks a real OBS, puts the safe things right, and runs the scene check. <strong style="color:#c8d1e0">Left:</strong> the same on the streaming PC.</p>
-        </div>
-        <!-- sp:stage3 --><span class="pill accent">Written · Joined up</span><!-- /sp:stage3 -->
-      </article>
-
-      <article class="stage-row">
-        <div class="num">04</div>
-        <div>
-          <h3>The guardian's diagnosis</h3>
-          <p>Classify trouble from OBS's counters into render-bound, encoder-bound or network-bound; detect spikes from poll-to-poll differences; climb the action ladder from report to pre-live fix, armed bounded live action, ask, and rescue. Never stops the stream normally. Includes the <strong style="color:#c8d1e0">scene complexity warning</strong>: a static audit of every scene and the collection, scene switches correlated with OBS's render time and skipped frames while live, and fixes from 15 years of field rules as a ladder of buttons — it never rewrites a scene. <strong style="color:#c8d1e0">Written:</strong> render / encoder / network classification from the counters, cause confirmation and clearing, spike detection against a quiet baseline, the six-rung action ladder (practice mode only ever watches), the static scene audit with bands, per-source factors and red flags, the fix ladder (safe fixes with exact changes, never offered live; Ask steps; the Safe-scene switch only when armed and allowed), the live scene-switch correlation, and the pre-live scene check. <strong style="color:#c8d1e0">Joined up:</strong> on the test machine the program names a real overload and can move to the Safe scene. <strong style="color:#c8d1e0">Left:</strong> asking first through a ticket, a real overload on the streaming PC, and the weights calibrated against OBS's own frame time. It now asks before the bigger steps and carries out the answer.</p>
-        </div>
-        <!-- sp:stage4 --><span class="pill accent">Written · Joined up</span><!-- /sp:stage4 -->
-      </article>
-
-      <article class="stage-row">
+      <article class="stage-row" id="stage-5">
         <div class="num">05</div>
         <div>
-          <h3>Audio sync and setup</h3>
-          <p>A saved offset table per device; apply only on a pause (write ±1 ms, then the target — a real OBS bench finding); verify with a short test recording; lock for the session; watch for device, rate or offset changes; check Low Latency Audio Buffering. <strong style="color:#c8d1e0">Written:</strong> the saved per-device offset table; the pause-only apply plan (one move: target ±1 ms, wait 100 ms, target; refused while live; read back and verified); the session lock, which reports a moved offset, a swapped device or a missing input and fixes nothing live; the clap-gap test, which reads one clap on two tracks, names a late or early track and suggests the new offset; and the 48 kHz + Low Latency Audio Buffering check. <strong style="color:#c8d1e0">Joined up:</strong> the program saves, applies, locks and watches the offsets. The clap test runs in the program, on recordings a real OBS made. <strong style="color:#c8d1e0">Left:</strong> a real clap in a real room.</p>
+          <h4>Sync by hand</h4>
+          <p>One clap in front of two sources shows how far their sound is apart. One click corrects it, and the offset is saved for that device.</p>
+          <dl>
+            <div><dt>Works</dt><dd>Two sources 85 ms apart measured 85 ms, and 0 ms after the correction.</dd></div>
+            <div><dt>Left</dt><dd>Real microphones in a real room. It compares sound with sound only, not picture with sound.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage5 --><span class="pill accent">Written · Joined up</span><!-- /sp:stage5 -->
+        <!-- sp:stage5 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage5 -->
       </article>
-
-      <article class="stage-row">
-        <div class="num">06</div>
+      <article class="stage-row" id="stage-3">
+        <div class="num">03</div>
         <div>
-          <h3>BRB builder</h3>
-          <p>First template: the “technical difficulties” hands-over-face parody, using the streamer's own logo. Then text and placement, gradients, logo-derived patterns and a credited icon and meme library. Exports a browser-source HTML page, a PNG still and a pre-encoded loop. <strong style="color:#c8d1e0">Written:</strong> your own logo as the character with two original cartoon hands over its face; gradient, solid, logo-pattern and image backgrounds; credited icons; a self-contained HTML page with CSS-only motion that is off under reduced motion; a still SVG; a folder with credits and spec anyone can keep; and the FFmpeg command for a 2-second-keyframe loop — checked with real FFmpeg at 10 s of 2560×1440, 60 fps. 37 tests cover the builder. <strong style="color:#c8d1e0">Joined up:</strong> one command puts the card into a real OBS on the test machine. The standby OBS shows the same card.</p>
+          <h4>Get ready</h4>
+          <p>One button looks over mutes, tracks, monitoring, sync offsets, scenes, encoder and sample rate before you go live.</p>
+          <dl>
+            <div><dt>Works</dt><dd>Four problems found and put right in half a second.</dd></div>
+            <div><dt>Left</dt><dd>The streaming PC. It reads the sample rate OBS is set to, not the rate each device runs at.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage6 --><span class="pill ok">Finished</span><!-- /sp:stage6 -->
+        <!-- sp:stage3 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage3 -->
       </article>
-
-      <article class="stage-row">
-        <div class="num">07</div>
+      <article class="stage-row" id="stage-4">
+        <div class="num">04</div>
         <div>
-          <h3>BRB standby</h3>
-          <p>A BRB scene inside the main OBS for instant switching, plus a warm second portable OBS started at Get ready. It streams only when the main OBS is lost, shows the BRB inside Twitch's hold, then hands back to the main OBS. Tested against a partner-quality stream (1440p60, 9,000 kbps, Enhanced Broadcasting on). <strong style="color:#c8d1e0">Written:</strong> the standby's rules (never while the main OBS is live, never after Stop Streaming, only inside Twitch's 90-second hold; the standby stops and is seen off air before the main OBS is released; practice mode only talks) and the launch of the warm portable OBS with its own folder, profile, collection and WebSocket port. 23 rule tests and 6 launch tests, plus 2 tests that drive a fake OBS as the standby: takeover, handover, and staying idle after Stop Streaming. <strong style="color:#c8d1e0">Joined up:</strong> one command sets up the standby from your own OBS and keeps it ready. <strong style="color:#c8d1e0">Proven:</strong> six drills with two real OBSs on the test machine. <strong style="color:#c8d1e0">Left:</strong> the live test on Twitch.</p>
+          <h4>Guardian and scene check</h4>
+          <p>Tells trouble with drawing, encoding and the network apart, and names the scene that is too heavy.</p>
+          <dl>
+            <div><dt>Works</dt><dd>A real overload named, and the stream moved to a lighter scene.</dd></div>
+            <div><dt>Left</dt><dd>The streaming PC. The limits and the cost of each source are starting guesses.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage7 --><span class="pill accent">Written · Joined up · Proven 1 of 2</span><!-- /sp:stage7 -->
+        <!-- sp:stage4 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage4 -->
       </article>
-
-      <article class="stage-row">
-        <div class="num">08</div>
+      <article class="stage-row" id="stage-16">
+        <div class="num">16</div>
         <div>
-          <h3>Tickets and Discord help</h3>
-          <p>A ticket opens from a question the app should not decide alone. A Discord bot posts it to a private channel, pings you, Aegis and the mods, and lists the safe choices as buttons; answers are accepted only from configured people. Stream keys, passwords and tokens are redacted before anything is stored or sent. <strong style="color:#c8d1e0">Written:</strong> the ticket board (deadlines of 20 seconds while a rescue waits inside Twitch's hold, 2 minutes for a live second opinion, 15 minutes offline; a repeat adds a note instead of pinging again; at most 6 new tickets an hour; the safest default at the deadline; a late answer still wins), redaction of known secrets, Twitch keys, <code>oauth:</code> tokens, authorization headers, <code>key=value</code> pairs, Discord bot tokens and webhook URLs, the Discord message payloads (only the configured people and roles are mentioned; <code>@everyone</code> and <code>@here</code> are broken up; the safest choice is the primary button), the gateway v10 state machine (identify, resume, heartbeats, button presses, replies, close codes), the reconnecting client, the ticket journal, and a fake Discord gateway for the tests. 279 tests pass across the workspace. <strong style="color:#c8d1e0">Joined up:</strong> the running program posts, listens and carries out the answer, against a pretend Discord. <strong style="color:#c8d1e0">Left:</strong> one ticket on the real one.</p>
+          <h4>Auto tuning</h4>
+          <p>Learns what is normal on your PC, tunes OBS inside limits you set, and uses spare CPU and GPU to hold sync.</p>
+          <dl>
+            <div><dt>Left</dt><dd>All of it. Today the guardian uses fixed limits and gives advice.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage8 --><span class="pill accent">Written · Joined up</span><!-- /sp:stage8 -->
+        <!-- sp:stage16 --><span class="pill">Not started</span><!-- /sp:stage16 -->
       </article>
-
-      <article class="stage-row">
-        <div class="num">09</div>
+      <article class="stage-row" id="stage-17">
+        <div class="num">17</div>
         <div>
-          <h3>Triage model</h3>
-          <p>When a ticket's deadline runs out without an answer, a small local model picks among the ticket's safe options from past cases, and says why: the nearest cases and how confident it is. Below the confidence bar — or on a tie, or too few cases — the documented safest default is used instead, and an unsafe option is never returned. Cases are JSON Lines you can import and export; every answered ticket can be offered back as a new case. <strong style="color:#c8d1e0">Written:</strong> 14 tests in <code>crates/core/src/triage.rs</code> — case schema with validation, the k-nearest reasoner (distance over phase, crash module, crashes, render skip, encoder skip and congestion; outcome weights; confidence = agreement × mean similarity), the hard limits, the learning loop, and the <code>[triage]</code> settings (k 3, at least 2 cases, confidence 0.60). <strong style="color:#c8d1e0">Joined up and proven:</strong> on a real OBS on the test machine, a question nobody answered was decided from two earlier answers.</p>
+          <h4>Audio buffer</h4>
+          <p>A small buffer that covers short dropouts in the sound.</p>
+          <dl>
+            <div><dt>Left</dt><dd>A decision first: it would delay all the sound a little.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage9 --><span class="pill ok">Finished</span><!-- /sp:stage9 -->
+        <!-- sp:stage17 --><span class="pill warn">Waiting for a decision</span><!-- /sp:stage17 -->
       </article>
-
-      <article class="stage-row">
+      <article class="stage-row" id="stage-2">
+        <div class="num">02</div>
+        <div>
+          <h4>OBS link</h4>
+          <p>Reads OBS through its own remote control, and hears everything that changes there.</p>
+          <dl>
+            <div><dt>Works</dt><dd>A real OBS read about four times a second.</dd></div>
+            <div><dt>Left</dt><dd>The streaming PC, with the reaction time measured.</dd></div>
+          </dl>
+        </div>
+        <!-- sp:stage2 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage2 -->
+      </article>
+    </div>
+    <h3 class="stage-group">When OBS fails <span>Back on air, in the same broadcast if Twitch allows it.</span></h3>
+    <div class="stage-list">
+      <article class="stage-row" id="stage-1">
+        <div class="num">01</div>
+        <div>
+          <h4>Rescue rules</h4>
+          <p>What to do when OBS crashes, freezes, closes or won't open, and when to do nothing.</p>
+          <dl>
+            <div><dt>Works</dt><dd>Right in 70 of 70 drills on a real OBS. <a href="replays.html">Watch eight replays</a>.</dd></div>
+            <div><dt>Left</dt><dd>A crash on the streaming PC, with the real Twitch holding the stream.</dd></div>
+          </dl>
+        </div>
+        <!-- sp:stage1 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage1 -->
+      </article>
+      <article class="stage-row" id="stage-10">
         <div class="num">10</div>
         <div>
-          <h3>PC watcher</h3>
-          <p>Noticing OBS crash, freeze or vanish on the PC, saving its logs and crash report, ending a stuck OBS by force, clearing the crash marker, quick fixes each with a backup first, and opening OBS again. <strong style="color:#c8d1e0">Written:</strong> a process watcher (started, running, hung when its WebSocket stops answering, recovered, vanished; the main OBS is pinned by process id so the standby OBS is never mistaken for it; real process test on Windows), the evidence folder (newest three logs and newest crash report, old reports pruned, crash signature read from the report), ending OBS by force and waiting until it is really gone, clearing OBS's crash marker with a backup, quick fixes with a backup first — disabling a blamed add-on plugin or clearing the crash marker; distroav, obs-ndi, obs-teleport and obs-websocket are never switched off — and relaunching OBS from its own <code>bin\64bit</code> folder with <code>--multi --disable-updater --disable-missing-files-check</code>, opening idle. <strong style="color:#c8d1e0">Joined up and proven:</strong> on the test machine the program told a real OBS that was killed, frozen, closed or left on its crash message apart, every time.</p>
+          <h4>PC watcher</h4>
+          <p>Notices that OBS is gone or frozen, saves its logs, and opens it again.</p>
+          <dl>
+            <div><dt>Works</dt><dd>A killed, frozen, closed and crashed OBS told apart.</dd></div>
+            <div><dt>Left</dt><dd>A crash that OBS has by itself.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage10 --><span class="pill ok">Finished</span><!-- /sp:stage10 -->
+        <!-- sp:stage10 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage10 -->
       </article>
-
-      <article class="stage-row">
+      <article class="stage-row" id="stage-6">
+        <div class="num">06</div>
+        <div>
+          <h4>Be-right-back card</h4>
+          <p>Your logo, your text, a gradient or a pattern. One click puts it into OBS.</p>
+          <dl>
+            <div><dt>Works</dt><dd>Drawn right by a real OBS at every size tried.</dd></div>
+            <div><dt>Left</dt><dd>The streaming PC.</dd></div>
+          </dl>
+        </div>
+        <!-- sp:stage6 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage6 -->
+      </article>
+      <article class="stage-row" id="stage-7">
+        <div class="num">07</div>
+        <div>
+          <h4>Standby</h4>
+          <p>A second, small OBS that shows the card when the main one needs longer.</p>
+          <dl>
+            <div><dt>Works</dt><dd>The card on air after about 12 seconds, and one broadcast at a pretend Twitch.</dd></div>
+            <div><dt>Left</dt><dd>The real Twitch, which decides if it stays one broadcast.</dd></div>
+          </dl>
+        </div>
+        <!-- sp:stage7 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage7 -->
+      </article>
+      <article class="stage-row" id="stage-11">
         <div class="num">11</div>
         <div>
-          <h3>Engine and handover</h3>
-          <p>Join the parts, keep a journal, restore the scene, mutes and sync offsets, feed ticket deadlines, stand the standby down, and hand the stream back to the main OBS once the safe gap has passed. Runs without the window, so a headless build stays possible later. <strong style="color:#c8d1e0">Written:</strong> one loop joining the guard, the guardian, the standby, the PC watcher, tickets and the triage model; an append-only journal (one line per event, torn lines skipped, no secrets); the put-back of the scene, every mute and every sync offset before the stream goes live again (offsets as target ±1 ms, settle, target); the guardian running on every stats poll, its numbers feeding the triage model; ticket deadlines decided over the ticket’s safe options or its safest default, a person’s answer always winning, and “load OBS again” really reloading it; the standby on air inside the hold and the main OBS held back until the standby has stopped and released the stream key. Four drills over a real WebSocket to the fake OBS with a scripted PC host: crash → put back → back on air; ticket deadline → triage pick and safest default; reload ticket → a person’s answer → OBS loaded again; standby takeover → handover, the two OBSs never streaming at once. The real PC host and the crash drills on your PC come next.</p>
+          <h4>Engine</h4>
+          <p>Joins the parts, and puts the scene, mutes and sync offsets back before going live again.</p>
+          <dl>
+            <div><dt>Works</dt><dd>All of them back as they were, after every rescue.</dd></div>
+            <div><dt>Left</dt><dd>The streaming PC, with real scenes and sources.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage11 --><span class="pill ok">Finished</span><!-- /sp:stage11 -->
+        <!-- sp:stage11 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage11 -->
       </article>
-
-      <article class="stage-row">
+      <article class="stage-row" id="stage-12">
         <div class="num">12</div>
         <div>
-          <h3>Real crash drills</h3>
-          <p>Crashes, freezes and closes run over and over against real OBS on Windows, ending with partner-quality runs at 1440p60, 9,000 kbps with Enhanced Broadcasting on. <strong style="color:#c8d1e0">Done when:</strong> there is a results table of time to BRB, time back on air, one stream or a new one, and logs saved.</p>
+          <h4>Crash drills</h4>
+          <p>OBS crashed, frozen and closed on purpose, over and over.</p>
+          <dl>
+            <div><dt>Works</dt><dd>Each of the 14 drills passed on a Windows test machine, over two runs.</dd></div>
+            <div><dt>Left</dt><dd>All of them on the streaming PC, and then at full quality on Twitch.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage12 --><span class="pill accent">2 of 3 done</span><!-- /sp:stage12 -->
+        <!-- sp:stage12 --><span class="pill accent">2 of 4 done</span><!-- /sp:stage12 -->
       </article>
-
-      <article class="stage-row">
+    </div>
+    <h3 class="stage-group">Help when it isn't sure <span>It asks before it guesses.</span></h3>
+    <div class="stage-list">
+      <article class="stage-row" id="stage-8">
+        <div class="num">08</div>
+        <div>
+          <h4>Questions and Discord</h4>
+          <p>A question with safe choices, on the screen or on your own Discord. Only the people you name can answer.</p>
+          <dl>
+            <div><dt>Works</dt><dd>Asked and answered with a pretend Discord.</dd></div>
+            <div><dt>Left</dt><dd>One real question on the real Discord.</dd></div>
+          </dl>
+        </div>
+        <!-- sp:stage8 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage8 -->
+      </article>
+      <article class="stage-row" id="stage-9">
+        <div class="num">09</div>
+        <div>
+          <h4>Learning from answers</h4>
+          <p>When nobody answers in time, it picks a safe choice from what you chose before, and says why.</p>
+          <dl>
+            <div><dt>Works</dt><dd>Decided a third question the way the first two were answered.</dd></div>
+            <div><dt>Left</dt><dd>Real answers to learn from.</dd></div>
+          </dl>
+        </div>
+        <!-- sp:stage9 --><span class="pill accent">Tried on a test machine</span><!-- /sp:stage9 -->
+      </article>
+      <article class="stage-row" id="stage-18">
+        <div class="num">18</div>
+        <div>
+          <h4>Sign-in</h4>
+          <p>Sign in to Twitch and Discord in your browser, so no key or token has to be copied.</p>
+          <dl>
+            <div><dt>Left</dt><dd>All of it. Today the standby uses the stream key from OBS, and the Discord bot's token is pasted in.</dd></div>
+          </dl>
+        </div>
+        <!-- sp:stage18 --><span class="pill">Not started</span><!-- /sp:stage18 -->
+      </article>
+    </div>
+    <h3 class="stage-group">The app <span>What you see and click.</span></h3>
+    <div class="stage-list">
+      <article class="stage-row" id="stage-13">
         <div class="num">13</div>
         <div>
-          <h3>The window</h3>
-          <p>The desktop app built from the locked OBS Dark design system: full menus, Scenes/Sources/Controls/Activity docks, settings sections tuned to the real settings file, the Theme &amp; accessibility window, and the new Sync dashboard, Get ready, BRB builder, Standby and Tickets panes.</p>
-          <p><strong style="color:#c8d1e0">Already designed:</strong> OBS Dark tokens, style guide, clickable OBS-style mockup with the Scene check warning, dialog and Scene guard settings section, and Theme &amp; accessibility window (December 26, 2026). The app itself is not started.</p>
+          <h4>Window</h4>
+          <p>Get ready, sync, scenes, the card, the standby, questions and settings, in four OBS-dark skins.</p>
+          <dl>
+            <div><dt>Works</dt><dd>Every page clicked through beside a real OBS.</dd></div>
+            <div><dt>Left</dt><dd>The tray, hotkeys, notifications and starting with Windows. Icons on the card, and saving it as a picture or a loop.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage13 --><span class="pill ok">Finished</span><!-- /sp:stage13 -->
+        <!-- sp:stage13 --><span class="pill accent">5 of 7 done</span><!-- /sp:stage13 -->
       </article>
-
-      <article class="stage-row">
+      <article class="stage-row" id="stage-14">
         <div class="num">14</div>
         <div>
-          <h3>Windows build</h3>
-          <p>The whole thing as one program, starting in practice mode: it watches a real stream on the streaming PC and reports correctly without touching anything, then with arming.</p>
+          <h4>Windows build</h4>
+          <p>One program that starts in practice mode, where it does nothing by itself while you are live.</p>
+          <dl>
+            <div><dt>Works</dt><dd>It is built, and it opens on a Windows test machine.</dd></div>
+            <div><dt>Left</dt><dd>The streaming PC. It has never run there.</dd></div>
+          </dl>
         </div>
-        <!-- sp:stage14 --><span class="pill">Not started</span><!-- /sp:stage14 -->
+        <!-- sp:stage14 --><span class="pill">Not tried yet</span><!-- /sp:stage14 -->
       </article>
     </div>
   </div>
@@ -247,29 +357,32 @@
 <section class="section" id="proven">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">What is proven so far</span>
-      <h2 class="section-title">Claims come with evidence.</h2>
-      <p class="lede">Everything else on this site is a plan and is labelled as one. These are the things that have actually been run.</p>
+      <span class="eyebrow">The evidence</span>
+      <h2 class="section-title">What has been seen working, and where.</h2>
     </div>
 
-    <div class="grid grid-2">
+    <div class="stats">
+      <div class="stat"><b>10,000</b><span>random disasters played against the rescue rules in a simulation, every safety rule kept</span></div>
+      <div class="stat"><b>70 of 70</b><span>crash drills handled right on a real OBS, on a Linux test machine</span></div>
+      <div class="stat"><b>14 of 14</b><span>drills passed on a Windows test machine, over two runs and never all in one</span></div>
+      <div class="stat"><b>0</b><span>tries on the streaming PC, the real Twitch or the real Discord so far</span></div>
+    </div>
+
+    <div class="grid grid-3 mt-24">
       <article class="card">
-        <h3>10,000 random disasters</h3>
-        <p>Random failures are played against the rescue decision code and the safety rules are checked on every single action: never raid, never say goodbye, never return sooner than the safe gap, never revive a stream you ended yourself, and never go live before the scene and mutes are back.</p>
-        <p>All 10,000 pass.</p>
+        <span class="pill muted">Simulation</span>
+        <h3>The rescue rules</h3>
+        <p>It never raids, never comes back sooner than the safe wait, and never brings back a stream you ended yourself. <a href="replays.html">Watch eight replays</a>.</p>
       </article>
       <article class="card">
-        <h3>Eight recovery replays</h3>
-        <p>The real decision code against a simulated OBS and simulated Twitch, replayed second by second: crashes, freezes, repeated crashes, a slow load, encoder failure, an internet drop, and Stop Streaming. <a href="replays.html">Open the replays →</a></p>
+        <span class="pill accent">Real OBS, test machines</span>
+        <h3>Crash and come back</h3>
+        <p>Off air for about 10 seconds, most of it a wait on purpose. Then the same scene, mutes and sync offsets. The Twitch on the other end was a pretend one.</p>
       </article>
       <article class="card">
-        <h3>Real OBS 33.0.3 on a Linux test bench</h3>
-        <p>Findings that changed the design: Stop Streaming sends a goodbye while a force close does not; a crashed OBS waits on a “Crash Detected” question until the marker is cleared; a source's first sync change is ignored and 1 ms nudges clicked at all 23 steps.</p>
-        <p>The program has since rescued this OBS in 70 of 70 drills. Not yet tried on Windows or with the channel's own scenes.</p>
-      </article>
-      <article class="card">
-        <h3>Colour, checked against three models</h3>
-        <p>2,005 checks pass, 0 fail, 4 flagged tritan warnings. Every palette is tested with WCAG 2.2 contrast and CIEDE2000 separation under Machado 2009, Brettel 1997 and Viénot 1999. Simulation only — no colour-blind person has tried the interface yet.</p>
+        <span class="pill warn">Not tried</span>
+        <h3>A real streaming PC</h3>
+        <p>Cameras, a graphics card under load, NDI and OBS Teleport, real scenes, full 1440p60 quality, and whether the real Twitch keeps the broadcast open.</p>
       </article>
     </div>
   </div>
@@ -282,12 +395,22 @@
       <h2 class="section-title">Latest first.</h2>
     </div>
     <details class="faq" open>
-      <summary>December 27, 2026 — The standby takes over on Windows</summary>
-      <p>When OBS stayed away, the be-right-back card was on air after about 12 seconds, and the stream stayed one broadcast. A first Windows program is ready to be tried on the streaming PC, and what is found there decides what comes next.</p>
+      <summary>December 27, 2026 — A recount: 77% becomes 47%</summary>
+      <p>The work was checked against what was asked for. The parts are real and the tests happened. The number on this page was too high, and some of its words were not true any more.</p>
+      <ul>
+        <li><strong>The main job was missing from the plan.</strong> Keeping every source in sync by itself was in no stage. It is stage 15 now, and it is the next big piece. Auto tuning, an audio buffer and signing in were missing too.</li>
+        <li><strong>“Proven” was too easy.</strong> It was given for things seen on a test machine. From now on it takes the streaming PC, the real Twitch or the real Discord, so nothing is proven yet.</li>
+        <li><strong>This website is corrected.</strong> Every feature now says if it is built, and where it was tried.</li>
+      </ul>
+      <p>No work was lost. The count is stricter, and the missing work is on the plan. Next: the first try on the streaming PC.</p>
     </details>
     <details class="faq">
-      <summary>December 26, 2026 — All 14 crash drills pass on Windows</summary>
-      <p>Every rescue came back into the same broadcast, 10.0 to 10.5 seconds after the drop. This was a test machine with a pretend Twitch, not yet a real stream.</p>
+      <summary>December 27, 2026 — The standby takes over on Windows</summary>
+      <p>When OBS stayed away, the be-right-back card was on air after about 12 seconds, and the stream stayed one broadcast at a pretend Twitch. The test itself reported a failure, because it waited for the wrong thing at the end; this result was read from the pretend Twitch's record. A first Windows program is ready to be tried on the streaming PC, and what is found there decides what comes next.</p>
+    </details>
+    <details class="faq">
+      <summary>December 26, 2026 — The 14 crash drills on Windows</summary>
+      <p>Each drill has now passed there at least once: 12 in the first run, and the last two in the next. They have not all passed in one run. Every rescue that passed came back into the same broadcast, 10.0 to 10.5 seconds after the drop. This was a test machine with a pretend Twitch, not yet a real stream.</p>
       <p>The same run found two faults in the window, and both are mended. A click on an answer could get lost while its countdown moved, and a mute pressed in OBS could take up to 15 seconds to show.</p>
     </details>
     <details class="faq">
@@ -300,6 +423,9 @@
       <p>OBS answers its remote control before it has finished opening, and a request for a new scene in that moment can freeze it. Sync Plumber now waits until OBS has finished opening before it changes anything. All crash drills still pass on Linux, with no extra time off air. Next: proving on Windows that the hang is gone.</p>
       <p>The window also ran on Windows for the first time. The questions, the settings and the be-right-back card passed.</p>
     </details>
+    <details class="older">
+      <summary>23 older updates</summary>
+      <p class="older-note">These are kept as they were written. Some call a part finished or proven. Since December 27 those words ask for more.</p>
     <details class="faq">
       <summary>December 26, 2026 — Hunting a hang on Windows</summary>
       <p>On the Windows test machine, OBS sometimes hangs while it is opening. A rescue has to open OBS again, so this comes before anything else. It can now be made to happen on purpose, and the next test looks inside OBS while it hangs. Four rescues on that machine worked.</p>
@@ -308,7 +434,7 @@
       <summary>December 26, 2026 — First rescues on Windows</summary>
       <ul>
         <li><strong>OBS crashed, and came back.</strong> Noticed after 0.3 seconds, open again in 1.3 seconds, and back in the same broadcast after 10.2 seconds.</li>
-        <li><strong>OBS froze, and came back.</strong> Off air for 10.1 seconds.</li>
+        <li><strong>OBS froze, and came back.</strong> Off air for 10.1 seconds. The app itself said 19, because it counts from the moment the picture stopped.</li>
         <li><strong>As you left it.</strong> Scene, mute and sync offset were the same as before.</li>
       </ul>
       <p>Most of the time off air is a wait on purpose, so that Twitch notices the drop. This was the real OBS on a Windows test machine, with a pretend Twitch. Next: all the other drills there.</p>
@@ -405,7 +531,7 @@
         <li><strong>Rather not now?</strong> It can remind you after the stream, with what to change.</li>
         <li><strong>Sorted itself out?</strong> The question goes away.</li>
       </ul>
-      <p>Next: the clap test, which measures from a recording how far sound and picture are apart.</p>
+      <p>Next: the clap test, which measures from a recording how far the sound of two sources is apart.</p>
     </details>
     <details class="faq">
       <summary>December 26, 2026 — Questions can go to Discord</summary>
@@ -505,75 +631,24 @@
       </ul>
     </details>
     <details class="faq">
-      <summary>December 26, 2026 — The engine written: one loop joins it all, puts the scene and offsets back, and hands the stream back from the BRB (69% built)</summary>
-      <p>Stage 11 is in code. The engine is the loop that joins the pieces built so far: the guard that decides what to do when OBS fails, the guardian that reads OBS’s counters, the warm standby, the PC watcher, the help tickets and the triage model. On every tick it takes in the process table, whether OBS’s WebSocket is answering and what its stream output is doing, then carries out what the guard asks for or hands it back to the app: put the scene, the mutes and the sync offsets back; start the stream again.</p>
-      <p>Two details matter. A freshly reloaded OBS opens on whatever it last saved — another scene, the mic unmuted, the sync offsets back at zero — so the engine takes a picture of the healthy stream (scene, every mute, every offset) and puts it back before going live. Offsets are written the way the OBS bench showed they must be: one move, target ±1 ms, a short pause, then the target — because the first write after a reload is ignored and slow nudges click.</p>
-      <p>Everything the engine does goes into an append-only journal: one line per event, nothing secret in it, and a line torn in half by a crash is skipped when the journal is read. Ticket deadlines run on the engine’s clock: when nobody answers in time, the triage model picks among the ticket’s own safe options (or the documented safest default is used), and a person’s answer — the first one wins, from configured people and roles only — is carried out; saying “load OBS again” on the reload question really does reload it.</p>
-      <p>The warm standby is wired in: when the guard opens a rescue, the standby goes on air with the BRB card; when the main OBS is loaded again and wants to go live, the engine holds it back until the standby has stopped and released the stream key — Twitch takes one connection per key — and only then starts the stream. The guardian also runs on every poll of OBS’s counters, and its skip and congestion numbers become the features the triage model reasons from.</p>
-      <p>Four drills run against a fake OBS over a real WebSocket with a scripted PC host: a crash ends with the scene, mutes and offsets restored and the stream back on air; a ticket nobody answers is decided by the triage model (three matching cases, confidence 1.0) or falls to its safest default when there are no cases; a person’s “reload again” brings OBS back; and the standby takes over and hands back without the two OBSs ever streaming at the same time. 327 tests pass across the workspace. Next: Stage 12 — the engine’s real PC host and the real crash drills on your PC.</p>
-      <p>Since then: the engine’s real PC side is written too. The PC host saves crash evidence into a reports folder, ends OBS by force, clears crash markers with a backup first, relaunches OBS and runs the warm standby OBS; the driver loop owns the live OBS connections — it polls OBS’s counters and stream state several times a second, feeds them to the engine, puts the scene and offsets back and starts the stream again, and keeps its own link to the standby OBS. Both pass their tests against the fake OBS with a scripted process table (338 tests across the workspace). The percentage stays 69% until the crash drills run on real OBS on Chris’s PC.</p>
+      <summary>December 26, 2026 — The first eleven parts are written</summary>
+      <p>Each part was written and tested by itself, against a pretend OBS. Newest first:</p>
+      <ul>
+        <li><strong>The engine:</strong> one loop that joins the parts, and puts the scene, mutes and offsets back.</li>
+        <li><strong>PC watcher:</strong> notices a crash or a freeze, saves the logs, opens OBS again.</li>
+        <li><strong>Learning from answers:</strong> picks a safe choice from earlier ones when nobody answers.</li>
+        <li><strong>Questions and Discord:</strong> questions with safe choices as buttons, written for a Discord bot.</li>
+        <li><strong>Standby:</strong> the rules for a second OBS that steps in.</li>
+        <li><strong>Be-right-back card:</strong> the “technical difficulties” card, with your own logo in its hands.</li>
+        <li><strong>Sync by hand:</strong> saved offsets, one clean move in a pause, and the clap test.</li>
+        <li><strong>Performance guardian and scene check:</strong> tells three kinds of stutter apart, and names a heavy scene.</li>
+        <li><strong>Get ready:</strong> one look over the setup before going live.</li>
+        <li><strong>OBS link:</strong> talks to OBS through its own remote control.</li>
+        <li><strong>Rescue rules:</strong> 10,000 random disasters, every safety rule kept.</li>
+        <li><strong>The look and the plan:</strong> the OBS-dark design, four skins, colour-blind modes, and a first plan in stages.</li>
+      </ul>
     </details>
-    <details class="faq">
-      <summary>December 26, 2026 — PC watcher written: notices OBS crash, freeze or vanish, saves the evidence, brings it back (62% built)</summary>
-      <p>Stage 10 is in code. The PC watcher is the part that deals with OBS as a program on your computer, not just a connection. It watches the OBS process and knows whether it is running, hung (still there, but its WebSocket has not answered for the hang window) or gone, and it pins the main OBS by process id so the warm standby OBS is never mistaken for it. When something goes wrong it saves evidence into a timestamped folder in the reports folder — the newest three OBS logs and the newest crash report — and reads the crash signature (the module named in the fault address, the exception, the libobs version) for tickets and triage. It can end a crashed OBS by force and wait until the process is really gone, clear the crash marker that would otherwise make the next start ask about a crash and wait forever, and apply quick fixes with a backup first: clearing that marker, or switching one blamed add-on plugin off in OBS's plugin manager list. Distroav, obs-ndi, obs-teleport and obs-websocket are never switched off, whatever the settings say. OBS is started again from its own <code>bin\64bit</code> folder with <code>--multi --disable-updater --disable-missing-files-check</code>, opening idle — going live stays the guard's decision. A real-process test spawns a real Windows process, sees it start, ends it by force and sees it vanish. 313 tests pass across the workspace. Next: Stage 11, the engine that joins the guard, the OBS link, the watcher, the guardian, tickets and the triage model — and later the real crash drills on Chris's PC.</p>
     </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Triage model done: a safe pick from past cases when nobody answers (55% built)</summary>
-      <p>Stage 9 is done. When a help ticket's deadline runs out without an answer, the triage model looks at the nearest past cases for the same question and takes a weighted vote of what people chose then: cases that matched closely count more, and a choice that worked counts more than one that failed. It can only ever pick an option the ticket already offers — the safe options — and a case that chose anything else is shown in the list but never counts. If the nearest cases disagree, if they are too far away, or if there are too few of them, the model does not answer and the ticket's documented safest default is carried out instead. A pick always carries its confidence and the nearest cases, so you can see exactly why. Cases are JSON Lines, one incident per line (question, phase, crashes in the last hour, render and encoder skip %, congestion, crash module, what was chosen, how it turned out, who recorded it), with import and export for you and Aegis to curate; every answered ticket can become a new case. The starting settings are deliberately cautious: the 3 nearest cases vote, at least 2 must have chosen one of the ticket's options, and confidence must reach 0.60. 293 tests pass across the workspace. Next: Stage 10, the PC watcher — noticing OBS crash, freeze or vanish, saving its logs, and bringing it back.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Help tickets and the Discord bot written and tested offline (48% built)</summary>
-      <p>Stage 8 is in code. A help ticket is one question Sync Plumber should not answer alone — for example, when OBS was reloaded and the mutes could not be confirmed. The ticket board gives each class of question its own deadline: 20 seconds for a decision that has to fit inside Twitch's 90-second hold, 2 minutes for a second opinion while live, and 15 minutes for an offline matter. If the same question comes up again while a ticket is open, a note is added to it instead of pinging anyone again, and a bad night is capped at 6 new tickets an hour. Only the people and roles configured for tickets may answer; the first answer wins, and a late answer still counts. If nobody answers, the safest default is carried out. Everything a ticket stores is scrubbed first: stream keys, the OBS WebSocket password, bot and OAuth tokens, authorization headers, <code>key=value</code> pairs, Discord bot tokens and webhook URLs. The Discord side is written and tested against a fake gateway: the message payloads (mentioning only the configured people and roles, the safest choice as the primary button, evidence and labels cut to Discord's limits, answered and timed-out versions), the gateway v10 state machine (identify, resume, heartbeats with zombie detection, button presses, replies, reconnect and fatal close codes), the reconnecting client and the local ticket journal. Nothing has been sent to Discord while this work is headless: the one live test ticket waits for the private channel, the IDs and the bot token. 279 tests pass across the workspace. Stage 9, the triage model that picks among the safe options from past cases when nobody answers, is under way.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — BRB standby written and tested against a fake OBS (42% built)</summary>
-      <p>Stage 7 is in code. The standby is a second, portable OBS with its own folder, profile, collection, WebSocket port and the BRB scene, started warm and idle at Get ready. Its rules: it never streams while the main OBS is live; it never streams after Stop Streaming; it only takes over a drop that is still inside Twitch's 90-second hold. When the main OBS fails, the standby goes on air with the BRB card; when the main OBS is ready again, the standby is told to stop, is seen off air, and only then is the main OBS released to go live — so the two never share one stream key. Retries are bounded, a standby that drops off the air is put back once, and practice mode only talks. The launch command uses OBS's own flags: --multi, --portable, --minimize-to-tray, its own --profile, --collection and --scene, and its own --websocket_port; passwords and the stream key never appear on the command line. 29 new tests cover the rules and the launch, and two more drive a fake OBS as the standby. What is left: the live kill-OBS test on Twitch, and wiring it into the engine. Next: Stage 8, help tickets through Discord.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — BRB builder written and tested: the “technical difficulties” card (36% built)</summary>
-      <p>Stage 6 is in code. The first card is built: your own logo as the character, two original cartoon hands over its face, on a dark “Technical difficulties” card with a headline, a cyan rule and a subline — a parody that copies none of Twitch's artwork, fonts or logo. Around it: text and placement (centre, lower third, top), gradient, solid, logo-pattern and image backgrounds, and credited icons. Exports: a self-contained HTML page for an OBS browser source (no scripts, no network, CSS-only motion that is off under reduced motion), a still, a folder with credits and the spec so anyone can keep or re-edit the card, and the FFmpeg command for a 2-second-keyframe loop — checked with real FFmpeg at 10 s of 2560×1440, 60 fps with keyframes at 0, 2, 4, 6 and 8 s. 37 tests cover the builder; the rest of the suite still passes. What is left for this stage: loading the page as a real OBS browser source. Next: Stage 7, the BRB standby.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Audio sync written and tested against a fake OBS (30% built)</summary>
-      <p>Stage 5 is in code. Offsets are changed only on a pause, and the way real OBS demanded: write the target nudged 1 ms, wait 100 ms, write the target, read it back and check it — one move instead of a staircase. While live, the offsets are locked: a moved offset, a swapped device or a missing input is reported and fixed on the next pause, never under the stream. The clap test reads a short recording of one clap on two tracks (the source and a reference), names which track is late or early and suggests the new offset, ignoring room noise and implausible gaps. The 48 kHz and Low Latency Audio Buffering check gives plain advice for each state. Everything runs end to end against the fake OBS: plan, two writes, read-back, lock, a drift reported, the fix on the pause. 139 core tests and 18 OBS tests pass. What waits for real OBS: a real recording of a clap on Chris's PC. Stage 6, the BRB builder with the “technical difficulties” hands-over-face template, is under way.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Performance guardian and scene complexity warning written and tested against a fake OBS (26% built)</summary>
-      <p>The guardian now reads OBS's counters and tells render-bound, encoder-bound and network-bound trouble apart, confirms a cause before it speaks, spots a burst of skipped frames against a quiet baseline, and returns a ladder of steps: practice mode only watches; nothing on the ladder starts, stops or restarts the stream. The scene complexity warning is in: a static estimate per scene with bands, per-source factors and red flags (for example a 4K capture shown at 1080p); fixes as a ladder of buttons, with exact changes for the safe ones and never offered while live; live correlation that names a scene measurably heavier than the others once it has enough samples; and the pre-live scene check that measures each scene for 10 seconds with the stream stopped. Everything runs end to end against the fake OBS: audit, apply four safe fixes, re-audit, then check two scenes. 115 core tests and 17 OBS tests pass. What waits for real OBS: the practice-mode check on a real overload, and calibrating the weights against OBS's own frame time. Stage 5, audio sync and setup, is under way.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Get ready audit written and tested against a fake OBS (17% built)</summary>
-      <p>The pre-flight audit for Stage 3 is in: one pass checks profile, scenes and sources, video settings, 48 kHz and devices, tracks, mutes, monitoring, saved sync offsets per device, encoder and outputs. Each check comes back as pass, fixed, needs you or a note, and a fix is only offered while the stream is stopped. The audit runs end to end against the fake OBS and applies a fix through it. Still to come: the pre-live scene check, and the one-button run on real OBS. Stage 4, the performance guardian and the scene complexity warning, is under way.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Stage 2 written and tested against a fake OBS (12% built)</summary>
-      <p>The OBS link now speaks obs-websocket v5: authentication, typed read and change requests, events, a full snapshot in one pass, and poll-to-poll telemetry deltas. A fake OBS server in the test suite exercises all of it offline. Two deliverables remain for this stage and both need real OBS: the live readout and the measured round-trip and reaction times. Stage 3, Get ready and sync audit, is under way.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Stage 2 started: OBS link and telemetry (7% built)</summary>
-      <p>Work has moved on to the OBS link: the obs-websocket v5 protocol, authentication, typed requests and events, and a fake OBS to test against before anything meets a real stream. The percentage is now shown on this page and on the main page.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Scene complexity warning designed and mocked up</summary>
-      <p>A new guard for heavy scenes, sources and collections, added to Stage 4 (with its pre-live run in Stage 3). It scores every scene from the scene collection, correlates scene switches with OBS's render time and skipped frames while live, measures each scene's real cost with the stream stopped, and offers fixes from 15 years of field rules as a ladder of buttons. Estimates and measurements are labelled separately, and it never rewrites a scene. Design mockup in the interface preview; this is design work, so Stage 1 remains the only stage complete.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Stage 1 complete: the rescue decision logic</summary>
-      <p>The rules for OBS crashing, freezing, failing to load or losing its stream are written and tested against a simulated OBS and Twitch. Eight recovery replays and 10,000 random disasters pass. This is the only stage complete; nothing connects to real OBS yet.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Interface design system and accessibility themes</summary>
-      <p>OBS Dark tokens, a style guide, a clickable OBS-style mockup with full menus and settings sections, and a Theme &amp; accessibility window: four skins, Beautiful mode and Colour-blind mode with three validated palettes.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — The plan for the rest of the app</summary>
-      <p>Researched and written down: the sync and performance guardian design, a BRB builder with a “technical difficulties” hands-over-face template, a warm standby OBS, private Discord help tickets with a local triage model, and Twitch and Discord sign-in limited to what each feature needs.</p>
-    </details>
-    <details class="faq">
-      <summary>December 26, 2026 — Testing standard set at partner quality</summary>
-      <p>Tuning and acceptance runs are done at 1440p60, 9,000 kbps with Enhanced Broadcasting on — not only at 720p — with routine tests on a separate account and true broadcasts only when a specific test requires one.</p>
-    </details>
-    <p class="chart-foot">Next update: when the recovery code has run against a real OBS.</p>
   </div>
 </section>
 </main>
@@ -583,7 +658,7 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="./"><img src="icon.png" alt="">Sync Plumber</a>
-        <p>A Windows companion for OBS Studio: sync, audio setup, a performance guardian, and a be-right-back standby when OBS fails. Built and used by one streaming channel.</p>
+        <p>A Windows companion for OBS Studio: sync, audio setup, a performance guardian, and a be-right-back standby when OBS fails. Built by one streaming channel, for its own streams.</p>
         <p class="legal-meta">In development · Not for sale · No download yet</p>
       </div>
       <div>
@@ -613,5 +688,6 @@
   </div>
 </footer>
 
+<!-- words read at: 47% 439a626f -->
 </body>
 </html>
