@@ -42,7 +42,7 @@
       <a class="btn btn-primary" href="progress.html">See the progress</a>
       <a class="btn btn-ghost" href="#sync">How it works</a>
     </div>
-    <div class="status-pill"><span class="dot"></span><!-- sp:pill -->In development · 61% built<!-- /sp:pill --></div>
+    <div class="status-pill"><span class="dot"></span><!-- sp:pill -->In development · 63% built<!-- /sp:pill --></div>
   </div>
   <div class="hero-shot">
     <div class="frame">
@@ -186,7 +186,7 @@
           <span class="pill">Fixes from 15 years of field rules</span>
           <span class="pill">Never rewrites a scene</span>
         </div>
-        <p class="chart-foot" style="margin-left:0">The estimates are starting values, not yet checked on a streaming PC. While you are live, the only thing it does by itself is move to a Safe scene you prepared, and only with protection on. OBS doesn't say what a single source costs, so that is always an estimate.</p>
+        <p class="chart-foot" style="margin-left:0">The estimates are starting values, not yet checked on a streaming PC. While you are live, the only thing it does by itself is move to a Safe scene you prepared, and only with protection on. They are points by a rule of thumb, never shown as a percentage. What each source takes to draw is measured apart from that, by the add-on inside OBS.</p>
       </div>
       <figure style="margin:0">
         <img src="assets/scene-check.png" width="1480" height="940" alt="Scene check dialog design preview: scenes scored Calm, Watch and Heavy, estimated and measured cost against the 16.7 ms frame budget, and fixes with rung tags.">
@@ -200,7 +200,7 @@
         <span>An example, not a measurement</span>
       </div>
       <div class="chart">
-        <svg viewBox="0 0 860 240" role="img" aria-label="Horizontal bar chart against the 16.7 ms frame budget at 60 fps. An example scene: estimated 66 percent (11.0 ms), made of a full-canvas browser overlay 33, a capture card at 4K shown at 1080p 12, three shader filters 9, a 1440p webcam 6 and Studio Mode 6. Measured by live correlation: 89 percent (14.9 ms) over 42 samples. Scene Talking: estimated 7 percent. Warn line at 70 percent of the budget (11.7 ms).">
+        <svg viewBox="0 0 860 240" role="img" aria-label="Horizontal bar chart against the 16.7 ms frame budget at 60 fps. An example scene: estimated 66 points, made of a full-canvas browser overlay 33, a capture card at 4K shown at 1080p 12, three shader filters 9, a 1440p webcam 6 and Studio Mode 6. Measured by live correlation: 89 percent (14.9 ms) over 42 samples. Scene Talking: estimated 7 points. Warn line at 70 percent of the budget (11.7 ms).">
           <defs>
             <linearGradient id="gSceneWarn" x1="0" x2="1"><stop offset="0" stop-color="#f5b83d"/><stop offset="1" stop-color="#e08a2e"/></linearGradient>
           </defs>
@@ -219,7 +219,7 @@
           <rect x="491" y="33" width="52.2" height="14" fill="#8a7cf0"/>
           <rect x="543.2" y="33" width="34.8" height="14" fill="#33a6dd"/>
           <rect x="578" y="33" width="34.8" height="14" fill="#8b98ad"/>
-          <text x="622" y="45" font-size="13" font-weight="600" class="c-bright">66% · 11.0 ms</text>
+          <text x="622" y="45" font-size="13" font-weight="600" class="c-bright">66 points</text>
 
           <text x="0" y="104" font-size="14" class="c-text">Example · measured</text>
           <rect x="230" y="93" width="516.2" height="14" rx="7" fill="url(#gSceneWarn)"/>
@@ -227,7 +227,7 @@
 
           <text x="0" y="164" font-size="14" class="c-text">Talking · estimated</text>
           <rect x="230" y="153" width="40.6" height="14" rx="7" fill="#49c6ff"/>
-          <text x="280" y="165" font-size="13" font-weight="600" class="c-bright">7%</text>
+          <text x="280" y="165" font-size="13" font-weight="600" class="c-bright">7 points</text>
 
           <line x1="230" y1="206" x2="810" y2="206" class="grid-line"/>
           <text x="230" y="226" font-size="11" text-anchor="middle" class="c-faint">0%</text>
@@ -244,7 +244,7 @@
         <span><i style="background:#33a6dd"></i>Webcam at 1440p · 6</span>
         <span><i style="background:#8b98ad"></i>Studio Mode · 6</span>
       </div>
-      <p class="chart-foot">A made-up scene, scored with the starting weights in percent of the 16.7 ms that a frame has at 60 fps. Together they make 66%, which counts as <strong>Heavy</strong>. The second bar shows how a measured value would look beside it. Neither comes from a real stream, and the weights still have to be checked on the streaming PC.</p>
+      <p class="chart-foot">A made-up scene, scored in points by a rule of thumb, where 100 is too much. Together they make 66, which counts as <strong>Heavy</strong>. The scale in percent is for the measured bar. The second bar shows how a measured value would look beside it. Neither comes from a real stream, and the points still have to be checked on the streaming PC.</p>
     </div>
   </div>
 </section>
@@ -266,6 +266,10 @@
       <figure style="margin:0">
         <img src="assets/app-board.png" loading="lazy" width="2720" height="1720" alt="The access panel is off: a dark circuit board with eight sources as moving signals, how long each takes to arrive, its buffer and its place in the mix.">
         <figcaption class="caption">The access panel is off: every signal, every buffer, every number.</figcaption>
+      </figure>
+      <figure style="margin:0">
+        <img src="assets/app-websites.png" loading="lazy" width="2720" height="1720" alt="Websites: a pretend sticker page that rests, what it takes of a processor core awake and resting, and how much of the time something changed on it.">
+        <figcaption class="caption">Websites: a pretend sticker page rests while nothing happens on it, and wakes the moment a sticker comes in.</figcaption>
       </figure>
       <figure style="margin:0">
         <img src="assets/app-compare.png" loading="lazy" width="2720" height="1720" alt="A vs B: the sound of two sources over each other, how far apart they play, and a button that makes them play together.">
@@ -493,25 +497,25 @@
     <div class="progress-card">
       <!-- sp:top -->
       <div class="progress-top">
-        <div class="big">61<small>% built</small></div>
+        <div class="big">63<small>% built</small></div>
         <ul class="facts">
-          <li class="tried"><b>17 of 21</b><span>stages run together in one program, and were tried on test machines</span></li>
+          <li class="tried"><b>18 of 21</b><span>stages run together in one program, and were tried on test machines</span></li>
           <li class="proven"><b>0 of 21</b><span>are proven on the streaming PC, the real Twitch or the real Discord</span></li>
-          <li class="fresh"><b>1 of 21</b><span>are not started</span></li>
+          <li class="fresh"><b>0 of 21</b><span>are not started</span></li>
         </ul>
       </div>
-      <div class="stage-bar" role="img" aria-label="21 stages, each filled as far as it is built" style="--n:21"><i title="01 Rescue rules"><b style="width:67%"></b></i><i title="02 OBS link"><b style="width:67%"></b></i><i title="03 Get ready"><b style="width:67%"></b></i><i title="04 Guardian and scene check"><b style="width:67%"></b></i><i title="05 Sync by hand"><b style="width:67%"></b></i><i title="06 Be-right-back card"><b style="width:67%"></b></i><i title="07 Standby"><b style="width:67%"></b></i><i title="08 Questions and Discord"><b style="width:67%"></b></i><i title="09 Learning from answers"><b style="width:67%"></b></i><i title="10 PC watcher"><b style="width:67%"></b></i><i title="11 Engine"><b style="width:67%"></b></i><i title="12 Crash drills"><b style="width:50%"></b></i><i title="13 Window"><b style="width:90%"></b></i><i title="14 Windows build"><b style="width:0%"></b></i><i title="15 Automatic sync"><b style="width:67%"></b></i><i title="16 Auto tuning"><b style="width:67%"></b></i><i title="17 Audio buffer"><b style="width:67%"></b></i><i title="18 Sign-in"><b style="width:67%"></b></i><i title="21 Raid mode"><b style="width:67%"></b></i><i title="22 Chat window"><b style="width:67%"></b></i><i title="24 Website cleaner"><b style="width:0%"></b></i></div>
+      <div class="stage-bar" role="img" aria-label="21 stages, each filled as far as it is built" style="--n:21"><i title="01 Rescue rules"><b style="width:67%"></b></i><i title="02 OBS link"><b style="width:67%"></b></i><i title="03 Get ready"><b style="width:67%"></b></i><i title="04 Guardian and scene check"><b style="width:67%"></b></i><i title="05 Sync by hand"><b style="width:67%"></b></i><i title="06 Be-right-back card"><b style="width:67%"></b></i><i title="07 Standby"><b style="width:67%"></b></i><i title="08 Questions and Discord"><b style="width:67%"></b></i><i title="09 Learning from answers"><b style="width:67%"></b></i><i title="10 PC watcher"><b style="width:67%"></b></i><i title="11 Engine"><b style="width:67%"></b></i><i title="12 Crash drills"><b style="width:50%"></b></i><i title="13 Window"><b style="width:90%"></b></i><i title="14 Windows build"><b style="width:0%"></b></i><i title="15 Automatic sync"><b style="width:67%"></b></i><i title="16 Auto tuning"><b style="width:67%"></b></i><i title="17 Audio buffer"><b style="width:67%"></b></i><i title="18 Sign-in"><b style="width:67%"></b></i><i title="21 Raid mode"><b style="width:67%"></b></i><i title="22 Chat window"><b style="width:67%"></b></i><i title="24 Website cleaner"><b style="width:58%"></b></i></div>
       <!-- /sp:top -->
       <!-- sp:latest -->
       <ul class="milestones">
-        <li class="now"><b>Now</b><span>The website cleaner: why a page in OBS is heavy, and fixes that keep it working</span></li>
+        <li class="now"><b>Now</b><span>One installer with all of this: the new screens, the shorter delay and the website cleaner</span></li>
         <li class="next"><b>Next</b><span>That installer on two real PCs, with real NDI and Teleport sources</span></li>
         <li class="now"><b>Now</b><span>An icon beside the clock, hotkeys, Windows notifications and starting with Windows</span></li>
         <li class="done"><b>Done</b><span>The chat window, with a pretend Twitch: reading, writing, answering, and back by itself after a drop</span></li>
       </ul>
       <!-- /sp:latest -->
       <div class="progress-cta">
-        <p>Every feature on one list: what works, what is being built, and what waits. Last updated <!-- sp:when -->December 27, 2026, 13:11 ET<!-- /sp:when -->.</p>
+        <p>Every feature on one list: what works, what is being built, and what waits. Last updated <!-- sp:when -->December 27, 2026, 14:10 ET<!-- /sp:when -->.</p>
         <a class="btn btn-primary" href="progress.html#features">See every feature</a>
       </div>
     </div>
@@ -534,7 +538,7 @@
     </details>
     <details class="faq">
       <summary>Does it need an account or a cloud service?</summary>
-      <p>No account and no paid cloud. It runs on your own PC. The standby uses the stream key that is already in your OBS. Questions on Discord are optional and go through a bot of your own. Signing in to Twitch and Discord in your browser is planned. See the <a href="privacy.html">privacy policy</a>.</p>
+      <p>No account and no paid cloud. It runs on your own PC. The standby uses the stream key that is already in your OBS. Questions on Discord are optional and go through a bot of your own. Signing in to Twitch and Discord happens in your browser, and only for what needs it. See the <a href="privacy.html">privacy policy</a>.</p>
     </details>
     <details class="faq">
       <summary>What happens if OBS crashes?</summary>
@@ -587,6 +591,6 @@
   </div>
 </footer>
 
-<!-- words read at: 61% 6af1c4b3 -->
+<!-- words read at: 63% c4236578 -->
 </body>
 </html>
