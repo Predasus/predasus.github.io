@@ -38,7 +38,7 @@
     <span class="eyebrow">Progress</span>
     <h1>Tried on test machines.<br><span class="grad">The real PC is ahead.</span></h1>
     <p class="lede"><!-- sp:line -->The parts run together in one program, but only on test machines. It has never run on the streaming PC or with the real Twitch. The main job, keeping every source in sync by itself, works there now: two real OBSs with pretend NDI and Teleport sources, lined up without a click. NDI and Teleport sources are found on the network, and auto tuning is still missing. It is not ready to use.<!-- /sp:line --></p>
-    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 04:35 ET<!-- /sp:when --></p>
+    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 04:42 ET<!-- /sp:when --></p>
   </div>
 </section>
 
@@ -144,10 +144,10 @@
       <p class="lede">“Works” means it runs in the app and was seen working on a test machine, with a pretend Twitch and Discord. What needs the streaming PC or the real Twitch is a line of its own, and is marked only when it was seen there.</p>
     </div>
     <!-- sp:features -->
-      <p class="feature-count"><b>69</b> work on a test machine · <b>8</b> being built now · <b>20</b> to do · <b>10</b> on the backburner</p>
+      <p class="feature-count"><b>70</b> work on a test machine · <b>7</b> being built now · <b>20</b> to do · <b>10</b> on the backburner</p>
       <div class="features">
         <section class="feature-area">
-          <h3>Sync: every source together<small>13 of 15</small></h3>
+          <h3>Sync: every source together<small>14 of 15</small></h3>
           <ul class="milestones">
             <li class="done"><b>Works</b><span>Your sync offset for each source is saved, and put back when it changed</span></li>
             <li class="done"><b>Works</b><span>One clap in front of two sources shows how far their sound is apart, and one click corrects it</span></li>
@@ -161,7 +161,7 @@
             <li class="done"><b>Works</b><span>Every source is lined up by itself, with the smallest delay they all allow</span></li>
             <li class="done"><b>Works</b><span>They stay lined up after NDI or Teleport connects again</span></li>
             <li class="done"><b>Works</b><span>One switch for automatic sync, so that with and without can be compared</span></li>
-            <li class="now"><b>Now</b><span>NDI and Teleport sources are found on the network and put into OBS with one click</span></li>
+            <li class="done"><b>Works</b><span>NDI and Teleport sources are found on the network and put into OBS with one click</span></li>
             <li class="done"><b>Works</b><span>When OBS can't receive NDI or Teleport, the window says why and what to do</span></li>
             <li class="later"><b>To do</b><span>All of it seen on the streaming PC, through a whole stream</span></li>
           </ul>
@@ -583,7 +583,7 @@
           <h4>Sign-in</h4>
           <p>Sign in to Twitch and Discord in your browser, so no key or token has to be copied.</p>
           <dl>
-            <div><dt>Left</dt><dd>Registering Sync Plumber with Twitch and Discord, and then the real accounts. The Discord bot's token is still pasted in.</dd></div>
+            <div><dt>Left</dt><dd>The first sign-in with real accounts. Sync Plumber is registered with both. The Discord bot's token is still pasted in.</dd></div>
           </dl>
         </div>
         <!-- sp:stage18 --><span class="pill accent">Joined up</span><!-- /sp:stage18 -->
@@ -747,7 +747,15 @@
       <span class="eyebrow">Update log</span>
       <h2 class="section-title">Latest first.</h2>
     </div>
-    <details class="faq" open id="ndi-and-teleport">
+    <details class="faq" open id="found">
+      <summary>December 27, 2026 — NDI and Teleport into OBS with a click, and ready to sign in</summary>
+      <ul>
+        <li><strong>NDI and Teleport:</strong> the Sync page lists what the other PC sends. One click puts it into OBS, and it gets its own buffer. If OBS can't receive it, the page says why.</li>
+        <li><strong>Sign-in:</strong> Sync Plumber is registered with Twitch and Discord, so there is nothing to copy. Nobody has signed in yet.</li>
+        <li><strong>The right channel:</strong> a warning at the top of the window for when Twitch is signed in to another channel than the one OBS streams to.</li>
+      </ul>
+      <p>The click was tried beside a real OBS on a test machine, with a pretend NDI source.</p>
+    <details class="faq" id="ndi-and-teleport">
       <summary>December 27, 2026 — NDI and Teleport: found, put in, and a reason when they can't come in</summary>
       <ul>
         <li><strong>Found by itself:</strong> every NDI and Teleport source that OBS can receive. One command puts it into the scene. While OBS streams or records it comes in hidden, so nothing pops up on the stream.</li>
@@ -1186,6 +1194,6 @@
   </div>
 </footer>
 
-<!-- words read at: 60% 775f986b -->
+<!-- words read at: 60% 3fb0cd2e -->
 </body>
 </html>
