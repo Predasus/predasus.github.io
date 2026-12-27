@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#05070b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Progress — Sync Plumber">
-<meta property="og:description" content="47% built, not ready to use. The parts run together in one program, but only on test machines. It has never run on the streaming PC or with the real Twitch. The main job, keeping every source in sync by itself, is not built yet; only the code for its first step is written, and not tried. It is not ready to use.">
+<meta property="og:description" content="47% built, not ready to use. The parts run together in one program, but only on test machines. It has never run on the streaming PC or with the real Twitch. The main job, keeping every source in sync by itself, is not built yet; only its first step, seeing how late each source&#x27;s sound comes in, works on a test machine. It is not ready to use.">
 <meta property="og:url" content="https://predasus.github.io/sync-plumber/progress.html">
 <meta property="og:image" content="https://predasus.github.io/sync-plumber/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -37,8 +37,8 @@
   <div class="wrap">
     <span class="eyebrow">Progress</span>
     <h1>Tried on test machines.<br><span class="grad">The main job is ahead.</span></h1>
-    <p class="lede"><!-- sp:line -->The parts run together in one program, but only on test machines. It has never run on the streaming PC or with the real Twitch. The main job, keeping every source in sync by itself, is not built yet; only the code for its first step is written, and not tried. It is not ready to use.<!-- /sp:line --></p>
-    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 01:10 ET<!-- /sp:when --></p>
+    <p class="lede"><!-- sp:line -->The parts run together in one program, but only on test machines. It has never run on the streaming PC or with the real Twitch. The main job, keeping every source in sync by itself, is not built yet; only its first step, seeing how late each source's sound comes in, works on a test machine. It is not ready to use.<!-- /sp:line --></p>
+    <p class="legal-meta">Last updated <!-- sp:when -->December 27, 2026, 01:32 ET<!-- /sp:when --></p>
   </div>
 </section>
 
@@ -67,7 +67,7 @@
         <li class="now"><b>Now</b><span>A way to read each source's own timing</span></li>
         <li class="next"><b>Next</b><span>The first try on the streaming PC, without a stream</span></li>
         <li class="later"><b>Later</b><span>Two sources kept in sync without a clap, then all of them</span></li>
-        <li class="done"><b>Done</b><span>Written, not built or tried yet: an add-on for OBS that only listens, and a page that shows how long each source takes to arrive</span></li>
+        <li class="done"><b>Done</b><span>An add-on for OBS that only listens, and a page that shows when each source's sound arrives, checked against a recording a real OBS made on a test machine</span></li>
         <li class="done"><b>Done</b><span>An independent check of the work, and the plan, GitHub pages and website corrected after it</span></li>
         <li class="done"><b>Done</b><span>The standby taking over on a Windows test machine, read from its records</span></li>
       </ul>
@@ -136,7 +136,8 @@
           <h4>Automatic sync</h4>
           <p>The main job: every source in OBS lined up by itself, picture and sound, the whole stream long.</p>
           <dl>
-            <div><dt>Left</dt><dd>Almost all of it. OBS's remote control doesn't tell when a source's sound arrives, so the first of six steps is a small add-on for OBS that listens for that and changes nothing. It is written, for sound only, and has not been built or tried.</dd></div>
+            <div><dt>Works</dt><dd>The first of six steps, for sound: a small add-on for OBS that listens to when each source arrives and changes nothing. With pretend sources, its numbers were within 0.1 ms of a recording of what OBS really played.</dd></div>
+            <div><dt>Left</dt><dd>Almost all of it. The streaming PC with real sources, the clock of a second PC, pictures, and then the job itself: putting sources back in line.</dd></div>
           </dl>
         </div>
         <!-- sp:stage15 --><span class="pill accent">Started</span><!-- /sp:stage15 -->
@@ -396,6 +397,16 @@
       <h2 class="section-title">Latest first.</h2>
     </div>
     <details class="faq" open>
+      <summary>December 27, 2026 — The first step of automatic sync works on a test machine</summary>
+      <p>The add-on that listens was built and tried in a real OBS, with a pretend microphone and a pretend second PC. OBS opened, ran and closed cleanly with it.</p>
+      <ul>
+        <li><strong>Checked against a recording.</strong> All pretend sources click at the same moments, so a recording shows how far OBS plays them apart. The first try showed that some numbers were 10 ms off. That is mended, and in the second try all of them were within 0.1 ms.</li>
+        <li><strong>Why sync slips, now seen.</strong> The second PC went away and came back, and OBS stopped using the 120 ms offset it still showed. Moving the offset by 1 ms brought it back. Sync Plumber now says when that happens.</li>
+        <li><strong>One thing it can't see yet.</strong> OBS can move a source's sound to match its picture, and nothing shows that. Those sources say “about”.</li>
+      </ul>
+      <p>The number stays at 47%, because pictures are part of this step's box. Next: a first look on the streaming PC, with real sources.</p>
+    </details>
+    <details class="faq">
       <summary>December 27, 2026 — Automatic sync has begun</summary>
       <p>The code for its first step is written: seeing how late each source comes in. Nothing was built or run for it yet, so nothing is ticked and the number stays at 47%.</p>
       <ul>
