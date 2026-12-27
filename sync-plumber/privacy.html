@@ -44,6 +44,8 @@
     <li>If you sign in to Twitch: your channel's name and number, and the tokens Twitch gives Sync Plumber, encrypted by Windows so that only your Windows user can read them.</li>
     <li>If you sign in to Discord: your name and number there and the names of your servers, encrypted the same way. Discord's token is given back as soon as those are read, and is not kept.</li>
     <li>The standby OBS's own setup, kept apart from your main OBS settings. It holds a copy of the stream key, from your OBS or from Twitch if you signed in, so that the standby can go live.</li>
+    <li>If you link two PCs: the name of the other PC, its address on your home network, and a key that only the two of them know.</li>
+    <li>For automatic sync, an add-on inside OBS notes when each source's sound and picture arrive and how loud it is. That stays in memory for a few seconds and is never saved. The sound itself stays in OBS.</li>
     <li>For the clap test, OBS makes one short recording. Sync Plumber listens to it on your PC and deletes it straight after.</li>
     <li>OBS's logs and crash reports, and notes Sync Plumber makes from them.</li>
     <li>A record of what Sync Plumber did and when, the help tickets it opened, and the OBS performance readings it saw, so it can show you what happened.</li>
@@ -52,6 +54,7 @@
   <h2>What is sent, and to whom</h2>
   <p>Nothing goes to Sync Plumber's maker. Sync Plumber talks to OBS on the same PC. When you use a feature that needs it, it also talks to:</p>
   <ul>
+    <li><strong>Your other PC</strong>, on your home network only: while Sync Plumber is open it calls out its PC's name there, so that two of them can find each other. Once you press Link on both, they compare clocks and tell each other the names of the sound sources, when their sound was made, and one number for how loud it was in every thousandth of a second. This is encrypted. The sound itself is never sent, and can't be made from those numbers.</li>
     <li><strong>Twitch</strong>: when the standby covers a gap, OBS sends your be-right-back screen to Twitch. If you sign in to Twitch, Sync Plumber also asks Twitch whether the sign-in is still good, renews it, and reads your stream key when it sets up the standby and your OBS has none. It also reads your chat, sends what you write in it, looks up channels and who of those you follow is live, and starts or cancels a raid when you press the button.</li>
     <li><strong>Discord</strong>: only if you sign in there or set up your own bot. Signing in reads who you are and which servers you are on. The bot looks up the channels of your servers when you press the button for it. When Sync Plumber asks a question there, what happened, the OBS performance readings and a short log excerpt go to the private channel you chose, with the stream key, passwords and tokens removed. The answers and button clicks come back the same way.</li>
   </ul>
@@ -113,6 +116,6 @@
   </div>
 </footer>
 
-<!-- words read at: 54% 75c8802e -->
+<!-- words read at: 59% 312ff756 -->
 </body>
 </html>
