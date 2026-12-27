@@ -57,7 +57,7 @@
   <ul>
     <li><strong>Your other PC</strong>, on your home network only: while Sync Plumber is open it calls out its PC's name there, so that two of them can find each other. It also asks there which NDI sources can be received. Once you press Link on both, they compare clocks and tell each other the names of the sound sources, when their sound was made, and one number for how loud it was in every thousandth of a second. This is encrypted. The sound itself is never sent, and can't be made from those numbers.</li>
     <li><strong>Twitch</strong>: when the standby covers a gap, OBS sends your be-right-back screen to Twitch. If you sign in to Twitch, Sync Plumber also asks Twitch whether the sign-in is still good, renews it, and reads your stream key: when it sets up the standby and your OBS has none, and to compare it with the key in your OBS, so that nobody raids from the wrong channel. That comparison is made on your PC, and the key is not kept for it. It also reads your chat, sends what you write in it, looks up channels and who of those you follow is live, and starts or cancels a raid when you press the button.</li>
-    <li><strong>Discord</strong>: only if you sign in there or set up your own bot. Signing in reads who you are and which servers you are on. The bot looks up the channels of your servers when you press the button for it. When Sync Plumber asks a question there, what happened, the OBS performance readings and a short log excerpt go to the private channel you chose, with the stream key, passwords and tokens removed. The answers and button clicks come back the same way.</li>
+    <li><strong>Discord</strong>: only if you sign in there or set up your own bot. Signing in reads who you are. With your bot's token, Sync Plumber asks Discord what the bot is called, and which servers it is on with their channels, when you set it up, when Sync Plumber opens, and when you press the button for it. When Sync Plumber asks a question there, what happened, the OBS performance readings and a short log excerpt go to the private channel you chose, with the stream key, passwords and tokens removed. The answers and button clicks come back the same way.</li>
   </ul>
   <p>Your stream key, your OBS password and your tokens are never sent in a ticket.</p>
 
@@ -117,6 +117,6 @@
   </div>
 </footer>
 
-<!-- words read at: 64% bfa7a0b5 -->
+<!-- words read at: 60% f18a9878 -->
 </body>
 </html>
